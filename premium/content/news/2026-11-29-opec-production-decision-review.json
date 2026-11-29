@@ -1,0 +1,85 @@
+{
+  "id": "2026-11-29-opec-production-decision-review",
+  "eventKey": "opec-42nd-ministerial-msc-production-decision-2026-11-29",
+  "slot": "20",
+  "topic": "inflation",
+  "title": "رويترز: أوبك+ تؤجل حسم سياسة إنتاج 2027",
+  "summary": "الجزائر تؤكد تثبيت الأهداف الحالية، وبيان المجموعة لا يسرد حصص العام المقبل.",
+  "publishedAt": "2026-11-29T19:57:09.462Z",
+  "sources": [
+    {
+      "id": "reuters",
+      "publisher": "رويترز",
+      "title": "أوبك+ تؤجل قرارات أساسية لإنتاج 2027",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "publishedAt": "2026-11-29",
+      "reviewedAt": "2026-11-29T19:57:09.462Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي",
+      "title": "جيفرسون: السياسة النقدية والصدمات الاقتصادية",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "publishedAt": "2026-11-19",
+      "reviewedAt": "2026-11-29T19:57:09.462Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "المتابعة الأسبوعية للأسواق: مخاوف الذكاء الاصطناعي",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
+      "publishedAt": "2026-11-23",
+      "reviewedAt": "2026-11-29T19:57:09.462Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "reuters",
+      "text": "the OPEC+ statement on Sunday did not list any 2027 quotas."
+    },
+    {
+      "sourceId": "fed",
+      "text": "An energy price shock can push up inflation while weighing on real incomes and demand."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "leave risks to gold roughly balanced over the coming days."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو نتيجة الاجتماع؟",
+      "paragraphs": [
+        "أفادت رويترز، الأحد 29 تشرين الثاني 2026، أن أوبك+ أرجأت حسم مسائل أساسية لإنتاج العام المقبل. وستحدد مستويات الإنتاج للفترة اللاحقة باستخدام نتائج تقييم الطاقة الإنتاجية، في اجتماع يونيو 2027 أو قبله إذا سمحت ظروف السوق.",
+        "وطلبت بعض الدول استكمال المناقشات مع الاستشاريين بنهاية آذار. ونقلت الوكالة عن الجزائر تثبيت الأهداف الحالية، وعن مندوبين استمرارها للربع الأول من 2027؛ لكن بيان المجموعة لم يسرد حصص 2027."
+      ],
+      "sourceIds": [
+        "reuters"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "صلة الطاقة بالتضخم",
+      "paragraphs": [
+        "في خطاب سابق بتاريخ 19 تشرين الثاني، أوضح نائب رئيس الفيدرالي فيليب جيفرسون أن صدمة أسعار الطاقة قد ترفع التضخم وتضغط على الدخل الحقيقي والطلب. وتختلف استجابة السياسة النقدية بحسب توازن المخاطر."
+      ],
+      "sourceIds": [
+        "fed"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "وشنو يعني للذهب؟",
+      "paragraphs": [
+        "وفي متابعة مؤرخة 23 تشرين الثاني، ناقش مجلس الذهب العالمي عوامل متعاكسة، بينها الدولار وتوقعات الفائدة وضغوط تصفية المراكز. هذا سياق لفهم المتابعة؛ بيان أوبك+ وحده لا يثبت حركة محددة للذهب، ولا يتضمن الخبر توصية شراء أو بيع."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-11-29-opec-production-decision-review",
+    "eventKey": "opec-42nd-ministerial-msc-production-decision-2026-11-29",
+    "slot": "20",
+    "title": "رويترز: أوبك+ تؤجل حسم سياسة إنتاج 2027",
+    "summary": "الجزائر تؤكد تثبيت الأهداف الحالية، وبيان المجموعة لا يسرد حصص العام المقبل.",
+    "publishedAt": "2026-11-29T19:57:09.462Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-11-29-opec-production-decision-review/",
+    "sources": [
+      {
+        "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+        "publisher": "رويترز",
+        "publishedAt": "2026-11-29"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+        "publisher": "الاحتياطي الفيدرالي",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-ai-reckoning",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-23"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-ras-isa-saudi-ports-threat",
     "eventKey": "ap-ras-isa-strike-saudi-red-sea-ports-threat-2026-11-29",
     "slot": "16",

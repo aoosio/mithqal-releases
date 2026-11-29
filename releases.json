@@ -965,6 +965,29 @@
           "sig": "bTDrp2lu+mZ3695lA8XxFRC/ZNCAvzann/OPbzr+gYrxom/TIgYhOFjIQAQPkkC+XJEJtkGiZc1pklElX9lUCA=="
         }
       }
+    },
+    {
+      "version": "1.44.1",
+      "date": "2026-11-29",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "فيديو الواجهة في الهيدر وإجراءات المورد والعمليات داخل أقسامها.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.44.1-x64.exe",
+          "size": 158818874,
+          "sha512": "8fa97cf5e630b09356b41a2fb7f82b6fdec9ddf1e15c204a45c131a3adcb1d3baed1cd0fdd9622c2630af60a32841d83af0647ee2d8a7b584803d8e52167f84e",
+          "signed": false,
+          "sig": "i3l4EbiKJ69+mR+i4loHnUxWJ6pXynp0onDozEwzo0Y5TyW9SwZ8j99xzt7flUO9nUr4ypkBSoUx0j7t3OosAA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.44.1-ia32.exe",
+          "size": 137052107,
+          "sha512": "bded216d9fbd4b6ccd5fa6ec4a358cb3e2a273fbbb7d25a2dc6ca000f55cd75f44b6d04dc90b7b42551b4f7c98da11afea18983c0c17027bc85cff616b6277f4",
+          "signed": false,
+          "sig": "qrrwkuXUGDcFXAjNMk+IXTFZ1jCvCa29gdRZasIIM6zqHLjzaooAowEzEpFT2wMSVazPBtjBx0CWLQnPLtEnDQ=="
+        }
+      }
     }
   ],
   "macReleases": [

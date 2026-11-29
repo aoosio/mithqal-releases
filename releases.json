@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-11-23T18:06:03.601Z",
+  "updated": "2026-11-29",
   "releases": [
     {
       "version": "1.13.1",
@@ -917,6 +917,29 @@
           "sha512": "78aedcd007013b7a23d7d36dab7eb8c0874156d7ccc3d5c027eed27453de942d7596ca6da4c5bdafb12e8e5e0a2231e693f57a9200042e4b065a38a5844f1ea7",
           "signed": false,
           "sig": "1GAQgveTj3T+m4OE+NYV92qA2f5rm7cqwlY6Y0pwx+myUMZDUaiAYLiBygFK1k19dCE0gbb52w/2O4Dt5q+zDQ=="
+        }
+      }
+    },
+    {
+      "version": "1.43.0",
+      "date": "2026-11-29",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "حصص الشركاء، تعريف ميزان JL1502GE وأسعار المحل من آخر فاتورة",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.43.0-x64.exe",
+          "size": 159777949,
+          "sha512": "9c1e94f82fc62e408c9464144014d40b558be88b2b40ee5404f012209356ec1a4921db18791091dac8c9df8ec83b3892cf4dff1b2967d5875484ba7dbd845d49",
+          "signed": false,
+          "sig": "0LqQvLLrvCIn2UUYz/ga7N7E9Y0dUwKFL4zb5U/KglwoZIBqNKj2Q6tTf5FhDEBdbd6z7rpH6+wYoL4RDmQfDA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.43.0-ia32.exe",
+          "size": 137923029,
+          "sha512": "c047f742d22d841418a6a9a47fb9cd367bb4d26dc9ce9625012e873a0915c6f80a04bb88c4a5824679e346591d5cc149739f34c6b0db9b691ddd5a53f8321be5",
+          "signed": false,
+          "sig": "WqUZ4glJ6k/mNmzOV1iaEVhpbJhQzguofiARoha6vyqxMuAO3ccD8M/37weBrmgouJDBlFNWgInQ/SD/aG79CA=="
         }
       }
     }

@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-ras-isa-saudi-ports-threat",
+  "eventKey": "ap-ras-isa-strike-saudi-red-sea-ports-threat-2026-11-29",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "AP: تهديد حوثي لموانئ سعودية بعد أنباء غارة على رأس عيسى",
+  "summary": "المسيرة تنسب الغارة للسعودية، والحوثيون يهددون جدة وموانئ أخرى بالبحر الأحمر.",
+  "publishedAt": "2026-11-29T13:00:44.920Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "AP",
+      "title": "تطورات الشرق الأوسط الأحد",
+      "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75",
+      "publishedAt": "2026-11-29T12:22:00Z",
+      "reviewedAt": "2026-11-29T13:00:44.920Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "عوامل الذهب في النصف الثاني من 2026",
+      "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
+      "publishedAt": "2026-07-01",
+      "reviewedAt": "2026-11-29T13:00:44.920Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "There were no immediate reports of casualties or damage."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "gold’s performance is not driven by a single factor."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو التطور الجديد؟",
+      "paragraphs": [
+        "نقلت أسوشيتد برس، الأحد 29 تشرين الثاني، عن قناة المسيرة الحوثية أن غارة استهدفت ميناء رأس عيسى بالحديدة، بعد تحذير التحالف بقيادة السعودية للسكان بإخلائه.",
+        "وردّ المتحدث الحوثي يحيى سريع بتهديد جدة وموانئ سعودية أخرى، ودعا العمال وشركات الشحن للمغادرة. ولم تتوافر تقارير فورية عن خسائر بشرية أو أضرار."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "سياق الذهب، وحدود الخبر",
+      "paragraphs": [
+        "في تحليل منشور بتاريخ 1 تموز 2026، عدّ مجلس الذهب العالمي المخاطر الجيوسياسية من عوامل الذهب، إلى جانب توقعات الفائدة والدولار ومواقف المستثمرين. وأوضح أن حركة الذهب تعتمد على عوامل متعددة، لذلك لا يكفي خبر منفرد لتحديد اتجاه السعر.",
+        "هذا سياق عام سابق للأحداث الحالية، وليس قياساً لتأثير تهديد الموانئ على الذهب اليوم. التهديد المعلن لا يثبت حصول هجوم على ميناء سعودي، ولا نعرضه كتوصية شراء أو بيع."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

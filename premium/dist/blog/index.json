@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-29-ras-isa-saudi-ports-threat",
+    "eventKey": "ap-ras-isa-strike-saudi-red-sea-ports-threat-2026-11-29",
+    "slot": "16",
+    "title": "AP: تهديد حوثي لموانئ سعودية بعد أنباء غارة على رأس عيسى",
+    "summary": "المسيرة تنسب الغارة للسعودية، والحوثيون يهددون جدة وموانئ أخرى بالبحر الأحمر.",
+    "publishedAt": "2026-11-29T13:00:44.920Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-11-29-ras-isa-saudi-ports-threat/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75",
+        "publisher": "AP",
+        "publishedAt": "2026-11-29T12:22:00Z"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-07-01"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-cbi-small-trader-bank-accounts",
     "eventKey": "cbi-small-trader-accounts-transfers-directive-2026-11-28",
     "slot": "12",

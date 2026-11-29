@@ -942,6 +942,29 @@
           "sig": "WqUZ4glJ6k/mNmzOV1iaEVhpbJhQzguofiARoha6vyqxMuAO3ccD8M/37weBrmgouJDBlFNWgInQ/SD/aG79CA=="
         }
       }
+    },
+    {
+      "version": "1.44.0",
+      "date": "2026-11-29",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "ترتيب المخزون والصناديق، وتسديد المورد بالنقد والذهب بعملية واحدة، واختصار شريط الأسعار.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.44.0-x64.exe",
+          "size": 158818346,
+          "sha512": "3f386ff652980b8ba8203db9b62ad3a647f3f821ff3aa78698a776c800da800a8179d192253e539389c71ee6aeb918ca8416f1f9398189ccad3b9ffc423db217",
+          "signed": false,
+          "sig": "hKeitp/vRWI1TJ9kAlFwPmCE2jLIvtRbHEiJnVQmLsNGZ2QL8x4WayOxOeJm2xQVkM6c/V4XJqC3bEkGpA11DA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.44.0-ia32.exe",
+          "size": 137051578,
+          "sha512": "19a6aedb26cffd39e8bd724a310766c0b3e5b74b0af464a85788cc77c0e88823635b7e143d0d5de307a9e0c9b9347ba7a3e1a7259c7a364e301db6858ec83a13",
+          "signed": false,
+          "sig": "bTDrp2lu+mZ3695lA8XxFRC/ZNCAvzann/OPbzr+gYrxom/TIgYhOFjIQAQPkkC+XJEJtkGiZc1pklElX9lUCA=="
+        }
+      }
     }
   ],
   "macReleases": [

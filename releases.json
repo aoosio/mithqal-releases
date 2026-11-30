@@ -1034,6 +1034,29 @@
           "sig": "nCGJaJkFg35bMOj+VWaLfKlX9KUs5mzcc4R9xxhcb4oiuWQeZU6tY8Wx/VewM1TV1pJjttGewmYOypycbEGIBw=="
         }
       }
+    },
+    {
+      "version": "1.47.0",
+      "date": "2026-11-30",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "- تصميم ليبل القطعة بوجهين متجاورين على شريط 100×13 ملم، مع اختيار حقول كل وجه وحفظ القالب على الجهاز.\n- يشمل ليبل المعايرة حدود الوجهين. تختار وجه الباركود وتطبع رمز الأجرة مثل M2 حتى إذا كانت خانة المبلغ فارغة.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.47.0-x64.exe",
+          "size": 158828660,
+          "sha512": "6f8fdae690ee03b856dc36206791b54d9f4a17a2ff30c3763d9085428fd6f5d4c1db8ebeb297a470f15228498342ae5b417c9b7063af45dd751b697ccae37b85",
+          "signed": false,
+          "sig": "/1Q14NehlVM/EemCBAGFk26AHL1C3iRZTi9TyJQdCXs/tXUytabIT5TV8WrXCeyNEA7K/AzkG0PSC//DMtjhCA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.47.0-ia32.exe",
+          "size": 137062251,
+          "sha512": "4e8e3a367e008f9fbb841c657364ffce795d3e0fae2843148748b5c41839cef1ee60f52680ed515a60282cc5fcdbd0feb0f080d6bec4d75578f62055924178d5",
+          "signed": false,
+          "sig": "+9JxqOR7hQzx4WgeQBM8V5ahK2Uh6d0TfOo9yWDk7L/U8rcSD5i76X/ik6nZ4T2OvFoo7T2iynBAptvt1n93CQ=="
+        }
+      }
     }
   ],
   "macReleases": [

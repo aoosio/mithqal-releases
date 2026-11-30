@@ -1057,6 +1057,29 @@
           "sig": "+9JxqOR7hQzx4WgeQBM8V5ahK2Uh6d0TfOo9yWDk7L/U8rcSD5i76X/ik6nZ4T2OvFoo7T2iynBAptvt1n93CQ=="
         }
       }
+    },
+    {
+      "version": "1.48.0",
+      "date": "2026-11-30",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "مكتبة من ٥٨ فيديو تعليمي داخل مثقال، تشمل تصميم الليبل بوجهين، الصهر، تصوير القطع، الشركاء وقياس الفاتورة.\n\nشرح تسديد المورد نقداً وذهباً بنفس السند، مع تحديث الفصول والترجمة وروابط المساعدة في نوافذ العمليات.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.48.0-x64.exe",
+          "size": 164021396,
+          "sha512": "4043566a7a67f57e116cdd5cca813bff8e559c46f3d9048d7914c43021082fdb1a31f95afb77722d5be3265bb717cbcb1291556ad9cf1f22b98fba37e67e73ed",
+          "signed": false,
+          "sig": "xpNhPimbzqrcBgHb3ovrJI1upwnLjF8XdRhQypNK4Dkq+oO3zxqbBO1BO33UuZM/T2xH9nD0gdwRbGmH/B9NAw=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.48.0-ia32.exe",
+          "size": 142254676,
+          "sha512": "a92b87836d2340f52c6a7080a22af66426f3dacabb41202fdac8b0b3d3a097c13b21cd58bbc55874ca662f45fa7ef13a33104a3834140af180a62d0caa15486f",
+          "signed": false,
+          "sig": "7LSNI1rx3sIZnEyIUv1PKtiQHww//ZmqVLsv+qNKfhkXPPocNTku4cmXZAwDUG1zjax5allRsKYWXWav7X4MDA=="
+        }
+      }
     }
   ],
   "macReleases": [

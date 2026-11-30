@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "releases": [
     {
       "version": "1.13.1",
@@ -986,6 +986,29 @@
           "sha512": "bded216d9fbd4b6ccd5fa6ec4a358cb3e2a273fbbb7d25a2dc6ca000f55cd75f44b6d04dc90b7b42551b4f7c98da11afea18983c0c17027bc85cff616b6277f4",
           "signed": false,
           "sig": "qrrwkuXUGDcFXAjNMk+IXTFZ1jCvCa29gdRZasIIM6zqHLjzaooAowEzEpFT2wMSVazPBtjBx0CWLQnPLtEnDQ=="
+        }
+      }
+    },
+    {
+      "version": "1.45.0",
+      "date": "2026-11-30",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "اختيار حجم ورقة الفاتورة A4 أو A5 بجوار ملاءمة العرض. يحفظ مثقال اختيارك على الجهاز ويطبّقه على معاينة الفواتير وطباعتها وحفظها PDF.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.45.0-x64.exe",
+          "size": 158818433,
+          "sha512": "05cffb3c83f253febfdd77d405bb203b257309d94d681fcc488bd3e2bde0b3e40657e121e222dba5b75528d261ba67aa9689cd9852f957815282cbbeb456fc53",
+          "signed": false,
+          "sig": "KCEqZ0PEVXBaFdzSousXhLWUasUolEpsJqaTAqaNAXoWfAspL5xSwxJ0qr6h5iCZfYVUguNi3/RlH4NFBnjSDw=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.45.0-ia32.exe",
+          "size": 137051716,
+          "sha512": "26ffd7ced7567616be268e54ef57c486612e58b1e2e42b27f3134075a950a687dcaff90b52dd6b9a34c96e684965ee52bf4b3c6d0aa6ec719308e26a3d3e1762",
+          "signed": false,
+          "sig": "eUqJgWItwgnpcGAz3TbZyEivS/8ykeUzok4xrzmvwVTce4SfV4Hn8SKlyfneL+32D4bQrifdpYjxsaMwpI/kCA=="
         }
       }
     }

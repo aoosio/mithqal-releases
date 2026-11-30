@@ -1011,6 +1011,29 @@
           "sig": "eUqJgWItwgnpcGAz3TbZyEivS/8ykeUzok4xrzmvwVTce4SfV4Hn8SKlyfneL+32D4bQrifdpYjxsaMwpI/kCA=="
         }
       }
+    },
+    {
+      "version": "1.46.0",
+      "date": "2026-11-30",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "اسم المحل الكامل وصنف القطعة على الليبل، مع أجرة البيع للغرام أو رمز مستقل مثل M2 حتى من دون تسجيل مبلغ.\nليبل المجوهرات الافتراضي 100×13 ملم، ومساحة الطباعة أول 24 ملم من اليسار. تطبّق تجربة الليبل والمعايرة إعدادات الشاشة مباشرة.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.46.0-x64.exe",
+          "size": 158821030,
+          "sha512": "9acf7424f2a86b3486f6197dbf501c9194199a0b99fcb420c95bc277d93f94551f4bca8149e7bbc685ee7086f350237de56f82154d7f5f40adaea28b0ef89fc5",
+          "signed": false,
+          "sig": "r+aVbDDmq9I8HW5/JoQdFad7WvL+1VSWirXPbVLG/dh0vNIhz7PYBj9jEpOhUpMq0MaE0QBpjztroqsZ3Gi9Dg=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.46.0-ia32.exe",
+          "size": 137054270,
+          "sha512": "2813919a806aa7e33491636f2ac7fe1556eae4678ba3f9a25929333c1a2f69cdcf211495050d9fc96d26a8b110e4b8415282a01cadec0f4671a6e45e09ad9067",
+          "signed": false,
+          "sig": "nCGJaJkFg35bMOj+VWaLfKlX9KUs5mzcc4R9xxhcb4oiuWQeZU6tY8Wx/VewM1TV1pJjttGewmYOypycbEGIBw=="
+        }
+      }
     }
   ],
   "macReleases": [

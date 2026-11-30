@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-30-boj-ueda-inflation-policy-signals",
+  "eventKey": "reuters-ueda-nagoya-december-policy-speech-2026-11-30",
+  "slot": "08",
+  "topic": "rates",
+  "title": "أويدا يركز على مخاطر التضخم قبل اجتماع بنك اليابان المقبل",
+  "summary": "رويترز: الين يرتفع وعائد السندات اليابانية يصعد بعد تصريحات المحافظ في ناغويا.",
+  "publishedAt": "2026-11-30T05:00:18.719Z",
+  "sources": [
+    {
+      "id": "reuters",
+      "publisher": "رويترز",
+      "title": "محافظ بنك اليابان يشير لاحتمال رفع الفائدة في ديسمبر",
+      "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
+      "publishedAt": "2026-11-30T01:26:00Z",
+      "reviewedAt": "2026-11-30T05:00:18.719Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "عوامل الذهب في النصف الثاني من 2026",
+      "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
+      "publishedAt": "2026-07-01",
+      "reviewedAt": "2026-11-30T05:00:18.719Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "reuters",
+      "text": "the yen rose against the dollar after Ueda’s comments"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "gold’s performance is not driven by a single factor."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو قال المحافظ؟",
+      "paragraphs": [
+        "قال محافظ بنك اليابان كازو أويدا، الاثنين 30 تشرين الثاني 2026 في ناغويا، إن البنك سيتخذ قرارات مناسبة في كل اجتماع، بما يشمل الاجتماع المقبل. وركز على منع تجاوز التضخم هدف 2%، بحسب رويترز.",
+        "ونقلت الوكالة أن الين ارتفع مقابل الدولار وصعد عائد السندات اليابانية لعشر سنوات بعد التصريحات. موعد الاجتماع المقبل هو 17 و18 كانون الأول، والفائدة القائمة 1.25%؛ الكلام اليوم تصريح عن السياسة المقبلة، وليس إعلان رفع جديد."
+      ],
+      "sourceIds": [
+        "reuters"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "سياق المتابعة لأهل الذهب",
+      "paragraphs": [
+        "في تحليل سابق منشور بتاريخ 1 تموز 2026، أوضح مجلس الذهب العالمي أن توقعات الفائدة والدولار ومواقف المستثمرين والمخاطر الجيوسياسية تشترك في حركة الذهب. وتناول تشديد بنك اليابان ضمن سياق السياسات النقدية العالمية.",
+        "هذا يوضح سبب متابعة تصريحات البنوك المركزية ضمن أخبار الذهب، لكنه لا يقيس أثر خطاب أويدا على سعر الأونصة اليوم. لا يمكن استنتاج اتجاه الذهب من تحرك الين وحده، ولا يتضمن الخبر توصية شراء أو بيع."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-30-boj-ueda-inflation-policy-signals",
+    "eventKey": "reuters-ueda-nagoya-december-policy-speech-2026-11-30",
+    "slot": "08",
+    "title": "أويدا يركز على مخاطر التضخم قبل اجتماع بنك اليابان المقبل",
+    "summary": "رويترز: الين يرتفع وعائد السندات اليابانية يصعد بعد تصريحات المحافظ في ناغويا.",
+    "publishedAt": "2026-11-30T05:00:18.719Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-11-30-boj-ueda-inflation-policy-signals/",
+    "sources": [
+      {
+        "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
+        "publisher": "رويترز",
+        "publishedAt": "2026-11-30T01:26:00Z"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-07-01"
+      }
+    ]
+  },
+  {
     "id": "2026-11-29-opec-production-decision-review",
     "eventKey": "opec-42nd-ministerial-msc-production-decision-2026-11-29",
     "slot": "20",

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-11-30-china-interbank-deposit-rate",
+    "eventKey": "reuters-chinese-banks-interbank-demand-deposit-rate-cut-2026-11-30",
+    "slot": "12",
+    "title": "رويترز: بنوك صينية تخطط لخفض فائدة الودائع بين المؤسسات",
+    "summary": "مصادر تتوقع خفض المعدل من 1.4% إلى 1.25%، اعتباراً من الثلاثاء 1 كانون الأول.",
+    "publishedAt": "2026-11-30T09:07:28.381Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-11-30-china-interbank-deposit-rate/",
+    "sources": [
+      {
+        "url": "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/",
+        "publisher": "رويترز",
+        "publishedAt": "2026-11-30T05:43:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/china-gold-market-update-robust-demand-october",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-17"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-boj-ueda-inflation-policy-signals",
     "eventKey": "reuters-ueda-nagoya-december-policy-speech-2026-11-30",
     "slot": "08",

@@ -1458,6 +1458,25 @@
           "sha256": "60913ab30db26ff267f9105e6aa2e0274d6c0b720b7ed4137d6cca38aa37610f"
         }
       }
+    },
+    {
+      "version": "1.47.0",
+      "kind": "subscription",
+      "date": "2026-11-30",
+      "notarized": true,
+      "notes": "تصميم ليبل القطعة بوجهين متجاورين على شريط 100×13 ملم، مع اختيار حقول كل وجه وحفظ القالب على الجهاز.\nيشمل ليبل المعايرة حدود الوجهين. تختار وجه الباركود وتطبع رمز الأجرة مثل M2 حتى إذا كانت خانة المبلغ فارغة.",
+      "installer": {
+        "name": "Mithqal-Mac-1.47.0-universal.dmg",
+        "size": 264247070,
+        "sha256": "e6709cfabe833d4a67e2820faa226112ed2a7801850708971bae1c6372ccb2c6"
+      },
+      "files": {
+        "mac-universal": {
+          "name": "Mithqal-Mac-1.47.0-universal.zip",
+          "size": 256857671,
+          "sha256": "1334b30880bb1827969ef959d5fae8f336b01347df0f6edaaf26fd32ac9dae6d"
+        }
+      }
     }
   ]
 }

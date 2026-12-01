@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-01-gold-us-session-november",
+    "eventKey": "reuters-gold-us-session-settlement-2026-11-30",
+    "slot": "08",
+    "title": "الذهب الفوري تراجع 0.7% في جلسة الاثنين الأمريكية",
+    "summary": "رويترز رصدت الأونصة عند 3,629.55 دولار مساء 30 تشرين الثاني، مع تسوية أقل لعقود ديسمبر. الأرقام تخص جلسة أمس، وليست سعرًا لحظيًا أو تسعيرة محلية.",
+    "publishedAt": "2026-12-01T05:02:12.840Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-01-gold-us-session-november/",
+    "sources": [
+      {
+        "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+        "publisher": "رويترز",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-dollar-done...-now",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "2026-11-30-wgc-dollar-gold-rebound-signals",
     "eventKey": "wgc-weekly-markets-dollar-done-for-now-2026-11-30",
     "slot": "20",

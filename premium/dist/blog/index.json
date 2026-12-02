@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-02-us-ten-year-yield-506",
+    "eventKey": "ap-us-ten-year-treasury-yield-december-1-2026-session",
+    "slot": "08",
+    "title": "عائد سندات الخزانة الأمريكية لأجل 10 سنوات يرتفع إلى 5.06%",
+    "summary": "نقلت أسوشيتد برس ارتفاع عائد السندات الأمريكية لأجل 10 سنوات خلال جلسة الثلاثاء إلى 5.06% من 4.93% مساء الاثنين، قبل اجتماع الفيدرالي في 8 و9 كانون الأول.",
+    "publishedAt": "2026-12-02T05:01:30.054Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-02-us-ten-year-yield-506/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-02T04:33:17Z"
+      },
+      {
+        "url": "https://fred.stlouisfed.org/series/DGS10",
+        "publisher": "بنك الاحتياطي الفيدرالي في سانت لويس",
+        "publishedAt": "2026-12-01T21:16:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240809a.htm",
+        "publisher": "مجلس الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2024-08-09T17:30:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-01-us-october-jolts",
     "eventKey": "bls-jolts-october-2026-release",
     "slot": "20",

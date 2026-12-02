@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-02-us-ten-year-yield-506",
+  "eventKey": "ap-us-ten-year-treasury-yield-december-1-2026-session",
+  "slot": "08",
+  "topic": "rates",
+  "title": "عائد سندات الخزانة الأمريكية لأجل 10 سنوات يرتفع إلى 5.06%",
+  "summary": "نقلت أسوشيتد برس ارتفاع عائد السندات الأمريكية لأجل 10 سنوات خلال جلسة الثلاثاء إلى 5.06% من 4.93% مساء الاثنين، قبل اجتماع الفيدرالي في 8 و9 كانون الأول.",
+  "publishedAt": "2026-12-02T05:01:30.054Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تقرير الأسواق الآسيوية وعوائد السندات الأمريكية صباح الأربعاء",
+      "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+      "publishedAt": "2026-12-02T04:33:17Z",
+      "reviewedAt": "2026-12-02T05:01:30.054Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fred",
+      "publisher": "بنك الاحتياطي الفيدرالي في سانت لويس",
+      "title": "العائد اليومي لسندات الخزانة الأمريكية لأجل 10 سنوات",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "publishedAt": "2026-12-01T21:16:00Z",
+      "reviewedAt": "2026-12-02T05:01:30.054Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "مجلس الاحتياطي الفيدرالي الأمريكي",
+      "title": "إعلان مواعيد اجتماعات لجنة السوق المفتوحة لعامي 2025 و2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240809a.htm",
+      "publishedAt": "2024-08-09T17:30:00Z",
+      "reviewedAt": "2026-12-02T05:01:30.054Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب أصلًا استراتيجيًا، المخاطر والتحديات في إصدار 2026",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedAt": "2026-12-02T05:01:30.054Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "The 10-year Treasury yield rose to 5.06% from 4.93% late Monday."
+    },
+    {
+      "sourceId": "fred",
+      "text": "2026-11-30: 4.93 | Percent, Not Seasonally Adjusted | Daily"
+    },
+    {
+      "sourceId": "fed",
+      "text": "Tuesday, December 8, and Wednesday, December 9"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد ارتفع العائد؟",
+      "paragraphs": [
+        "أفادت الوكالة في تقريرها صباح الأربعاء 2 كانون الأول 2026 بتوقيت بغداد بأن عائد السندات لأجل 10 سنوات صعد بمقدار 13 نقطة أساس في تداولات الثلاثاء. وتسجّل سلسلة العوائد اليومية لدى بنك سانت لويس الفيدرالي 4.93% ليوم الاثنين 30 تشرين الثاني. مستوى 5.06% هو القراءة التي نقلتها الوكالة في متابعة جلسة الثلاثاء."
+      ],
+      "sourceIds": [
+        "ap",
+        "fred"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "موعد الفيدرالي وعلاقة العائد بالذهب",
+      "paragraphs": [
+        "يتغيّر عائد السندات في السوق خلال التداول. ويصدر قرار الفائدة عن لجنة السياسة النقدية التي يجتمع أعضاؤها في 8 و9 كانون الأول، حسب الجدول الذي أعلنه الاحتياطي الفيدرالي.",
+        "يتابع أهل الذهب عوائد السندات لأنها تدخل في مقارنة الدخل الذي توفّره السندات مع عائد الذهب المرتبط بتغيّر سعره. وفي العراق، يدخل أيضًا سعر صرف الدولار أمام الدينار في حساب القيمة المرجعية للذهب الخام بالدينار."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

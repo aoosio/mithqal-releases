@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-02-us-metro-october-employment",
+    "eventKey": "bls-metro-area-employment-october-2026",
+    "slot": "20",
+    "title": "الوظائف غير الزراعية ترتفع في 16 منطقة حضرية أمريكية خلال عام",
+    "summary": "أعلن مكتب إحصاءات العمل الأمريكي أن التوظيف زاد في 16 من أصل 387 منطقة حضرية في تشرين الأول مقارنة بالشهر نفسه من العام الماضي، واستقر تقريبًا في بقية المناطق.",
+    "publishedAt": "2026-12-02T17:00:27.116Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-02-us-metro-october-employment/",
+    "sources": [
+      {
+        "url": "https://www.bls.gov/news.release/metro.htm",
+        "publisher": "مكتب إحصاءات العمل الأمريكي",
+        "publishedAt": "2026-12-02T15:00:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2026-10-28"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأمريكي",
+        "publishedAt": "2026-11-09"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-adp-november-private-payrolls",
     "eventKey": "adp-national-employment-report-november-2026",
     "slot": "16",

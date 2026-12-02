@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-02-us-metro-october-employment",
+  "eventKey": "bls-metro-area-employment-october-2026",
+  "slot": "20",
+  "topic": "jobs",
+  "title": "الوظائف غير الزراعية ترتفع في 16 منطقة حضرية أمريكية خلال عام",
+  "summary": "أعلن مكتب إحصاءات العمل الأمريكي أن التوظيف زاد في 16 من أصل 387 منطقة حضرية في تشرين الأول مقارنة بالشهر نفسه من العام الماضي، واستقر تقريبًا في بقية المناطق.",
+  "sources": [
+    {
+      "id": "bls-metro",
+      "publisher": "مكتب إحصاءات العمل الأمريكي",
+      "title": "التوظيف والبطالة في المناطق الحضرية لشهر تشرين الأول 2026",
+      "url": "https://www.bls.gov/news.release/metro.htm",
+      "publishedAt": "2026-12-02T15:00:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T17:00:27.116Z"
+    },
+    {
+      "id": "fed-policy",
+      "publisher": "الاحتياطي الفيدرالي الأمريكي",
+      "title": "بيان السياسة النقدية في 28 تشرين الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publishedAt": "2026-10-28",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T17:00:27.116Z"
+    },
+    {
+      "id": "bls-calendar",
+      "publisher": "مكتب إحصاءات العمل الأمريكي",
+      "title": "جدول نشر البيانات في كانون الأول 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "publishedAt": "2026-11-09",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T17:00:27.116Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "المخاطر والتحديات في حيازة الذهب",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T17:00:27.116Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "bls-metro",
+      "text": "employment increased over the year in 16 metropolitan areas and was essentially unchanged in 371 areas"
+    },
+    {
+      "sourceId": "fed-policy",
+      "text": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "أين تركزت زيادة الوظائف؟",
+      "paragraphs": [
+        "أظهر التقرير الصادر في 2 كانون الأول أن منطقة دالاس وفورت وورث وأرلينغتون سجلت أكبر زيادة بعدد الوظائف، بواقع 68,900 وظيفة، تلتها منطقة لوس أنجلوس ولونغ بيتش وآناهايم بزيادة 55 ألف وظيفة. وهذه مقارنة سنوية لأعداد الوظائف غير الزراعية.",
+        "وفي تشرين الأول، كانت البطالة أقل من المعدل الوطني البالغ 3.9% في 228 منطقة، وأعلى منه في 151 منطقة، ومساوية له في 8 مناطق، وفق الأرقام غير المعدّلة موسميًا."
+      ],
+      "sourceIds": [
+        "bls-metro"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "كيف تُقرأ الأرقام في سوق الذهب؟",
+      "paragraphs": [
+        "توضح البيانات أين تركز نمو الوظائف داخل الولايات المتحدة. ويصدر التقرير الوطني لسوق العمل عن تشرين الثاني يوم 4 كانون الأول.",
+        "يراقب أهل سوق الذهب بيانات الوظائف والتضخم لأنها تدخل في تقييم مسار الفائدة الأمريكية. وعندما تتغير عوائد السندات، تتغير المقارنة بينها وبين الذهب، إذ لا يولّد الذهب دخلًا دوريًا بحد ذاته."
+      ],
+      "sourceIds": [
+        "bls-calendar",
+        "fed-policy",
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-02T17:00:27.116Z"
+}

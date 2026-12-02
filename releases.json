@@ -1626,6 +1626,25 @@
           "sha256": "81d815f8ef86407507189438ce722914d54a4cd12e0679ca22d761bb095648a3"
         }
       }
+    },
+    {
+      "version": "1.50.0",
+      "kind": "subscription",
+      "date": "2026-12-02",
+      "notarized": true,
+      "notes": "مثقال للماك بمعمارية Intel وApple Silicon، مع شروحات عربية وتحديثات موقّعة من الشركة.",
+      "installer": {
+        "name": "Mithqal-Mac-1.50.0-universal.dmg",
+        "size": 269353969,
+        "sha256": "24cfc78404766e6d58fd79b6c61c3e112b86f251a7a4c5c6f425afda55d1a1a4"
+      },
+      "files": {
+        "mac-universal": {
+          "name": "Mithqal-Mac-1.50.0-universal.zip",
+          "size": 261983543,
+          "sha256": "826e2dad53d25086beda0a5db39bc2985fab2a45641b618ff14ac212bb44bcd9"
+        }
+      }
     }
   ]
 }

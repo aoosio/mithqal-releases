@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-02T16:37:10.675Z",
+  "updated": "2026-12-02T19:02:46.131Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1124,6 +1124,29 @@
           "sha512": "d9738ea9d191fb09dcfb064930be5b527021ca80488336943250724edfa8a9080ad1bde75d244db80ecddda6d4f2a328e2752c9c04732542d3417fa81fc9e85e",
           "signed": false,
           "sig": "1o5d0A0OdzCes8yai8/vBcjPaivbi5jsUFsr3AJhluXLJ/ujXgMJpYcw+T3tqFjtI6xO0LwIa4u/Qzba5h2kAw=="
+        }
+      }
+    },
+    {
+      "version": "1.50.0",
+      "date": "2026-12-02",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "بيع الكسر والذهب الجديد للمورّد، وتسجيل المقبوض والدين وتحسين مزامنة المصاريف وتحديث فيديو حساب المورّد.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.50.0-x64.exe",
+          "size": 164268767,
+          "sha512": "db15dea73a71143b81df762bde95c01ffcc3cdda1c7ad17c69dbea11b90671486a3dde0ddca948831ee7c594154314c17ca88d852b90ef1d805eeff01f0eb3dc",
+          "signed": false,
+          "sig": "wKdRziuinkl+S0gryq4kgfS/7tiZcJbCvOk0nKA7AY2wlxyJissWRLOXiL5T5ZgDwS08l8pdD1WRbvxr3P8JBg=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.50.0-ia32.exe",
+          "size": 142502085,
+          "sha512": "41bda590d19b73af868fe8e10618fe800dd050d3a00e4bcf13df5fada277217a6c5ee93085315cdf37f659fd4e402fbeee5a95d6050c29f12953eb23a1dae575",
+          "signed": false,
+          "sig": "C8T+BBXpuMkTQZXiqB0/Uyr4bTHC+xhWu3TMtyH7oSoKkhTWJRM1wy/66NKFy0tyqPxglJFFcJfXQLjqs0bEDA=="
         }
       }
     }

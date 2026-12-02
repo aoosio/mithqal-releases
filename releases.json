@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-02T02:51:08.580Z",
+  "updated": "2026-12-02T16:37:10.675Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1101,6 +1101,29 @@
           "sha512": "3d2bfa34eef813718112deb47bc01a2b0a5fe1742f7311afcc15ab997039680ef2191de5e7cb2cd189c6dc4be27e06e8bccb901e4647e72e2265070c73def8ec",
           "signed": false,
           "sig": "32l/HLhBBtv3chQzjHkCpeRzc7DYPxrxzKMnI4tJUDn15+/4mVc/3llz00YZIOc5iah9MBVDcUci+z/tVbaUCg=="
+        }
+      }
+    },
+    {
+      "version": "1.49.1",
+      "date": "2026-12-02",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "تسديد المورد بعيارين ونقاء متفق عليه، وتصحيح طباعة A4 ومزامنة القطع وتحديث فيديوهات الشراء والتسديد.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.49.1-x64.exe",
+          "size": 163846132,
+          "sha512": "a05ffe74e89c7869ad4583b27dddf199ac4ac6471c8a527db82ace980650ff055940322a02e20cdb58f2273c4533700fda54db2926bea4f54be1674cb4b89641",
+          "signed": false,
+          "sig": "md7zK/YdWZz0jXuONRHLqO2Jlu9aQVn8dMrM/zduPa1DxImjM6bIinm+ADA96+HQW6B7kfoljTZafgBTe88TDw=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.49.1-ia32.exe",
+          "size": 142079513,
+          "sha512": "d9738ea9d191fb09dcfb064930be5b527021ca80488336943250724edfa8a9080ad1bde75d244db80ecddda6d4f2a328e2752c9c04732542d3417fa81fc9e85e",
+          "signed": false,
+          "sig": "1o5d0A0OdzCes8yai8/vBcjPaivbi5jsUFsr3AJhluXLJ/ujXgMJpYcw+T3tqFjtI6xO0LwIa4u/Qzba5h2kAw=="
         }
       }
     }

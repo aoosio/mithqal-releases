@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-02-gold-late-session-3663",
+  "eventKey": "gold-spot-december-2-2026-late-session",
+  "slot": "23",
+  "topic": "market",
+  "title": "أونصة الذهب تسجل 3,663 دولارًا في التعاملات المسائية",
+  "summary": "بلغت أونصة الذهب 3,663.04 دولارًا عند 11:05 مساءً بتوقيت بغداد، بزيادة 1.40% خلال 24 ساعة بحسب بيانات Gold API. وفي جلسة الأربعاء، تراجع برنت من ذروته خلال التعاملات.",
+  "publishedAt": "2026-12-02T20:06:25.560Z",
+  "sources": [
+    {
+      "id": "goldapi",
+      "publisher": "Gold API",
+      "title": "سعر أونصة الذهب ومقارنته بقراءة قبل 24 ساعة",
+      "url": "https://www.gold-api.com/",
+      "publishedAt": "2026-12-02T20:05:16Z",
+      "reviewedAt": "2026-12-02T20:06:25.560Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تحديث التعاملات الأمريكية وأسعار النفط يوم الأربعاء",
+      "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+      "publishedAt": "2026-12-02T04:33:17Z",
+      "reviewedAt": "2026-12-02T20:06:25.560Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأمريكي",
+      "title": "خطاب فيليب جيفرسون عن أثر صدمات الطاقة على التضخم",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "publishedAt": "2026-11-19",
+      "reviewedAt": "2026-12-02T20:06:25.560Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب أصل لا يدر دخلًا دوريًا",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedAt": "2026-12-02T20:06:25.560Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "goldapi",
+      "text": "$3663.04 Per Oz."
+    },
+    {
+      "sourceId": "goldapi",
+      "text": "$3,612.48"
+    },
+    {
+      "sourceId": "goldapi",
+      "text": "▲ +1.40%"
+    },
+    {
+      "sourceId": "ap",
+      "text": "briefly touched $96.55 before pulling back to $95.30"
+    },
+    {
+      "sourceId": "fed",
+      "text": "An energy price shock can push up inflation while weighing on real incomes and demand."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "قراءة الذهب مساء الأربعاء",
+      "paragraphs": [
+        "سجّل مزوّد البيانات Gold API سعرًا قدره 3,663.04 دولارًا للأونصة عند الساعة 11:05 مساء الأربعاء 2 كانون الأول بتوقيت بغداد. وأظهرت المقارنة لدى المزوّد نفسه أن الأونصة كانت عند 3,612.48 دولارًا قبل 24 ساعة، بفارق 50.56 دولارًا."
+      ],
+      "sourceIds": [
+        "goldapi"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "برنت يتراجع من ذروة الجلسة",
+      "paragraphs": [
+        "وفي تحديثها عن تعاملات الأربعاء، أفادت أسوشيتد برس بأن برميل برنت لامس 96.55 دولارًا قبل أن يتراجع إلى 95.30 دولارًا خلال الجلسة."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "لماذا يتابع أهل الذهب أسعار الطاقة؟",
+      "paragraphs": [
+        "أوضح فيليب جيفرسون، نائب رئيس الاحتياطي الفيدرالي، في 19 تشرين الثاني أن صدمة أسعار الطاقة قد ترفع التضخم وتضغط على الدخول الحقيقية والطلب. ويتابع أهل الذهب توقعات الفائدة لأن الذهب لا يدر دخلًا دوريًا مثل السندات. وتُظهر قراءتا الذهب والنفط كيف تحرّك كل سوق في هذه الفترة، وتبقى قراءة الأونصة مرجعًا عالميًا قبل احتساب الصرف والمصنعية في العراق."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

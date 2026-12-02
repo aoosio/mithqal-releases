@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-02-gold-late-session-3663",
+    "eventKey": "gold-spot-december-2-2026-late-session",
+    "slot": "23",
+    "title": "أونصة الذهب تسجل 3,663 دولارًا في التعاملات المسائية",
+    "summary": "بلغت أونصة الذهب 3,663.04 دولارًا عند 11:05 مساءً بتوقيت بغداد، بزيادة 1.40% خلال 24 ساعة بحسب بيانات Gold API. وفي جلسة الأربعاء، تراجع برنت من ذروته خلال التعاملات.",
+    "publishedAt": "2026-12-02T20:06:25.560Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-02-gold-late-session-3663/",
+    "sources": [
+      {
+        "url": "https://www.gold-api.com/",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-02T20:05:16Z"
+      },
+      {
+        "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-02T04:33:17Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-us-metro-october-employment",
     "eventKey": "bls-metro-area-employment-october-2026",
     "slot": "20",

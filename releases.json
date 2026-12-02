@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02T02:51:08.580Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1078,6 +1078,29 @@
           "sha512": "a92b87836d2340f52c6a7080a22af66426f3dacabb41202fdac8b0b3d3a097c13b21cd58bbc55874ca662f45fa7ef13a33104a3834140af180a62d0caa15486f",
           "signed": false,
           "sig": "7LSNI1rx3sIZnEyIUv1PKtiQHww//ZmqVLsv+qNKfhkXPPocNTku4cmXZAwDUG1zjax5allRsKYWXWav7X4MDA=="
+        }
+      }
+    },
+    {
+      "version": "1.49.0",
+      "date": "2026-12-02",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "تحويل الذهب بين الكسر والجديد مع تتبع القطعة والوزن، وحساب رأس مال الشركاء وأرباحهم وتسديد الذهب نقداً.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.49.0-x64.exe",
+          "size": 163878901,
+          "sha512": "10902a5cfbdf2e1a5f460b700214bee14bf085b4f97d4eb88da317559a77cbe7f5877548f107806edf8abc57919376e68cffc1c50cdbac1a1ef3f8511555a2a4",
+          "signed": false,
+          "sig": "oSSHvyDVHCtuY7GQ8Kt2y8vw2hww3893T9zQzYebyvMPUK/V8tMaVA2y5Fg2U8iGCNMSiZZSMEp2rgwnHhJACg=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.49.0-ia32.exe",
+          "size": 142112298,
+          "sha512": "3d2bfa34eef813718112deb47bc01a2b0a5fe1742f7311afcc15ab997039680ef2191de5e7cb2cd189c6dc4be27e06e8bccb901e4647e72e2265070c73def8ec",
+          "signed": false,
+          "sig": "32l/HLhBBtv3chQzjHkCpeRzc7DYPxrxzKMnI4tJUDn15+/4mVc/3llz00YZIOc5iah9MBVDcUci+z/tVbaUCg=="
         }
       }
     }

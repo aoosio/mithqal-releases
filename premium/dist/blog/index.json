@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-02-ecb-october-bank-lending-rates",
+    "eventKey": "ecb-mir-october-2026-release",
+    "slot": "12",
+    "title": "فائدة قروض السكن الجديدة في منطقة اليورو ترتفع إلى ٣٫٧١٪",
+    "summary": "أعلن البنك المركزي الأوروبي في ٢ كانون الأول أن كلفة قروض السكن الجديدة ارتفعت في تشرين الأول، فيما بقيت كلفة الاقتراض الجديد للشركات شبه مستقرة.",
+    "publishedAt": "2026-12-02T09:02:34.245Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-02-ecb-october-bank-lending-rates/",
+    "sources": [
+      {
+        "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-02"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-10-29"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-us-ten-year-yield-506",
     "eventKey": "ap-us-ten-year-treasury-yield-december-1-2026-session",
     "slot": "08",

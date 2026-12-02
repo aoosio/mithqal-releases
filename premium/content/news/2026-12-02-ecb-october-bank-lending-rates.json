@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-02-ecb-october-bank-lending-rates",
+  "eventKey": "ecb-mir-october-2026-release",
+  "slot": "12",
+  "topic": "rates",
+  "title": "فائدة قروض السكن الجديدة في منطقة اليورو ترتفع إلى ٣٫٧١٪",
+  "summary": "أعلن البنك المركزي الأوروبي في ٢ كانون الأول أن كلفة قروض السكن الجديدة ارتفعت في تشرين الأول، فيما بقيت كلفة الاقتراض الجديد للشركات شبه مستقرة.",
+  "publishedAt": "2026-12-02T09:02:34.245Z",
+  "sources": [
+    {
+      "id": "ecb-loans",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "إحصاءات أسعار الفائدة المصرفية في منطقة اليورو لشهر تشرين الأول ٢٠٢٦",
+      "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
+      "publishedAt": "2026-12-02",
+      "reviewedAt": "2026-12-02T09:02:27.436Z",
+      "reviewedVia": "official-document"
+    },
+    {
+      "id": "ecb-policy",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "قرارات السياسة النقدية في ٢٩ تشرين الأول ٢٠٢٦",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "publishedAt": "2026-10-29",
+      "reviewedAt": "2026-12-02T09:02:27.436Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب كأصل استراتيجي في ٢٠٢٦: المخاطر والتحديات المحتملة",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedAt": "2026-12-02T09:02:27.436Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ecb-loans",
+      "text": "new loans to households for house purchase increased by 9 basis points to 3.71%"
+    },
+    {
+      "sourceId": "ecb-policy",
+      "text": "will remain unchanged at 2.50%, 2.65% and 2.90% respectively"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "ما الذي تغيّر في تشرين الأول؟",
+      "paragraphs": [
+        "زاد مؤشر كلفة قروض السكن الجديدة للأسر بمقدار ٠٫٠٩ نقطة مئوية، ليبلغ ٣٫٧١٪ سنويًا. وبقي مؤشر كلفة القروض الجديدة للشركات قريبًا من مستواه السابق عند ٣٫٩١٪.",
+        "وارتفع متوسط الفائدة على ودائع الأسر الجديدة لأجل بمقدار ٠٫١٦ نقطة مئوية إلى ٢٫٥٣٪. وتغطي هذه القراءة العقود الجديدة لدى مصارف منطقة اليورو في تشرين الأول."
+      ],
+      "sourceIds": [
+        "ecb-loans"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ما صلة هذه الأرقام بالذهب؟",
+      "paragraphs": [
+        "تبيّن بيانات القروض والودائع الفائدة التي تدفعها أو تتقاضاها الأسر لدى المصارف. وفي قرار السياسة النقدية الصادر يوم ٢٩ تشرين الأول، أبقى البنك المركزي الأوروبي فائدة الإيداع لديه عند ٢٫٥٠٪.",
+        "يتابع أهل سوق الذهب عوائد الودائع والسندات عند مقارنة خيارات الادخار، لأن حيازة الذهب بحد ذاتها لا تولّد دخلًا دوريًا. ويبقى سعر الأونصة متأثرًا أيضًا بالطلب والعرض وعوامل السوق الأخرى."
+      ],
+      "sourceIds": [
+        "ecb-loans",
+        "ecb-policy",
+        "wgc"
+      ]
+    }
+  ]
+}

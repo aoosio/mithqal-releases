@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-02-adp-november-private-payrolls",
+  "eventKey": "adp-national-employment-report-november-2026",
+  "slot": "16",
+  "topic": "jobs",
+  "title": "تقرير ADP يرصد إضافة 76 ألف وظيفة في القطاع الخاص الأمريكي",
+  "summary": "أضاف القطاع الخاص الأمريكي 76 ألف وظيفة في تشرين الثاني وفق تقدير ADP الصادر في 2 كانون الأول، مقابل 67 ألفًا في تشرين الأول بعد مراجعة الرقم.",
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكم وظيفة أضاف القطاع الخاص؟",
+      "paragraphs": [
+        "تُظهر بيانات ADP المعدّلة موسميًا زيادة صافية بـ76 ألف وظيفة في القطاع الخاص الأمريكي غير الزراعي خلال تشرين الثاني 2026. وجاءت الزيادة أعلى بـ9 آلاف وظيفة من قراءة تشرين الأول بعد المراجعة.",
+        "بلغ العدد الإجمالي 133 مليونًا و28 ألف وظيفة في تشرين الثاني وفق سلسلة ADP المنشورة عبر FRED. وتتابع السلسلة عدد الوظائف من شهر إلى آخر اعتمادًا على بيانات كشوف الرواتب."
+      ],
+      "sourceIds": [
+        "fred-adp"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شلون ترتبط الوظائف بمتابعة الذهب؟",
+      "paragraphs": [
+        "يصدر تقرير الوظائف الشهري من مكتب إحصاءات العمل الأمريكي في 4 كانون الأول. وفي قراره الصادر يوم 28 تشرين الأول، أبقى الاحتياطي الفيدرالي نطاق الفائدة عند 3.75% إلى 4%.",
+        "تدخل بيانات العمل في تقييم توقعات الفائدة الأمريكية. ويتابع أهل سوق الذهب هذه التوقعات لأن تغيّر عوائد الودائع والسندات يغيّر المقارنة مع حيازة الذهب، الذي لا يولّد دخلًا دوريًا بحد ذاته."
+      ],
+      "sourceIds": [
+        "bls-calendar",
+        "fed-policy",
+        "wgc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "fred-adp",
+      "publisher": "بنك الاحتياطي الفيدرالي في سانت لويس (FRED)",
+      "title": "بيانات ADP للوظائف غير الزراعية في القطاع الخاص الأمريكي",
+      "url": "https://fred.stlouisfed.org/series/ADPMNUSNERSA",
+      "publishedAt": "2026-12-02T13:28:00Z",
+      "reviewedVia": "official-document",
+      "reviewedAt": "2026-12-02T13:29:57.374Z"
+    },
+    {
+      "id": "bls-calendar",
+      "publisher": "مكتب إحصاءات العمل الأمريكي",
+      "title": "جدول نشر البيانات في كانون الأول 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "publishedAt": "2026-11-09",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T13:29:57.374Z"
+    },
+    {
+      "id": "fed-policy",
+      "publisher": "الاحتياطي الفيدرالي الأمريكي",
+      "title": "بيان السياسة النقدية في 28 تشرين الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publishedAt": "2026-10-28",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T13:29:57.374Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "المخاطر والتحديات في حيازة الذهب",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-02T13:29:57.374Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "fred-adp",
+      "text": "Nov 2026: 133,028,000; Oct 2026: 132,952,000; Sep 2026: 132,885,000"
+    },
+    {
+      "sourceId": "bls-calendar",
+      "text": "Employment Situation November 2026 08:30 AM"
+    },
+    {
+      "sourceId": "fed-policy",
+      "text": "maintain the target range for the federal funds rate at 3-3/4 to 4 percent"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "publishedAt": "2026-12-02T13:29:57.374Z"
+}

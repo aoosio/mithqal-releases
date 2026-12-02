@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-02-adp-november-private-payrolls",
+    "eventKey": "adp-national-employment-report-november-2026",
+    "slot": "16",
+    "title": "تقرير ADP يرصد إضافة 76 ألف وظيفة في القطاع الخاص الأمريكي",
+    "summary": "أضاف القطاع الخاص الأمريكي 76 ألف وظيفة في تشرين الثاني وفق تقدير ADP الصادر في 2 كانون الأول، مقابل 67 ألفًا في تشرين الأول بعد مراجعة الرقم.",
+    "publishedAt": "2026-12-02T13:29:57.374Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-02-adp-november-private-payrolls/",
+    "sources": [
+      {
+        "url": "https://fred.stlouisfed.org/series/ADPMNUSNERSA",
+        "publisher": "بنك الاحتياطي الفيدرالي في سانت لويس (FRED)",
+        "publishedAt": "2026-12-02T13:28:00Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأمريكي",
+        "publishedAt": "2026-11-09"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2026-10-28"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-ecb-october-bank-lending-rates",
     "eventKey": "ecb-mir-october-2026-release",
     "slot": "12",

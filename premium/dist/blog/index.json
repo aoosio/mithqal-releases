@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026-12-03-iraq-central-bank-gold-reference",
+    "eventKey": "cbi-indicative-gold-price-2026-12-02-bulletin",
+    "slot": "16",
+    "title": "السعر التأشيري للذهب يرتفع 81 ألف دينار في نشرة المركزي العراقي",
+    "summary": "أظهر تحديث نشرة البنك المركزي العراقي أن قراءة الذهب بالدينار ارتفعت إلى 5,489,730 دينارًا في جدول 2 كانون الأول، مقابل 5,408,730 دينارًا في جدول اليوم السابق، بزيادة 1.50%.",
+    "publishedAt": "2026-12-03T13:02:22.273Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-03-iraq-central-bank-gold-reference/",
+    "sources": [
+      {
+        "url": "https://cbi.iq/static/uploads/up/file-179627464312813.pdf",
+        "publisher": "البنك المركزي العراقي",
+        "publishedAt": "2026-12-03T06:29:22Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-us-real-treasury-yield-288",
     "eventKey": "h15-december-2-2026-real-treasury-yields",
     "slot": "08",

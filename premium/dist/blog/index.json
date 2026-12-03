@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-03-us-weekly-jobless-claims-181000",
+    "eventKey": "us-dol-weekly-jobless-claims-2026-12-03",
+    "slot": "20",
+    "title": "طلبات إعانة البطالة الجديدة في أمريكا تنخفض إلى 181 ألفًا",
+    "summary": "أعلنت وزارة العمل الأمريكية في 3 كانون الأول تراجع الطلبات الجديدة بـ10 آلاف في الأسبوع المنتهي في 28 تشرين الثاني، فيما ارتفعت طلبات الإعانة المستمرة في الأسبوع السابق.",
+    "publishedAt": "2026-12-03T17:00:12Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-03-us-weekly-jobless-claims-181000/",
+    "sources": [
+      {
+        "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+        "publisher": "وزارة العمل الأمريكية",
+        "publishedAt": "2026-12-03T13:30:00Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأمريكي",
+        "publishedAt": "2026-11-09"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-iraq-central-bank-gold-reference",
     "eventKey": "cbi-indicative-gold-price-2026-12-02-bulletin",
     "slot": "16",

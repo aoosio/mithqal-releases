@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-03-gold-late-session-3757",
+    "eventKey": "gold-spot-december-3-2026-late-session",
+    "slot": "23",
+    "title": "أونصة الذهب ترتفع إلى 3,757 دولارًا في التعاملات المسائية",
+    "summary": "سجّل Gold API سعرًا قدره 3,757.14 دولارًا للأونصة عند 11:03 مساء الخميس بتوقيت بغداد، بارتفاع 2.58% خلال 24 ساعة.",
+    "publishedAt": "2026-12-03T20:03:57.307Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-03-gold-late-session-3757/",
+    "sources": [
+      {
+        "url": "https://www.gold-api.com/",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-03T20:03:13Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-03T09:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-us-weekly-jobless-claims-181000",
     "eventKey": "us-dol-weekly-jobless-claims-2026-12-03",
     "slot": "20",

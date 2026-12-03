@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-03-us-real-treasury-yield-288",
+    "eventKey": "h15-december-2-2026-real-treasury-yields",
+    "slot": "08",
+    "title": "العائد الحقيقي لسندات الخزانة الأمريكية لأجل 10 سنوات يرتفع إلى 2.88%",
+    "summary": "أظهر تحديث الاحتياطي الفيدرالي المنشور بعد منتصف الليل بتوقيت بغداد ارتفاع عائد سندات الخزانة المحمية من التضخم لأجل 10 سنوات إلى 2.88% في 1 كانون الأول، مقابل 2.78% في الجلسة السابقة.",
+    "publishedAt": "2026-12-03T05:03:00.386Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-03-us-real-treasury-yield-288/",
+    "sources": [
+      {
+        "url": "https://www.federalreserve.gov/releases/h15/",
+        "publisher": "الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2026-12-02T21:15:00Z"
+      },
+      {
+        "url": "https://fred.stlouisfed.org/series/DFII10",
+        "publisher": "الاحتياطي الفيدرالي في سانت لويس",
+        "publishedAt": "2026-12-02T21:16:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-02-gold-late-session-3663",
     "eventKey": "gold-spot-december-2-2026-late-session",
     "slot": "23",

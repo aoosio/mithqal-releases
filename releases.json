@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-03T14:17:51.344Z",
+  "updated": "2026-12-04T14:53:05.701Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1170,6 +1170,29 @@
           "sha512": "b4442ddf4ce6f7e2afd9a3d044a14d8c13f95dedababc93758ab473b1a493107242b552a0ed3900a4cbdbf474fe1d40a3461748e994e3e7385c87b2cda8d43b2",
           "signed": false,
           "sig": "84jEKZI3rDLgqx9lo8OWrRIXvefhlykorY2X86C3mTSHN1OzgyWy6tfcmMCGE2dRKozvGSdI0q5do0Iu0XKGBg=="
+        }
+      }
+    },
+    {
+      "version": "1.51.1",
+      "date": "2026-12-04",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "حماية التفعيل المحفوظ على الحاسبة واسترجاعه تلقائياً عند تلف الملف. تنبيه واضح عند تعذّر الكتابة على القرص.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.51.1-x64.exe",
+          "size": 164630453,
+          "sha512": "76f8bb10b0e6e72ac6b89b9eb2816412eee7ead176bd3af67729ec212b3882464b7a56c0c55c48747ff077f13d7ecaa72fd663f1e8d2bc49b9bd8a130159893a",
+          "signed": false,
+          "sig": "SdYJz+4wsBb/HKBCvhw6keuUCdySgGDKZ/4uCDmJUQ8UXViwKWFTeP2bRZzWiKtP8ZeBzpuRXVaGvyUXJDrUDw=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.51.1-ia32.exe",
+          "size": 142863636,
+          "sha512": "52c90a636402c7cdf368cb434b39f8898f3db3b07914442a332fb3a2f84a1d5601d74c7c6da1bfb41420aff892d93a03f3e6fffba2e43d57446c028b6e5d03c1",
+          "signed": false,
+          "sig": "jinPtO3g/hz1kxZ1RbgtV1TiRterXOE6s8IrcyrqnA0/bCNznBODwB1vlqadgP5pRDY1zRoOas9mwTP3OVZ/Aw=="
         }
       }
     }

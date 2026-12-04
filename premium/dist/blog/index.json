@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-04-gold-evening-rebound-3768",
+    "eventKey": "gold-spot-december-4-2026-evening-rebound",
+    "slot": "20",
+    "title": "أونصة الذهب تعود إلى نحو 3,768 دولارًا مساء الجمعة",
+    "summary": "سجّل Gold API سعرًا قدره 3,768.06 دولارًا للأونصة قرب الثامنة مساءً بتوقيت بغداد، بارتفاع 129.45 دولارًا عن قراءة المزوّد قبيل الظهر.",
+    "publishedAt": "2026-12-04T17:00:34Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-04-gold-evening-rebound-3768/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-04T16:59:45Z"
+      },
+      {
+        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-04T05:36:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-us-november-jobs-report",
     "eventKey": "bls-employment-2026-11",
     "slot": "16",

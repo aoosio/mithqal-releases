@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-04-us-november-jobs-report",
+    "eventKey": "bls-employment-2026-11",
+    "slot": "16",
+    "title": "الوظائف الأميركية شبه مستقرة في تشرين الثاني والبطالة عند 4.0%",
+    "summary": "أظهر التقرير الأميركي الصادر في 4 كانون الأول أن الوظائف خارج القطاع الزراعي نقصت بنحو 6 آلاف في تشرين الثاني، فيما بلغ معدل البطالة 4.0%. وخفّض التقرير تقدير نمو الوظائف في الشهرين السابقين بمجموع 78 ألف وظيفة.",
+    "publishedAt": "2026-12-04T13:31:05Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-04-us-november-jobs-report/",
+    "sources": [
+      {
+        "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-04T13:30:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-gold-late-morning-3639",
     "eventKey": "gold-spot-december-4-2026-late-morning-reversal",
     "slot": "12",

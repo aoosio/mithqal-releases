@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-04-brent-thursday-settlement-9294",
+    "eventKey": "brent-december-3-2026-us-session-settlement",
+    "slot": "08",
+    "title": "برنت يتراجع 2.5% إلى 92.94 دولارًا للبرميل",
+    "summary": "تراجع خام برنت إلى 92.94 دولارًا للبرميل في جلسة الخميس 3 كانون الأول. وفي الجلسة نفسها ارتد عائد سندات الخزانة الأمريكية لأجل 10 سنوات من 5.01% صباحًا إلى 5.08% في وقت لاحق.",
+    "publishedAt": "2026-12-04T05:01:46.425Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-04-brent-thursday-settlement-9294/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأمريكي",
+        "publishedAt": "2026-11-19"
+      }
+    ]
+  },
+  {
     "id": "2026-12-03-gold-late-session-3757",
     "eventKey": "gold-spot-december-3-2026-late-session",
     "slot": "23",

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-04-hormuz-centcom-maritime-update",
+    "eventKey": "centcom-hormuz-maritime-announcement-2026-12-04",
+    "slot": "23",
+    "title": "القيادة الأميركية تعلن تدمير مسيّرة بحرية إيرانية في مضيق هرمز",
+    "summary": "قالت القيادة المركزية الأميركية يوم الجمعة إن قواتها دمّرت مسيّرة بحرية إيرانية في مضيق هرمز يوم الخميس 3 كانون الأول. ووصفتها بأنها ثاني حادثة من هذا النوع خلال الأسبوع.",
+    "publishedAt": "2026-12-04T20:03:12Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-04-hormuz-centcom-maritime-update/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-04T10:49:07Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-gold-evening-rebound-3768",
     "eventKey": "gold-spot-december-4-2026-evening-rebound",
     "slot": "20",

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-07-wgc-weekly-gold-gain",
+    "eventKey": "wgc-weekly-markets-bits-bullion-2026-12-07",
+    "slot": "20",
+    "title": "مجلس الذهب العالمي يرصد ارتفاع الأونصة 4% خلال الأسبوع الماضي",
+    "summary": "بحسب تقرير نُشر في 7 كانون الأول، ارتفع سعر أونصة الذهب بالدولار 4% خلال الأسبوع المنتهي يوم الجمعة 4 كانون الأول، بالتزامن مع تراجع البيتكوين 22%.",
+    "publishedAt": "2026-12-07T17:00:19Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-07-wgc-weekly-gold-gain/",
+    "sources": [
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-bits-bullion",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "2026-12-04-hormuz-centcom-maritime-update",
     "eventKey": "centcom-hormuz-maritime-announcement-2026-12-04",
     "slot": "23",

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-07-us-consumer-credit-october",
+    "eventKey": "fed-g19-consumer-credit-october-2026",
+    "slot": "23",
+    "title": "نمو الائتمان الاستهلاكي الأميركي يتباطأ إلى 1.4% في تشرين الأول",
+    "summary": "أظهرت بيانات الاحتياطي الفيدرالي الصادرة في 7 كانون الأول أن الائتمان الاستهلاكي في الولايات المتحدة نما بوتيرة سنوية قدرها 1.4% في تشرين الأول، مقابل 6.0% في أيلول بعد المراجعة.",
+    "publishedAt": "2026-12-07T20:09:28Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-07-us-consumer-credit-october/",
+    "sources": [
+      {
+        "url": "https://www.federalreserve.gov/releases/g19/20261207/default.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-07T20:00:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-wgc-weekly-gold-gain",
     "eventKey": "wgc-weekly-markets-bits-bullion-2026-12-07",
     "slot": "20",

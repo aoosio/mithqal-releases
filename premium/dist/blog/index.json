@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-08-us-treasury-yields-december-4",
+    "eventKey": "fed-h15-treasury-yields-release-2026-12-07",
+    "slot": "08",
+    "title": "عائد سندات الخزانة الأميركية لأجل 10 سنوات يتراجع إلى 5.01%",
+    "summary": "أظهرت نشرة الفيدرالي الصادرة في 7 كانون الأول تراجع العائد الأميركي لأجل 10 سنوات في جلسة الجمعة، وهبوط عائد السندات المحمية من التضخم إلى 2.90%.",
+    "publishedAt": "2026-12-08T07:18:14.872Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-08-us-treasury-yields-december-4/",
+    "sources": [
+      {
+        "url": "https://www.federalreserve.gov/releases/h15/",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-07T21:15:00Z"
+      },
+      {
+        "url": "https://fred.stlouisfed.org/series/DFII10",
+        "publisher": "بنك الاحتياطي الفيدرالي في سانت لويس",
+        "publishedAt": "2026-12-07T21:16:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-07-us-consumer-credit-october",
     "eventKey": "fed-g19-consumer-credit-october-2026",
     "slot": "23",

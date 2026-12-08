@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-08-gold-afternoon-3759",
+    "eventKey": "gold-spot-december-8-2026-baghdad-afternoon-decline",
+    "slot": "16",
+    "title": "أونصة الذهب تتراجع إلى نحو 3,759 دولارًا بعد ظهر الثلاثاء",
+    "summary": "انخفض السعر المرجعي للأونصة نحو 24 دولارًا بين قراءتين من المصدر نفسه يوم 8 كانون الأول، قبل إعلان قرار الفائدة الأميركية مساء الأربعاء بتوقيت بغداد.",
+    "publishedAt": "2026-12-08T13:33:00.898Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-08-gold-afternoon-3759/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-08T13:32:25Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-us-treasury-yields-december-4",
     "eventKey": "fed-h15-treasury-yields-release-2026-12-07",
     "slot": "08",

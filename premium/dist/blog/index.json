@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-08-us-iran-oil-shipping-sanctions",
+    "eventKey": "us-treasury-iran-oil-shipping-sanctions-december-8-2026",
+    "slot": "20",
+    "title": "الخزانة الأميركية تفرض عقوبات على شبكة تقول إنها ساعدت في نقل النفط الإيراني",
+    "summary": "أعلن وزير الخزانة الأميركي سكوت بيسنت في 8 كانون الأول عقوبات جديدة مرتبطة بشحن النفط الإيراني. ويتابع أهل الذهب أخبار الطاقة لما قد تعنيه لتوقعات التضخم والفائدة.",
+    "publishedAt": "2026-12-08T17:12:32.109Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-08-us-iran-oil-shipping-sanctions/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-08T14:43:47Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-07-01"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-gold-afternoon-3759",
     "eventKey": "gold-spot-december-8-2026-baghdad-afternoon-decline",
     "slot": "16",

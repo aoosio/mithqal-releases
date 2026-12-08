@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-08-us-iran-oil-shipping-sanctions",
+  "eventKey": "us-treasury-iran-oil-shipping-sanctions-december-8-2026",
+  "slot": "20",
+  "topic": "geopolitics",
+  "title": "الخزانة الأميركية تفرض عقوبات على شبكة تقول إنها ساعدت في نقل النفط الإيراني",
+  "summary": "أعلن وزير الخزانة الأميركي سكوت بيسنت في 8 كانون الأول عقوبات جديدة مرتبطة بشحن النفط الإيراني. ويتابع أهل الذهب أخبار الطاقة لما قد تعنيه لتوقعات التضخم والفائدة.",
+  "publishedAt": "2026-12-08T17:12:32.109Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تقرير إعلان العقوبات الأميركية المرتبطة بشحن النفط الإيراني",
+      "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512",
+      "publishedAt": "2026-12-08T14:43:47Z",
+      "reviewedAt": "2026-12-08T17:12:32.109Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "خطاب فيليب جيفرسون عن أثر صدمات الطاقة على التضخم والطلب",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+      "publishedAt": "2026-11-19",
+      "reviewedAt": "2026-12-08T17:12:32.109Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير منتصف عام 2026 عن العوامل المؤثرة في الذهب",
+      "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+      "publishedAt": "2026-07-01",
+      "reviewedAt": "2026-12-08T17:12:32.109Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "Treasury imposed sanctions on […] Viktor Baranskyi, who is accused of leading a network of front companies that has helped transport […] Iranian oil."
+    },
+    {
+      "sourceId": "fed",
+      "text": "An energy price shock can push up inflation while weighing on real incomes and demand."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Risk and uncertainty: increases demand for gold as a hedge and a portfolio diversifier."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أعلنت الخزانة الأميركية؟",
+      "paragraphs": [
+        "أعلن وزير الخزانة الأميركي سكوت بيسنت الثلاثاء 8 كانون الأول 2026 إجراءات جديدة ضد شبكة شحن مرتبطة بالنفط الإيراني، بحسب أسوشيتد برس. وشملت العقوبات فيكتور بارانسكي، الذي تتهمه الوزارة بقيادة شبكة شركات ساعدت في نقل شحنات نفط إيراني بقيمة مئات الملايين من الدولارات.",
+        "جاء الإعلان في مؤتمر صحفي في واشنطن، ضمن حملة عقوبات أميركية مستمرة منذ أشهر."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب خبر النفط؟",
+      "paragraphs": [
+        "إذا ارتفعت كلفة الطاقة لفترة، فقد تزيد الضغوط على التضخم وتضعف القدرة الشرائية، كما شرح نائب رئيس الفيدرالي فيليب جيفرسون في 19 تشرين الثاني. ويضع مجلس الذهب العالمي المخاطر الجيوسياسية وعوائد السندات والدولار ضمن العوامل التي تساعد على قراءة حركة الذهب. وقياس أثر العقوبات يحتاج إلى بيانات لاحقة عن الشحنات وأسعار الطاقة."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

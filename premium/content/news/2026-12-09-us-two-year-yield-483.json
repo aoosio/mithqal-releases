@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-09-us-two-year-yield-483",
+  "eventKey": "us-treasury-two-year-yield-2026-12-08",
+  "slot": "08",
+  "topic": "rates",
+  "title": "عائد سندات الخزانة الأميركية لأجل سنتين يرتفع إلى 4.83%",
+  "summary": "ارتفع عائد السنتين في بيانات الخزانة الأميركية ليوم 8 كانون الأول، فيما استقر عائد العشر سنوات عند 5.01%. ويصدر قرار الفائدة مساء اليوم بتوقيت بغداد.",
+  "sources": [
+    {
+      "id": "treasury",
+      "publisher": "وزارة الخزانة الأميركية",
+      "title": "بيانات العوائد اليومية لسندات الخزانة لشهر كانون الأول 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "publishedAt": "2026-12-08",
+      "reviewedVia": "official-document",
+      "reviewedAt": "2026-12-09T06:39:00.928Z"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "تقويم اجتماعات الاحتياطي الفيدرالي لشهر كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2025-06-24",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T06:39:00.928Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب كأصل استراتيجي في 2026: المخاطر والتحديات",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T06:39:00.928Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "treasury",
+      "text": "7 Dec: 2-year 4.79%, 10-year 5.01%; 8 Dec: 2-year 4.83%, 10-year 5.01%."
+    },
+    {
+      "sourceId": "fed",
+      "text": "2:00 p.m. FOMC Meeting. Two-day meeting, December 8–9."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو تغيّر بالعوائد؟",
+      "paragraphs": [
+        "تُظهر بيانات الخزانة الأميركية أن عائد السندات لأجل سنتين صعد إلى 4.83% يوم الثلاثاء 8 كانون الأول، من 4.79% يوم الاثنين. الزيادة أربع نقاط أساس، أي 0.04 نقطة مئوية. وبقي عائد السندات لأجل عشر سنوات عند 5.01% في الجدول الرسمي."
+      ],
+      "sourceIds": [
+        "treasury"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "موعد قرار الفائدة",
+      "paragraphs": [
+        "بحسب تقويم الاحتياطي الفيدرالي، يختتم البنك اجتماعه اليوم الأربعاء 9 كانون الأول. موعد إعلان القرار الساعة 10 مساءً بتوقيت بغداد، ويليه المؤتمر الصحفي الساعة 10:30 مساءً."
+      ],
+      "sourceIds": [
+        "fed"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب عوائد السندات؟",
+      "paragraphs": [
+        "الذهب بحد ذاته ما يدفع فائدة دورية. لذلك تدخل عوائد السندات في المقارنة عند المستثمر اللي يوازن بين الاحتفاظ بالذهب والأصول اللي تعطيه دخلًا دوريًا. بيانات العوائد تقيس حركة سوق السندات، واتجاه الأونصة يعتمد أيضًا على عوامل مثل الطلب على الذهب وحركة الدولار."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-09T06:39:00.928Z"
+}

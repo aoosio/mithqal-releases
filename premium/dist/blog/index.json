@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-09-us-two-year-yield-483",
+    "eventKey": "us-treasury-two-year-yield-2026-12-08",
+    "slot": "08",
+    "title": "عائد سندات الخزانة الأميركية لأجل سنتين يرتفع إلى 4.83%",
+    "summary": "ارتفع عائد السنتين في بيانات الخزانة الأميركية ليوم 8 كانون الأول، فيما استقر عائد العشر سنوات عند 5.01%. ويصدر قرار الفائدة مساء اليوم بتوقيت بغداد.",
+    "publishedAt": "2026-12-09T06:39:00.928Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-09-us-two-year-yield-483/",
+    "sources": [
+      {
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "publisher": "وزارة الخزانة الأميركية",
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08-us-iran-oil-shipping-sanctions",
     "eventKey": "us-treasury-iran-oil-shipping-sanctions-december-8-2026",
     "slot": "20",

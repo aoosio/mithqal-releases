@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-09-us-existing-home-sales-november",
+    "eventKey": "nar-existing-home-sales-2026-11-release",
+    "slot": "20",
+    "title": "مبيعات المنازل القائمة في أميركا تهبط إلى أبطأ وتيرة منذ 2010",
+    "summary": "انخفضت مبيعات المنازل القائمة 6.2% في تشرين الثاني مقارنةً بتشرين الأول، إلى وتيرة سنوية قدرها 3.49 ملايين منزل، بحسب بيانات نُشرت الأربعاء 9 كانون الأول.",
+    "publishedAt": "2026-12-09T17:01:14.204Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-09-us-existing-home-sales-november/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+        "publisher": "الاحتياطي الفيدرالي في سانت لويس",
+        "publishedAt": "2026-12-03T17:03:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-iraq-proposes-us-iran-mediation",
     "eventKey": "iraq-regional-mediation-proposal-us-iran-december-9-2026",
     "slot": "16",

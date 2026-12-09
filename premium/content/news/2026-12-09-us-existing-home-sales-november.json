@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-09-us-existing-home-sales-november",
+  "eventKey": "nar-existing-home-sales-2026-11-release",
+  "slot": "20",
+  "topic": "rates",
+  "title": "مبيعات المنازل القائمة في أميركا تهبط إلى أبطأ وتيرة منذ 2010",
+  "summary": "انخفضت مبيعات المنازل القائمة 6.2% في تشرين الثاني مقارنةً بتشرين الأول، إلى وتيرة سنوية قدرها 3.49 ملايين منزل، بحسب بيانات نُشرت الأربعاء 9 كانون الأول.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تقرير 9 كانون الأول عن بيانات مبيعات المنازل القائمة في أميركا",
+      "url": "https://apnews.com/article/home-sales-federal-reserve-interest-rates-0fa99c8ae5e6fcb3600b8ed7f3c9cc72",
+      "publishedAt": "2026-12-09",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T17:01:14.204Z"
+    },
+    {
+      "id": "fred",
+      "publisher": "الاحتياطي الفيدرالي في سانت لويس",
+      "title": "متوسط فائدة الرهن العقاري الثابت لأجل 30 سنة في أميركا",
+      "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+      "publishedAt": "2026-12-03T17:03:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T17:01:14.204Z"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "تقويم اجتماعات الاحتياطي الفيدرالي لشهر كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2025-06-24",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T17:01:14.204Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب كأصل استراتيجي في 2026",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T17:01:14.204Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "fell 6.2% last month from October to a seasonally adjusted annual rate of 3.49 million units"
+    },
+    {
+      "sourceId": "fred",
+      "text": "2026-12-03: 7.21 | Percent, Not Seasonally Adjusted | Weekly"
+    },
+    {
+      "sourceId": "fed",
+      "text": "2:00 p.m. FOMC Meeting. Two-day meeting, December 8–9."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تراجعت مبيعات المنازل؟",
+      "paragraphs": [
+        "أفادت أسوشيتد برس، نقلًا عن الرابطة الوطنية للوسطاء العقاريين، بأن مبيعات المنازل القائمة تراجعت 6.2% على أساس شهري و14.7% على أساس سنوي. وبلغت 3.49 ملايين منزل بالمعدل السنوي بعد التعديل الموسمي، وهي أبطأ وتيرة منذ تموز 2010. الرقم يعبّر عن الوتيرة لو استمر معدل الشهر عامًا كاملًا."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "الفائدة وسياق متابعة الذهب",
+      "paragraphs": [
+        "جاءت البيانات بينما ظلّ متوسط فائدة الرهن العقاري الثابت لأجل 30 سنة عند 7.21% في قراءة 3 كانون الأول. ويترقّب المتابعون قرار الاحتياطي الفيدرالي عند الساعة 10 مساءً بتوقيت بغداد.",
+        "تدخل عوائد السندات في المقارنة بين الأصول التي تعطي دخلًا دوريًا والذهب الذي لا يدفع فائدة. لذلك يتابع أهل السوق بيانات الاقتراض وقرارات الفائدة ضمن الصورة الأوسع لحركة الأونصة."
+      ],
+      "sourceIds": [
+        "fred",
+        "fed",
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-09T17:01:14.204Z"
+}

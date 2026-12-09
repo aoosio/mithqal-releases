@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-09-iraq-proposes-us-iran-mediation",
+  "eventKey": "iraq-regional-mediation-proposal-us-iran-december-9-2026",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "العراق يقترح وساطة إقليمية بين واشنطن وطهران",
+  "summary": "طرح وزير الخارجية فؤاد حسين تشكيل مجموعة من وزراء خارجية المنطقة للوساطة بين الولايات المتحدة وإيران، عقب مباحثات مع نظيره الإيراني في بغداد الأربعاء 9 كانون الأول.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "مباحثات وزيري خارجية العراق وإيران في تغطية 9 كانون الأول",
+      "url": "https://apnews.com/article/saudi-kingdom-centre-houthis-hezbollah-beirut-december-9-2026-f0f67d90b31e6e844d23e8f4b19c3663",
+      "publishedAt": "2026-12-09",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T13:06:02.910Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير منتصف 2026 عن العوامل المؤثرة في الذهب",
+      "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+      "publishedAt": "2026-07-01",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T13:06:02.910Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "could mediate between the United States and Iran"
+    },
+    {
+      "sourceId": "ap",
+      "text": "a meeting between Iran, Iraq and the six Gulf Arab countries"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Elevated geopolitical risk and market volatility explain a significant portion of the movement in price."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو اقترحت بغداد؟",
+      "paragraphs": [
+        "قال وزير الخارجية العراقي فؤاد حسين بعد لقائه نظيره الإيراني عباس عراقجي في بغداد إن العراق يقترح تشكيل مجموعة من وزراء خارجية المنطقة للمساعدة في التوصل إلى تسوية عبر التفاوض بين واشنطن وطهران. وطرح أيضًا عقد اجتماع يجمع العراق وإيران ودول الخليج العربية الست لبحث الأمن الإقليمي.",
+        "وبحسب أسوشيتد برس، بحث الوزيران وضع المعابر البرية بين العراق وإيران. وجاءت المباحثات وسط استمرار القيود على الشحن عبر مضيق هرمز."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يهم الخبر متابعي الذهب؟",
+      "paragraphs": [
+        "يضع مجلس الذهب العالمي التوترات السياسية ضمن العوامل التي قد تؤثر في طلب المستثمرين على الذهب، إلى جانب الدولار وعوائد السندات. والمبادرة العراقية ما زالت في مرحلة الطرح، وتظل مواعيد أي اجتماعات ومشاركة الأطراف رهن الإعلان عنها."
+      ],
+      "sourceIds": [
+        "wgc",
+        "ap"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-09T13:06:02.910Z"
+}

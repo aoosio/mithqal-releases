@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-09-gold-midday-rebound-3777",
+    "eventKey": "gold-spot-2026-12-09-baghdad-midday-rebound",
+    "slot": "12",
+    "title": "أونصة الذهب تسترد نحو 18 دولارًا وتصل إلى 3,777 دولارًا ظهر الأربعاء",
+    "summary": "بلغ السعر المرجعي للأونصة 3,776.75 دولارًا عند 12:06 ظهرًا بتوقيت بغداد يوم 9 كانون الأول. الزيادة نحو 0.47% قياسًا بقراءة عصر الثلاثاء من المصدر نفسه.",
+    "publishedAt": "2026-12-09T09:06:53.251Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-09-gold-midday-rebound-3777/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-09T09:06:05Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-07"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-us-two-year-yield-483",
     "eventKey": "us-treasury-two-year-yield-2026-12-08",
     "slot": "08",

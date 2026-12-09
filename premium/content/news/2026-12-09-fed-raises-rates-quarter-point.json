@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-09-fed-raises-rates-quarter-point",
+  "eventKey": "fomc-december-9-2026-policy-decision",
+  "slot": "23",
+  "topic": "rates",
+  "title": "الفيدرالي الأميركي يرفع الفائدة ربع نقطة إلى نطاق 4%–4.25%",
+  "summary": "صوّت أعضاء لجنة السياسة النقدية الـ12 لصالح رفع الفائدة مساء الأربعاء 9 كانون الأول. وأظهر ملخص التوقعات ارتفاع التقدير الوسيط للفائدة بنهاية 2027 إلى 4.6%.",
+  "sources": [
+    {
+      "id": "fed-statement",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان لجنة السياسة النقدية الصادر في 9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T20:05:50.012Z"
+    },
+    {
+      "id": "fed-projections",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "ملخص التوقعات الاقتصادية لاجتماع كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedVia": "official-document",
+      "reviewedAt": "2026-12-09T20:05:50.012Z"
+    },
+    {
+      "id": "fed-october",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة في 28 تشرين الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publishedAt": "2026-10-28T18:00:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T20:05:50.012Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الذهب كأصل استراتيجي في 2026",
+      "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+      "publishedAt": "2026-02-04",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-09T20:05:50.012Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "fed-statement",
+      "text": "12-0 vote; raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent"
+    },
+    {
+      "sourceId": "fed-projections",
+      "text": "Table 1: 2027 median federal funds rate 4.6%, September 4.1%; 2027 median PCE inflation 2.4%, September 2.3%."
+    },
+    {
+      "sourceId": "fed-october",
+      "text": "maintain the target range for the federal funds rate at 3-3/4 to 4 percent"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "it does not provide a regular income"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد رفع الفيدرالي الفائدة؟",
+      "paragraphs": [
+        "رفع الاحتياطي الفيدرالي الأميركي النطاق المستهدف للفائدة ربع نقطة مئوية، من 3.75%–4% إلى 4%–4.25%. صدر القرار عند الساعة 10 مساءً بتوقيت بغداد يوم الأربعاء 9 كانون الأول، وبموافقة أعضاء اللجنة الـ12. وقال البنك إن التضخم ما زال مرتفعًا وإن الخطوة تدعم عودته إلى هدف 2%."
+      ],
+      "sourceIds": [
+        "fed-statement",
+        "fed-october"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شنو تغيّر في توقعات 2027؟",
+      "paragraphs": [
+        "بلغ التقدير الوسيط للفائدة في نهاية 2027 نحو 4.6%، مقارنةً بـ4.1% في توقعات أيلول. وارتفع التقدير الوسيط لتضخم نفقات الاستهلاك الشخصي لعام 2027 إلى 2.4% من 2.3%. هذه تقديرات المشاركين في الاجتماع، والقرارات المقبلة تُتخذ في اجتماعاتها."
+      ],
+      "sourceIds": [
+        "fed-projections"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يهم القرار أهل الذهب؟",
+      "paragraphs": [
+        "الذهب ما يدفع فائدة دورية. لذلك تساعد متابعة عوائد السندات بعد القرار على فهم المقارنة التي يجريها المستثمر بين الاحتفاظ بالذهب والأصول التي تعطيه دخلًا. ويظل الطلب على الذهب من العوامل التي تدخل في تسعير الأونصة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-09T20:05:50.012Z"
+}

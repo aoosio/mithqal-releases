@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-09-fed-raises-rates-quarter-point",
+    "eventKey": "fomc-december-9-2026-policy-decision",
+    "slot": "23",
+    "title": "الفيدرالي الأميركي يرفع الفائدة ربع نقطة إلى نطاق 4%–4.25%",
+    "summary": "صوّت أعضاء لجنة السياسة النقدية الـ12 لصالح رفع الفائدة مساء الأربعاء 9 كانون الأول. وأظهر ملخص التوقعات ارتفاع التقدير الوسيط للفائدة بنهاية 2027 إلى 4.6%.",
+    "publishedAt": "2026-12-09T20:05:50.012Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-09-fed-raises-rates-quarter-point/",
+    "sources": [
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-10-28T18:00:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset/risks-challenges",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-02-04"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-us-existing-home-sales-november",
     "eventKey": "nar-existing-home-sales-2026-11-release",
     "slot": "20",

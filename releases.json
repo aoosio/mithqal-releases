@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-04T14:53:05.701Z",
+  "updated": "2026-12-09T16:11:42.795Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1193,6 +1193,29 @@
           "sha512": "52c90a636402c7cdf368cb434b39f8898f3db3b07914442a332fb3a2f84a1d5601d74c7c6da1bfb41420aff892d93a03f3e6fffba2e43d57446c028b6e5d03c1",
           "signed": false,
           "sig": "jinPtO3g/hz1kxZ1RbgtV1TiRterXOE6s8IrcyrqnA0/bCNznBODwB1vlqadgP5pRDY1zRoOas9mwTP3OVZ/Aw=="
+        }
+      }
+    },
+    {
+      "version": "1.52.0",
+      "date": "2026-12-09",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "تسديد المورد حسب الفاتورة والقطعة أو على الحساب، وتحسين كلفة الأجور والمصاريف والزبائن والمخزون.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.52.0-x64.exe",
+          "size": 165054518,
+          "sha512": "6deae09cf76257d0f04a3066cb82df2dbde9c3c1df1db2d5bae7b3e89f37aef8255ceb63c03e07b1eefe9e0c64282d4912215e474719e2bc0a66c46dcf1a73ed",
+          "signed": false,
+          "sig": "8tfovCLHqR+cUs/uxxIY/Zup8S9nTLOYYCrWmFwdyWMaeRQQRYSO+ba+Tr/+MKb4pVo+bBtSj5HYl1WHAV2yCA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.52.0-ia32.exe",
+          "size": 143287921,
+          "sha512": "abd5eea6294da35294158047eb45d991eed2517d8704f00ed2132fe59e2cc41a248705590d05cb21f878c07b45d016e4743f3f541c9cbba0fc6fe20f97cbcf7b",
+          "signed": false,
+          "sig": "r7ifwhJ3wDzNV9cveToiTUz72kjILIQZ2+oR1HheqRs3xgeyOORR9VXzp3IlDcWGCAR/8pBoWgPvODw3mVbHAg=="
         }
       }
     }

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-10-us-ten-year-yield-496",
+    "eventKey": "us-treasury-ten-year-market-yield-december-9-2026-late-session",
+    "slot": "12",
+    "title": "عائد السندات الأميركية لأجل 10 سنوات يتراجع إلى 4.96% في التعاملات المتأخرة",
+    "summary": "عاد عائد السندات الأميركية لأجل 10 سنوات إلى 4.96% في تعاملات الأربعاء المتأخرة، بعد بلوغه 4.99% عقب إعلان قرار الفائدة.",
+    "publishedAt": "2026-12-10T09:08:05.897Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-10-us-ten-year-yield-496/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-09T21:05:00Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-08-04T00:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-09-fed-raises-rates-quarter-point",
     "eventKey": "fomc-december-9-2026-policy-decision",
     "slot": "23",

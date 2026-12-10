@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-10-us-ten-year-yield-496",
+  "eventKey": "us-treasury-ten-year-market-yield-december-9-2026-late-session",
+  "slot": "12",
+  "topic": "rates",
+  "title": "عائد السندات الأميركية لأجل 10 سنوات يتراجع إلى 4.96% في التعاملات المتأخرة",
+  "summary": "عاد عائد السندات الأميركية لأجل 10 سنوات إلى 4.96% في تعاملات الأربعاء المتأخرة، بعد بلوغه 4.99% عقب إعلان قرار الفائدة.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "متابعة وول ستريت وعوائد السندات في جلسة 9 كانون الأول",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+      "publishedAt": "2026-12-09T21:05:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-10T09:07:45.843Z"
+    },
+    {
+      "id": "bls",
+      "publisher": "مكتب إحصاءات العمل الأميركي",
+      "title": "جدول نشر المؤشرات الأميركية لشهر كانون الأول 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "publishedAt": "2026-12-07",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-10T09:07:45.843Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق الطلب على الذهب في التقرير الفصلي للربع الثاني من 2026",
+      "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2026/outlook",
+      "publishedAt": "2026-08-04T00:00:00Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-10T09:07:45.843Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "rose to 4.99% immediately after the Fed’s announcement before later falling back to 4.96%"
+    },
+    {
+      "sourceId": "bls",
+      "text": "10 Consumer Price Index November 2026 08:30 AM. All times on calendar are Eastern Time."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Higher real yields and shifting expectations for monetary policy could restrain Q3 flows."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تغيّر العائد خلال الجلسة؟",
+      "paragraphs": [
+        "بحسب متابعة أسوشيتد برس لجلسة الأربعاء 9 كانون الأول، اقترب عائد سندات الخزانة الأميركية لأجل 10 سنوات من 4.96% في الصباح بتوقيت نيويورك. وصعد إلى 4.99% مباشرة بعد إعلان قرار الفائدة، ثم عاد إلى 4.96% في التعاملات المتأخرة، بانخفاض 3 نقاط أساس عن قراءة ما بعد الإعلان.",
+        "هذه قراءة تداول للعائد خلال الجلسة. واليوم الخميس 10 كانون الأول، ينشر مكتب إحصاءات العمل الأميركي مؤشر أسعار المستهلك لشهر تشرين الثاني عند الساعة 4:30 عصرًا بتوقيت بغداد، وفق جدول النشر الرسمي."
+      ],
+      "sourceIds": [
+        "ap",
+        "bls"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "لماذا يتابع أهل الذهب عوائد السندات؟",
+      "paragraphs": [
+        "السندات تعطي عائدًا، والذهب ما يدرّ فائدة دورية. لذلك ينظر المتابعون إلى العائد الحقيقي، أي العائد بعد أخذ التضخم بالحسبان، عند مقارنة كلفة الاحتفاظ بالذهب مع بدائل مثل السندات. وقراءة العائد الاسمي خلال جلسة واحدة تبقى جزءًا من الصورة التي يتابعها السوق إلى جانب بيانات التضخم وسعر الدولار."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10T09:08:05.897Z"
+}

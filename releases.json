@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-12T11:29:29.353Z",
+  "updated": "2026-12-12T11:57:01.663Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1262,6 +1262,29 @@
           "sha512": "03efee8dad380f4e48851f3f8ce3140d64b9863263bb0ac730af6de5f0ed60eb7d0e5edda5cea3bdd3f971a5c47274d8d5697dd1338d1e2a44c6f5410d55933c",
           "signed": false,
           "sig": "3Rj+MMWYbeT/j05SSkCnJQq7uDQIVN3XuInalwB5WPJ00rcKzjDHMg9gXR/MgKZ8/v36+H2Xwutr0+GM9V2DDQ=="
+        }
+      }
+    },
+    {
+      "version": "1.53.2",
+      "date": "2026-12-12",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "إعدام القطعة وخصم وزنها بحركة واحدة، وتنبيه تغيّر وزن الذهب بعد الإغلاق، ودقة فروق العملات ومجاميع المصاريف.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.53.2-x64.exe",
+          "size": 165454453,
+          "sha512": "685044761883c26ca884d556ce331da15b73da9cd6a42790c5b05a274a12ff23415a1378e7d9602e70a5355ddfb74a7c1c41afe49b6af281c005e60b63682027",
+          "signed": false,
+          "sig": "ENY6mNpsJ/4iUiT4UUpsQjrVdL7pegMX8dGRd9/kGH2M85yJWl9Ln4cDD2uWDIFxEa7LRHB2ygf4yEPnmF8hDQ=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.53.2-ia32.exe",
+          "size": 143687935,
+          "sha512": "c43f8b07d665f9c9e6d86a5d744098f8ec9e3014e48163db84c157640d04d4486963fc475c84c04a9bfe0da83c67c7729ee170c6c8fca5849993fe78ae5e9317",
+          "signed": false,
+          "sig": "FkUQpqorok9rnJ+2us5xD8+wvoY9ev9dwDruvRNAahj7hwH4rYbujheNmEDv4j/O/AWRS9Ask+qlKy4+SBQ3Dg=="
         }
       }
     }

@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-12-hormuz-tanker-ukmto-warning",
+  "eventKey": "ukmto-hormuz-outbound-tanker-2026-12-11-warning-240-26",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "بلاغ بريطاني عن إصابة ناقلة في مضيق هرمز والطاقم بخير",
+  "summary": "أعلنت هيئة عمليات التجارة البحرية البريطانية إصابة ناقلة أثناء مغادرتها مضيق هرمز يوم 11 كانون الأول، وأفادت بسلامة الطاقم.",
+  "publishedAt": "2026-12-12T13:05:52.387Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تغطية 12 كانون الأول للبلاغ البحري البريطاني بشأن ناقلة في مضيق هرمز",
+      "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+      "publishedAt": "2026-12-12T09:56:50Z",
+      "reviewedAt": "2026-12-12T13:05:38.352Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق الطلب على الذهب في الربع الرابع من 2026",
+      "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+      "publishedAt": "2026-11-03",
+      "reviewedAt": "2026-12-12T13:05:38.352Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "A tanker was struck by an unknown projectile"
+    },
+    {
+      "sourceId": "ap",
+      "text": "The AP could not independently verify those claims."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "inflation risks, geopolitics and financial market stress may provide support"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو ورد في البلاغ؟",
+      "paragraphs": [
+        "نقلت أسوشيتد برس السبت 12 كانون الأول عن هيئة عمليات التجارة البحرية البريطانية أن ناقلة أُصيبت بمقذوف مجهول أثناء خروجها من مضيق هرمز مساء الجمعة. وأفادت الهيئة بسلامة جميع أفراد الطاقم، وقالت إنه لم يرد بلاغ عن أثر بيئي.",
+        "وفي رواية منفصلة، قال الحرس الثوري الإيراني إن ناقلة نفط كبيرة تعرضت لحريق الجمعة. ولم تتمكن أسوشيتد برس من التحقق من تلك الرواية بصورة مستقلة، وقالت إن الصلة بين البلاغين غير واضحة."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب أخبار هرمز؟",
+      "paragraphs": [
+        "يرى مجلس الذهب العالمي أن التوترات الجيوسياسية ومخاطر التضخم قد تدعم الطلب الاستثماري على الذهب، فيما قد تضغط عليه الفائدة المرتفعة وقوة الدولار. لذلك يتابع سوق الذهب أخبار الشحن والطاقة إلى جانب بيانات التضخم والعوائد. والبلاغ البحري يوثّق الحادث، بينما تحتاج معرفة أثره في الإمدادات أو في سعر الأونصة إلى بيانات السوق."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

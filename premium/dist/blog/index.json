@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-12-hormuz-tanker-ukmto-warning",
+    "eventKey": "ukmto-hormuz-outbound-tanker-2026-12-11-warning-240-26",
+    "slot": "16",
+    "title": "بلاغ بريطاني عن إصابة ناقلة في مضيق هرمز والطاقم بخير",
+    "summary": "أعلنت هيئة عمليات التجارة البحرية البريطانية إصابة ناقلة أثناء مغادرتها مضيق هرمز يوم 11 كانون الأول، وأفادت بسلامة الطاقم.",
+    "publishedAt": "2026-12-12T13:05:52.387Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-12-hormuz-tanker-ukmto-warning/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-12T09:56:50Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-ukraine-russia-holiday-truces",
     "eventKey": "ukraine-russia-2026-december-holiday-truce-prisoner-exchange",
     "slot": "12",

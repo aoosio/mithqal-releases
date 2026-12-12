@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-09T16:11:42.795Z",
+  "updated": "2026-12-12T10:38:12.659Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1216,6 +1216,29 @@
           "sha512": "abd5eea6294da35294158047eb45d991eed2517d8704f00ed2132fe59e2cc41a248705590d05cb21f878c07b45d016e4743f3f541c9cbba0fc6fe20f97cbcf7b",
           "signed": false,
           "sig": "r7ifwhJ3wDzNV9cveToiTUz72kjILIQZ2+oR1HheqRs3xgeyOORR9VXzp3IlDcWGCAR/8pBoWgPvODw3mVbHAg=="
+        }
+      }
+    },
+    {
+      "version": "1.53.0",
+      "date": "2026-12-12",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "اختيار مصدر الذهب عند تسديد المورد وربط التسديدات السابقة بمخزونها.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.53.0-x64.exe",
+          "size": 165491249,
+          "sha512": "cb382ad5c9d2e0c8e1680b3a53598d820fe82bda992863c42a4ad6817c19f7fa203f4d10f426c1d845be904c50f9d8bebbfda24f51d9bd81e14b0d41993e472e",
+          "signed": false,
+          "sig": "rJpzI+8mwwsDF3+iNEU9GWSJmxWVAh2l07zsCwhvet8T4hrOYInXIAbGzj2xYY051VincCITKH6tYmYzeD+jCA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.53.0-ia32.exe",
+          "size": 143724638,
+          "sha512": "f5a14ee92e880e0585e738e0633f54bb127fcfeeb1f6051fa5c450d3577ea3dcdc8b2a089d2164aaf0bb6d9c85feb2367def9adff4bda489fdb653b0a7ed70a7",
+          "signed": false,
+          "sig": "4GS3rm9yK8930PVLEr7aO7JV9TI4fr5c8Cjz7SrAikw7oDyOAG85gtY87pvdd6TIlAq1b0/KRT3+f6RsFlFnAA=="
         }
       }
     }

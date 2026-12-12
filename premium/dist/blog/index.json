@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-12-ukraine-russia-holiday-truces",
+    "eventKey": "ukraine-russia-2026-december-holiday-truce-prisoner-exchange",
+    "slot": "12",
+    "title": "كييف تؤيّد هدنتين مؤقتتين مع روسيا وزيلينسكي يجدّد دعوة ترامب لزيارة أوكرانيا",
+    "summary": "جدّد الرئيس الأوكراني دعوته لترامب السبت 12 كانون الأول. وجاء ذلك بعد إعلان هدنتين خلال عطلة رأس السنة وعيد الميلاد الأرثوذكسي، وترتيبات لتبادل 3,404 أسرى.",
+    "publishedAt": "2026-12-12T09:05:31.506Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-12-ukraine-russia-holiday-truces/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-12T08:25:59Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-07-01"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-us-november-cpi-37",
     "eventKey": "bls-cpi-2026-11-release",
     "slot": "08",

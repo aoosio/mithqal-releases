@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-12-ukraine-russia-holiday-truces",
+  "eventKey": "ukraine-russia-2026-december-holiday-truce-prisoner-exchange",
+  "slot": "12",
+  "topic": "geopolitics",
+  "title": "كييف تؤيّد هدنتين مؤقتتين مع روسيا وزيلينسكي يجدّد دعوة ترامب لزيارة أوكرانيا",
+  "summary": "جدّد الرئيس الأوكراني دعوته لترامب السبت 12 كانون الأول. وجاء ذلك بعد إعلان هدنتين خلال عطلة رأس السنة وعيد الميلاد الأرثوذكسي، وترتيبات لتبادل 3,404 أسرى.",
+  "publishedAt": "2026-12-12T09:05:31.506Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "متابعة 12 كانون الأول لدعوة زيلينسكي وترتيبات الهدنتين وتبادل الأسرى",
+      "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+      "publishedAt": "2026-12-12T08:25:59Z",
+      "reviewedAt": "2026-12-12T09:05:31.506Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير منتصف 2026 عن العوامل المؤثرة في الذهب",
+      "url": "https://www.gold.org/goldhub/research/gold-mid-year-outlook-2026",
+      "publishedAt": "2026-07-01",
+      "reviewedAt": "2026-12-12T09:05:31.506Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "from Dec. 31 through Jan. 2 and from Jan. 6 through Jan. 8"
+    },
+    {
+      "sourceId": "ap",
+      "text": "exchange 1,702 Ukrainian prisoners for an equal number of Russians"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Elevated geopolitical risk and market volatility explain a significant portion of the movement in price."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "متى تبدأ الهدنتان وشكم أسير يشمل التبادل؟",
+      "paragraphs": [
+        "جدّد الرئيس الأوكراني فولوديمير زيلينسكي، فجر السبت 12 كانون الأول، دعوته للرئيس الأميركي دونالد ترامب لزيارة أوكرانيا. وبحسب أسوشيتد برس، أبدت كييف دعمها لهدنتين مؤقتتين أعلن ترامب الجمعة أن الرئيس الروسي فلاديمير بوتين وافق عليهما.",
+        "الفترة الأولى من 31 كانون الأول إلى 2 كانون الثاني، والثانية من 6 إلى 8 كانون الثاني. وبقيت فترة إضافية من 24 إلى 26 كانون الأول قيد البحث. ويشمل التبادل المعلن 1,702 أسير من كل طرف، بإجمالي 3,404 أسرى. وقال مساعد للرئيس الروسي إن عودتهم مرتقبة يومي 15 و16 كانون الأول."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب أخبار الهدنة؟",
+      "paragraphs": [
+        "تغيّر المخاطر السياسية واحد من العوامل التي يتابعها سوق الذهب إلى جانب الدولار وعوائد السندات. ويشير مجلس الذهب العالمي في تقرير منتصف 2026 إلى أن المخاطر الجيوسياسية وتقلب الأسواق أسهما في تحركات الذهب خلال النصف الأول من السنة. المواعيد المعلنة تخص وقفًا مؤقتًا للقتال، ويبقى التنفيذ هو التطور الذي يمكن متابعته في الأيام المحددة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

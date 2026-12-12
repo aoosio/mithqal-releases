@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-12T10:38:12.659Z",
+  "updated": "2026-12-12T11:29:29.353Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1239,6 +1239,29 @@
           "sha512": "f5a14ee92e880e0585e738e0633f54bb127fcfeeb1f6051fa5c450d3577ea3dcdc8b2a089d2164aaf0bb6d9c85feb2367def9adff4bda489fdb653b0a7ed70a7",
           "signed": false,
           "sig": "4GS3rm9yK8930PVLEr7aO7JV9TI4fr5c8Cjz7SrAikw7oDyOAG85gtY87pvdd6TIlAq1b0/KRT3+f6RsFlFnAA=="
+        }
+      }
+    },
+    {
+      "version": "1.53.1",
+      "date": "2026-12-12",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "ترتيب شاشة المصاريف وفلاترها وتحديث الدرس التعليمي.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.53.1-x64.exe",
+          "size": 165453645,
+          "sha512": "8bd63b6d8526371c3e0c465f75eeb79594808c74989fe517fd18312bc00eaa413985e58df993e6aaacda9c414a177e5838ad158145e3a40c36c159ea4e54d3b3",
+          "signed": false,
+          "sig": "ZQLd1QKY2gTfNOSna6IZ/3ed3iuxxAQ0+W1P6N9LO77a+6AOHJNwWot9rb87RFVlzYPVlCCfXzupHrtyyvaEDQ=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.53.1-ia32.exe",
+          "size": 143686987,
+          "sha512": "03efee8dad380f4e48851f3f8ce3140d64b9863263bb0ac730af6de5f0ed60eb7d0e5edda5cea3bdd3f971a5c47274d8d5697dd1338d1e2a44c6f5410d55933c",
+          "signed": false,
+          "sig": "3Rj+MMWYbeT/j05SSkCnJQq7uDQIVN3XuInalwB5WPJ00rcKzjDHMg9gXR/MgKZ8/v36+H2Xwutr0+GM9V2DDQ=="
         }
       }
     }

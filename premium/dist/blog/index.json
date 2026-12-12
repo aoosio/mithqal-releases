@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-12-us-november-cpi-37",
+    "eventKey": "bls-cpi-2026-11-release",
+    "slot": "08",
+    "title": "التضخم الأميركي يسجّل 3.7% سنويًا رغم انخفاض الأسعار في تشرين الثاني",
+    "summary": "هبط مؤشر أسعار المستهلك الأميركي 0.1% في تشرين الثاني مقارنةً بتشرين الأول، فيما بقي أعلى بـ3.7% عن الشهر نفسه من العام الماضي. وكان البنزين أكبر مساهم في التراجع الشهري.",
+    "publishedAt": "2026-12-12T05:00:02.557Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-12-us-november-cpi-37/",
+    "sources": [
+      {
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-10T13:30:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/outlook",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-10-us-ten-year-yield-496",
     "eventKey": "us-treasury-ten-year-market-yield-december-9-2026-late-session",
     "slot": "12",

@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-12-us-stopgap-funding-march",
+  "eventKey": "us-stopgap-funding-bill-signed-2026-12-12",
+  "slot": "20",
+  "topic": "market",
+  "title": "ترامب يوقّع قانونًا يتفادى إغلاق الحكومة الأميركية ويموّل معظم الوكالات حتى 19 آذار",
+  "summary": "وقّع الرئيس الأميركي قانون التمويل المؤقت السبت 12 كانون الأول. وتهمّ استمرارية عمل الوكالات متابعي الذهب لأن انقطاع التمويل سبق أن أخّر صدور بيانات الوظائف الأميركية.",
+  "publishedAt": "2026-12-12T18:12:02Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "ترامب يوقّع قانون التمويل والموعد المقبل في آذار",
+      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+      "publishedAt": "2026-12-12T17:59:34Z",
+      "reviewedAt": "2026-12-12T18:12:02Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "bls",
+      "publisher": "مكتب إحصاءات العمل الأميركي",
+      "title": "تقرير الوظائف لشهر تشرين الثاني 2025 وأثر انقطاع التمويل",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12162025.htm",
+      "publishedAt": "2025-12-16T13:30:00Z",
+      "reviewedAt": "2026-12-12T18:12:02Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "نظرة مجلس الذهب العالمي إلى سوق الذهب في 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-12T18:12:02Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "funds most federal agencies through March 19"
+    },
+    {
+      "sourceId": "bls",
+      "text": "Publication of November 2025 data was delayed by more than a week because of a lapse in federal appropriations"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Proxies include interest rates and the relative strength of currencies."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو شمل قانون التمويل؟",
+      "paragraphs": [
+        "وقّع الرئيس الأميركي دونالد ترامب يوم السبت 12 كانون الأول 2026 قانونًا لتفادي إغلاق الحكومة. ويمدّد القانون تمويل معظم الوكالات الاتحادية حتى 19 آذار 2027. وكان مجلس الشيوخ قد أقرّه مساء الجمعة قبل انتهاء مهلة التمويل.",
+        "وبحسب أسوشيتد برس، خصّص القانون تمويلًا لسنة مالية كاملة لوزارة شؤون المحاربين القدامى ومشاريع الإنشاءات العسكرية والسلطة التشريعية. ويظلّ 19 آذار موعد انتهاء التمويل لمعظم الوكالات الأخرى."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يهمّ متابعي الذهب؟",
+      "paragraphs": [
+        "في إغلاق سابق، قال مكتب إحصاءات العمل الأميركي إن انقطاع التمويل أخّر نشر بيانات الوظائف لتشرين الثاني 2025 أكثر من أسبوع. مواعيد هذه التقارير تهمّ السوق لأن أرقام الوظائف والتضخم تدخل في تقدير مسار الفائدة الأميركية.",
+        "ويضع مجلس الذهب العالمي الفائدة وقوة الدولار ضمن عوامل تسعير الأونصة. صلة الخبر بالذهب هنا هي استمرارية صدور البيانات التي يراقبها السوق."
+      ],
+      "sourceIds": [
+        "bls",
+        "wgc"
+      ]
+    }
+  ]
+}

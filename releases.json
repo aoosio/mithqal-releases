@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-12T11:57:01.663Z",
+  "updated": "2026-12-13T13:56:29.831Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1285,6 +1285,29 @@
           "sha512": "c43f8b07d665f9c9e6d86a5d744098f8ec9e3014e48163db84c157640d04d4486963fc475c84c04a9bfe0da83c67c7729ee170c6c8fca5849993fe78ae5e9317",
           "signed": false,
           "sig": "FkUQpqorok9rnJ+2us5xD8+wvoY9ev9dwDruvRNAahj7hwH4rYbujheNmEDv4j/O/AWRS9Ask+qlKy4+SBQ3Dg=="
+        }
+      }
+    },
+    {
+      "version": "1.54.0",
+      "date": "2026-12-13",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "إثبات العمليات بصور أو ملفات PDF، ومرتجعات البيع للمورد، والعربون وتخصيصه، ونقل الدين والأجور وتصحيح مصدر تسليم الذهب وأرشفة الموردين.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.54.0-x64.exe",
+          "size": 172054840,
+          "sha512": "c4d24c2df8ed1001c120a1648ee0d5f908cfd387cd75bc8d3bab0c8787c5e49f0788305dc474c7bc466b39af3a57df8d2fe57d88cccaa456002cd783bb4944ca",
+          "signed": false,
+          "sig": "pTNt2k7oVVKmoTqvW8PX5EsuKJoJRqV1Zqw5Ak31z7ObJzzZWg0tmPgiDNGvMlxT6uNB+14tBd0dW758CucYBA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.54.0-ia32.exe",
+          "size": 150288173,
+          "sha512": "b5a97355487324d3bb65aa9294ebd23112ed111713274e2bd101f5ec1105db0c1f809966c11f824082670693c6566f6279dfab6a8c563d83b43891750887a288",
+          "signed": false,
+          "sig": "WH3nX4EPfq5+Tm39Df1vdKT392sKaiMZjIqk3EZGVwnqg6p6oTza0meANKwErUKIXqZT7OFxzEZdFhENr/aABw=="
         }
       }
     }

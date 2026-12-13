@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-13-putin-g20-remote",
+    "eventKey": "kremlin-confirms-putin-g20-remote-participation-2026-12-13",
+    "slot": "16",
+    "title": "الكرملين يؤكد مشاركة بوتين عن بُعد في قمة مجموعة العشرين بميامي",
+    "summary": "قال الكرملين الأحد إن الرئيس الروسي سيشارك عن بُعد في القمة، فيما يرأس وزير الخارجية سيرغي لافروف الوفد الروسي في ميامي. ومن الملفات المطروحة الطاقة والحرب في أوكرانيا.",
+    "publishedAt": "2026-12-13T13:03:24Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-13-putin-g20-remote/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-13T11:40:33Z"
+      },
+      {
+        "url": "https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-12T13:11:56Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-canada-india-trade-talks",
     "eventKey": "canada-india-cepa-negotiations-concluded-2026-12-12",
     "slot": "08",

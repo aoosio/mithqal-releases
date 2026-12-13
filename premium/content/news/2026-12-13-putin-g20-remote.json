@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-13-putin-g20-remote",
+  "eventKey": "kremlin-confirms-putin-g20-remote-participation-2026-12-13",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "الكرملين يؤكد مشاركة بوتين عن بُعد في قمة مجموعة العشرين بميامي",
+  "summary": "قال الكرملين الأحد إن الرئيس الروسي سيشارك عن بُعد في القمة، فيما يرأس وزير الخارجية سيرغي لافروف الوفد الروسي في ميامي. ومن الملفات المطروحة الطاقة والحرب في أوكرانيا.",
+  "publishedAt": "2026-12-13T13:03:24Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "الكرملين يؤكد مشاركة بوتين عن بُعد في قمة مجموعة العشرين",
+      "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df",
+      "publishedAt": "2026-12-13T11:40:33Z",
+      "reviewedAt": "2026-12-13T13:03:24Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-agenda",
+      "publisher": "أسوشيتد برس",
+      "title": "ملفات قمة مجموعة العشرين في ميامي",
+      "url": "https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c",
+      "publishedAt": "2026-12-12T13:11:56Z",
+      "reviewedAt": "2026-12-13T13:03:24Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "عوامل تسعير الذهب في تقرير آفاق 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-13T13:03:24Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "Peskov said Sunday that Putin would participate in the summit remotely."
+    },
+    {
+      "sourceId": "ap-agenda",
+      "text": "starting Monday for two days of talks"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "the level of rates, the direction of the dollar, and perceptions of risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أعلن الكرملين؟",
+      "paragraphs": [
+        "قال المتحدث باسم الكرملين دميتري بيسكوف الأحد 13 كانون الأول إن فلاديمير بوتين سيشارك عن بُعد في قمة مجموعة العشرين. وكان مساعد الرئيس الروسي يوري أوشاكوف قد أعلن الجمعة أن وزير الخارجية سيرغي لافروف سيرأس وفد بلاده حضوريًا.",
+        "تبدأ القمة الاثنين 14 كانون الأول في منطقة ميامي وتستمر يومين. وتقول أسوشيتد برس إن الطاقة والحرب في أوكرانيا والنزاع مع إيران من الملفات التي يُتوقّع طرحها. وحذّر الرئيس الأوكراني فولوديمير زيلينسكي الأحد من إعادة الترحيب بموسكو دوليًا بينما تتعرض شبكة الكهرباء في بلاده لهجمات."
+      ],
+      "sourceIds": [
+        "ap",
+        "ap-agenda"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش تهمّ القمة متابعي الذهب؟",
+      "paragraphs": [
+        "يضع مجلس الذهب العالمي تقديرات المخاطر إلى جانب الفائدة واتجاه الدولار ضمن العوامل التي تؤثر في تدفقات الاستثمار بالذهب على المدى القصير. لذلك يتابع السوق ما يصدر عن الاجتماعات بشأن الطاقة والنزاعات. وتأكيد المشاركة يوضح من سيحضر المحادثات وكيف، فيما تتضح نتائجها بعد انعقادها."
+      ],
+      "sourceIds": [
+        "ap-agenda",
+        "wgc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-13-canada-india-trade-talks",
+  "eventKey": "canada-india-cepa-negotiations-concluded-2026-12-12",
+  "slot": "08",
+  "topic": "demand",
+  "title": "كندا والهند تختتمان مفاوضات الشراكة التجارية وتستهدفان التوقيع في 2027",
+  "summary": "أعلن البلدان اختتام المفاوضات في أوتاوا يوم 12 كانون الأول. وفي قطاع المصوغات، يبقى جدول الرسوم لكل صنف هو المرجع لمعرفة أثر الاتفاق عند دخوله حيّز التنفيذ.",
+  "publishedAt": "2026-12-13T05:02:33Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "كندا والهند تختتمان مفاوضات التجارة الحرة في أوتاوا",
+      "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
+      "publishedAt": "2026-12-12T12:10:02Z",
+      "reviewedAt": "2026-12-13T05:02:33Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc-india",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "الطلب على الذهب في الهند خلال الربع الثالث من 2026",
+      "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+      "publishedAt": "2026-11-03",
+      "reviewedAt": "2026-12-13T05:02:33Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc-trade",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "دراسة عن تجارة المصوغات الهندية وأسواق التصدير",
+      "url": "https://www.gold.org/goldhub/research/jewellery-demand-and-trade-india-gold-market-series/17663",
+      "publishedAt": "2023-01-19",
+      "reviewedAt": "2026-12-13T05:02:33Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "Canada and India concluded free trade negotiations Saturday"
+    },
+    {
+      "sourceId": "ap",
+      "text": "The countries aim to formally sign the agreement next year"
+    },
+    {
+      "sourceId": "wgc-india",
+      "text": "jewellery demand strengthened 33% q/q to 100t"
+    },
+    {
+      "sourceId": "wgc-trade",
+      "text": "Australia and Canada account for a small share of the total (2% and 1% respectively in 2021)"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أعلن الطرفان في أوتاوا؟",
+      "paragraphs": [
+        "أنهت كندا والهند مفاوضات اتفاق الشراكة الاقتصادية الشاملة يوم السبت 12 كانون الأول 2026، خلال زيارة رئيس الوزراء الهندي ناريندرا مودي إلى أوتاوا. وبحسب أسوشيتد برس، يستهدف الطرفان التوقيع الرسمي في 2027.",
+        "وقال رئيس الوزراء الكندي مارك كارني إن الاتفاق سيخفّض الرسوم أو يلغيها على أكثر من 95% من التجارة بين البلدين. هذه النسبة تخص التجارة في مجملها، وتختلف تفاصيل الرسوم باختلاف الصنف."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو يهمّ أهل المصوغات؟",
+      "paragraphs": [
+        "في دراسة نشرها مجلس الذهب العالمي عام 2023، شكّلت كندا نحو 1% من صادرات المصوغات الهندية في 2021. وفي تقرير أحدث، قدّر المجلس الطلب داخل الهند على الحلي الذهبية بنحو 100 طن خلال الربع الثالث من 2026.",
+        "الرقم الأول يصف وجهة تصدير، والثاني يقيس الطلب داخل الهند. لمعرفة أثر الاتفاق على تجارة المصوغات، تهمّ تفاصيل الرسوم لكل صنف ومتى يبدأ تطبيقها."
+      ],
+      "sourceIds": [
+        "wgc-india",
+        "wgc-trade",
+        "ap"
+      ]
+    }
+  ]
+}

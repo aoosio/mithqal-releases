@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-13-canada-india-trade-talks",
+    "eventKey": "canada-india-cepa-negotiations-concluded-2026-12-12",
+    "slot": "08",
+    "title": "كندا والهند تختتمان مفاوضات الشراكة التجارية وتستهدفان التوقيع في 2027",
+    "summary": "أعلن البلدان اختتام المفاوضات في أوتاوا يوم 12 كانون الأول. وفي قطاع المصوغات، يبقى جدول الرسوم لكل صنف هو المرجع لمعرفة أثر الاتفاق عند دخوله حيّز التنفيذ.",
+    "publishedAt": "2026-12-13T05:02:33Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-13-canada-india-trade-talks/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-12T12:10:02Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/jewellery-demand-and-trade-india-gold-market-series/17663",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2023-01-19"
+      }
+    ]
+  },
+  {
     "id": "2026-12-12-us-stopgap-funding-march",
     "eventKey": "us-stopgap-funding-bill-signed-2026-12-12",
     "slot": "20",

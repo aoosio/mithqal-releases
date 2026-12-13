@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-13T13:56:29.831Z",
+  "updated": "2026-12-13T15:02:06.850Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1308,6 +1308,29 @@
           "sha512": "b5a97355487324d3bb65aa9294ebd23112ed111713274e2bd101f5ec1105db0c1f809966c11f824082670693c6566f6279dfab6a8c563d83b43891750887a288",
           "signed": false,
           "sig": "WH3nX4EPfq5+Tm39Df1vdKT392sKaiMZjIqk3EZGVwnqg6p6oTza0meANKwErUKIXqZT7OFxzEZdFhENr/aABw=="
+        }
+      }
+    },
+    {
+      "version": "1.54.1",
+      "date": "2026-12-13",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "تحديث سجل النشاط بعد المزامنة، وتوضيح أثر إلغاء بيع المورّد على الذهب والصندوق ورصيده، وتحديث دليل الإلغاء من الهاتف.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.54.1-x64.exe",
+          "size": 173470385,
+          "sha512": "4348871ac3cb2c24204abebf3ed974786e1012c63d373464a184c92e9074b7719c970297f3a2fb161f21460dd63832ebeb7896851eef17bdcb7e6ffbe5b4506e",
+          "signed": false,
+          "sig": "A+93uXlPPuBq1R/jowNE9VrDOL8Uzt3ZjppDAaybJgW2XERWUa7QBdcfRkwixhLp6HUF0ogx9XRLL69AUF9/CQ=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.54.1-ia32.exe",
+          "size": 151703637,
+          "sha512": "f24668727fcd98e58ed1b23d6f2717a8362663d12f80825ee3ba427fb1dc60a8e0bb870842118d026834407d3a693786b7c18aa8dde332c06aa34a90e7e71ffc",
+          "signed": false,
+          "sig": "as1B4t3HiDblXwlpIc01rcVbkq8euWh3r4MgkdtRwZnEbVn5zq9D87Qt8uVI8erl3kycvDm8nt9SlBzfn1CzBw=="
         }
       }
     }

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-14-gold-midday-below-3700",
+    "eventKey": "gold-spot-december-14-2026-baghdad-midday-below-3700",
+    "slot": "12",
+    "title": "أونصة الذهب تتراجع إلى نحو 3,694 دولارًا ظهر الاثنين",
+    "summary": "سجّلت الأونصة 3,693.64 دولار عند 12:04 ظهرًا بتوقيت بغداد، مقابل 3,702.82 دولار في قراءة الصباح. ويصدر مؤشر أسعار المنتجين الأميركي يوم الثلاثاء.",
+    "publishedAt": "2026-12-14T09:04:43Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-14-gold-midday-below-3700/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-14T09:04:00Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-japan-tankan-december",
     "eventKey": "boj-december-2026-tankan-survey",
     "slot": "08",

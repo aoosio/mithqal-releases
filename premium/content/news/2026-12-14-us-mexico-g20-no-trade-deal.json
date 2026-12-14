@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-14-us-mexico-g20-no-trade-deal",
+  "eventKey": "sheinbaum-us-mexico-no-g20-trade-deal-december-14-2026",
+  "slot": "20",
+  "topic": "geopolitics",
+  "title": "رئيسة المكسيك تؤكد أن الاتفاق التجاري مع واشنطن لن يُوقّع في قمة العشرين",
+  "summary": "قالت كلوديا شينباوم في ميامي إن المحادثات ستستأنف الأسبوع المقبل. وتطلب المكسيك تخفيف الرسوم الأميركية على السيارات والصلب والألمنيوم.",
+  "publishedAt": "2026-12-14T17:02:06Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تصريحات رئيسة المكسيك بشأن الاتفاق التجاري خلال قمة العشرين",
+      "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+      "publishedAt": "2026-12-14T13:28:33Z",
+      "reviewedAt": "2026-12-14T17:02:06Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "محضر اجتماع تشرين الأول وتقييم أثر الرسوم الجمركية على التضخم",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "publishedAt": "2026-11-18T19:00:00Z",
+      "reviewedAt": "2026-12-14T17:02:06Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق الذهب لعام 2027 والعوامل المؤثرة في السعر",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-14T17:02:06Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "both countries will continue trade talks next week"
+    },
+    {
+      "sourceId": "ap",
+      "text": "lower tariffs on automotive products, steel and aluminum"
+    },
+    {
+      "sourceId": "fed",
+      "text": "the effects of earlier tariff increases, higher energy price inflation"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Another important factor that weighed on gold’s performance was the US dollar"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أعلنت المكسيك في ميامي؟",
+      "paragraphs": [
+        "أكدت الرئيسة المكسيكية كلوديا شينباوم، يوم الاثنين 14 كانون الأول، أن بلادها والولايات المتحدة لن توقّعا اتفاقًا تجاريًا خلال قمة مجموعة العشرين. وقالت في مقابلة مع قناة «إن ماس» إن الطرفين اتفقا يوم الجمعة على عدم التوقيع خلال القمة، وإن اجتماعات جديدة مقررة الأسبوع المقبل.",
+        "وبحسب أسوشيتد برس، تطلب المكسيك خفض الرسوم الأميركية على السيارات والصلب والألمنيوم، فيما تريد واشنطن أن تشتري المكسيك مزيدًا من السلع الأميركية. وقالت شينباوم إن لقاءها مع الرئيس الأميركي دونالد ترامب خلال القمة سيقتصر على التحية الرسمية."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شلون ترتبط الرسوم بمتابعة الذهب؟",
+      "paragraphs": [
+        "تدخل الرسوم الجمركية في حسابات التضخم. ففي محضر نشره الاحتياطي الفيدرالي في 18 تشرين الثاني، عدّ خبراؤه الرسوم السابقة وارتفاع أسعار الطاقة من عوامل صعود التضخم الأميركي. ويضع مجلس الذهب العالمي الفائدة والدولار ضمن عوامل تسعير الذهب، لذلك تُتابَع تفاصيل الرسوم وما قد تعنيه للأسعار والفائدة."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

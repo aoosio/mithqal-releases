@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-14-japan-tankan-december",
+    "eventKey": "boj-december-2026-tankan-survey",
+    "slot": "08",
+    "title": "مؤشر ثقة كبار المصنّعين في اليابان يصعد إلى أعلى مستوى في 35 عامًا",
+    "summary": "ارتفع مؤشر «تانكان» لكبار المصنّعين من 24 إلى 27 نقطة في مسح كانون الأول، قبل اجتماع بنك اليابان المقرر يومي 17 و18 من الشهر.",
+    "publishedAt": "2026-12-14T05:00:14Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-14-japan-tankan-december/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/japan-tankan-economy-rates-imports-growth-ddedf14ec7b6e43e12ea4d7ddd220b57",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-14T01:53:04Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/apac-quarterly-japans-inflation-problem",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-09-17"
+      }
+    ]
+  },
+  {
     "id": "2026-12-13-putin-g20-remote",
     "eventKey": "kremlin-confirms-putin-g20-remote-participation-2026-12-13",
     "slot": "16",

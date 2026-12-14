@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-14-japan-tankan-december",
+  "eventKey": "boj-december-2026-tankan-survey",
+  "slot": "08",
+  "topic": "rates",
+  "title": "مؤشر ثقة كبار المصنّعين في اليابان يصعد إلى أعلى مستوى في 35 عامًا",
+  "summary": "ارتفع مؤشر «تانكان» لكبار المصنّعين من 24 إلى 27 نقطة في مسح كانون الأول، قبل اجتماع بنك اليابان المقرر يومي 17 و18 من الشهر.",
+  "publishedAt": "2026-12-14T05:00:14Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "مسح تانكان لبنك اليابان يرصد تحسّن تقييم الشركات لأوضاعها",
+      "url": "https://apnews.com/article/japan-tankan-economy-rates-imports-growth-ddedf14ec7b6e43e12ea4d7ddd220b57",
+      "publishedAt": "2026-12-14T01:53:04Z",
+      "reviewedAt": "2026-12-14T04:58:14Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "التضخم في اليابان وعلاقة الفائدة والدولار بسوق الذهب",
+      "url": "https://www.gold.org/goldhub/research/apac-quarterly-japans-inflation-problem",
+      "publishedAt": "2026-09-17",
+      "reviewedAt": "2026-12-14T04:58:14Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "rose to 27, up from 24"
+    },
+    {
+      "sourceId": "ap",
+      "text": "reaching a 35-year high"
+    },
+    {
+      "sourceId": "ap",
+      "text": "expect the index to fall to 23 in three months"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Changes in investor positioning, interest rate expectations and dollar strength have been key drivers."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أظهر المسح الياباني؟",
+      "paragraphs": [
+        "نشر بنك اليابان مسح «تانكان» يوم الاثنين 14 كانون الأول 2026. وسجّل مؤشر أوضاع الأعمال لدى كبار المصنّعين 27 نقطة مقابل 24 في مسح أيلول، وهو الأعلى في 35 عامًا بحسب أسوشيتد برس. وارتفع مؤشر الشركات الكبرى خارج قطاع التصنيع من 35 إلى 36 نقطة.",
+        "يقيس المؤشر الفرق بين نسبة الشركات التي ترى أوضاعها جيدة ونسبة التي تراها سيئة. ويتوقع كبار المصنّعين في المسح أن يتراجع مؤشرهم إلى 23 نقطة بعد ثلاثة أشهر. وتبلغ الفائدة اليابانية حاليًا 1.25%، ويجتمع البنك يومي 17 و18 كانون الأول."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابعه أهل الذهب؟",
+      "paragraphs": [
+        "في تحليل عن اليابان نشره يوم 17 أيلول، أشار مجلس الذهب العالمي إلى أن توقعات الفائدة وقوة الدولار من العوامل التي تؤثر في سعر الذهب. وبيّن أن أداء الذهب بالين قد يختلف عن أدائه بالدولار. وفي العراق، يعتمد تقدير قيمة الذهب بالدينار على سعر الأونصة بالدولار وسعر صرف الدولار محليًا."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

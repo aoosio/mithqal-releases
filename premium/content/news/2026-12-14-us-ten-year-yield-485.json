@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-14-us-ten-year-yield-485",
+  "eventKey": "us-treasury-ten-year-yield-december-14-2026-afternoon-session",
+  "slot": "23",
+  "topic": "rates",
+  "title": "عائد سندات الخزانة الأميركية لأجل 10 سنوات يتراجع إلى 4.85%",
+  "summary": "تراجع العائد خلال تعاملات الاثنين من 4.88% في أواخر الجمعة، قبل صدور بيانات أسعار المنتجين الأميركية يوم الثلاثاء.",
+  "publishedAt": "2026-12-14T20:00:14.639Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "متابعة تعاملات وول ستريت وعوائد الخزانة الأميركية في 14 كانون الأول",
+      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+      "publishedAt": "2026-12-14T04:19:05Z",
+      "reviewedAt": "2026-12-14T19:58:31Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "bls",
+      "publisher": "مكتب إحصاءات العمل الأميركي",
+      "title": "جدول نشر البيانات الاقتصادية الأميركية في كانون الأول 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14T19:58:31Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة الأميركية في 9 كانون الأول",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-14T19:58:31Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق الذهب لعام 2027 ودور العوائد والدولار",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-14T19:58:31Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "The yield on the 10-year Treasury fell to 4.85% from 4.88% late Friday"
+    },
+    {
+      "sourceId": "bls",
+      "text": "15 Producer Price Index November 2026 08:30 AM"
+    },
+    {
+      "sourceId": "fed",
+      "text": "raise the target range for the federal funds rate by 1/4 percentage point"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "makes gold more attractive as bond yields fall or currencies – especially the US dollar – depreciate"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو صار بعائد السندات؟",
+      "paragraphs": [
+        "سجّل عائد سندات الخزانة الأميركية لأجل 10 سنوات 4.85% خلال تعاملات الاثنين 14 كانون الأول، بعدما بلغ 4.88% في أواخر تعاملات الجمعة، وفق أسوشيتد برس. وكان العائد قد ارتفع في وقت سابق من جلسة الاثنين قبل أن يتراجع."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "موعد بيانات الأسعار المقبلة",
+      "paragraphs": [
+        "ينشر مكتب إحصاءات العمل الأميركي مؤشر أسعار المنتجين لشهر تشرين الثاني يوم الثلاثاء 15 كانون الأول، الساعة 4:30 عصرًا بتوقيت بغداد. ويأتي التقرير بعد قرار الاحتياطي الفيدرالي في 9 كانون الأول رفع الفائدة ربع نقطة مئوية إلى نطاق بين 4% و4.25%."
+      ],
+      "sourceIds": [
+        "bls",
+        "fed"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب عوائد السندات؟",
+      "paragraphs": [
+        "الذهب ما يدفع فائدة دورية. وحين ينخفض عائد السندات، يقلّ العائد الذي يفوّته من يحتفظ بالذهب بدلًا منها. ويضع مجلس الذهب العالمي عوائد السندات وقوة الدولار ضمن عدة عوامل تُقرأ معًا عند متابعة سعر الأونصة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

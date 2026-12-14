@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-14-gold-afternoon-above-3700",
+    "eventKey": "gold-spot-december-14-2026-baghdad-afternoon-rebound-above-3700",
+    "slot": "16",
+    "title": "أونصة الذهب تعود فوق 3,700 دولار عصر الاثنين",
+    "summary": "بلغت الأونصة 3,716.97 دولار عند الرابعة عصرًا بتوقيت بغداد، بزيادة 23.33 دولار عن قراءة الظهر من المصدر نفسه.",
+    "publishedAt": "2026-12-14T13:01:17Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-14-gold-afternoon-above-3700/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-14T13:00:30Z"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-11T11:01:00Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-gold-midday-below-3700",
     "eventKey": "gold-spot-december-14-2026-baghdad-midday-below-3700",
     "slot": "12",

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-15-eurosystem-gold-reserves-november",
+    "eventKey": "ecb-eurosystem-official-reserve-assets-gold-november-2026",
+    "slot": "16",
+    "title": "قيمة احتياطي الذهب في منطقة اليورو تنخفض 5.1% في تشرين الثاني",
+    "summary": "أظهرت بيانات البنك المركزي الأوروبي تراجع القيمة السوقية لبند الذهب بنحو 62.6 مليار يورو، مع بقاء الكمية المعلنة شبه ثابتة.",
+    "publishedAt": "2026-12-15T13:00:10.912Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-15-eurosystem-gold-reserves-november/",
+    "sources": [
+      {
+        "url": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/international_reserves/templates/html/ecb.international_reserves_eur202611.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-15T11:00:00Z"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/international_reserves/templates/html/ecb.international_reserves_eur202610.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-11-16"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-china-retail-sales-gold-demand",
     "eventKey": "china-nbs-retail-sales-november-2026-december-15-release",
     "slot": "12",

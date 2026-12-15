@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-15-eurosystem-gold-reserves-november",
+  "eventKey": "ecb-eurosystem-official-reserve-assets-gold-november-2026",
+  "slot": "16",
+  "topic": "demand",
+  "title": "قيمة احتياطي الذهب في منطقة اليورو تنخفض 5.1% في تشرين الثاني",
+  "summary": "أظهرت بيانات البنك المركزي الأوروبي تراجع القيمة السوقية لبند الذهب بنحو 62.6 مليار يورو، مع بقاء الكمية المعلنة شبه ثابتة.",
+  "publishedAt": "2026-12-15T13:00:10.912Z",
+  "sources": [
+    {
+      "id": "ecb-nov",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "الاحتياطيات الدولية لمنظومة اليورو بنهاية تشرين الثاني 2026",
+      "url": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/international_reserves/templates/html/ecb.international_reserves_eur202611.en.html",
+      "publishedAt": "2026-12-15T11:00:00Z",
+      "reviewedAt": "2026-12-15T12:58:36Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb-oct",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "الاحتياطيات الدولية لمنظومة اليورو بنهاية تشرين الأول 2026، محدّثة في 15 كانون الأول",
+      "url": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/international_reserves/templates/html/ecb.international_reserves_eur202610.en.html",
+      "publishedAt": "2026-11-16",
+      "reviewedAt": "2026-12-15T12:58:36Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ecb-nov",
+      "text": "Gold (including gold deposits and gold swapped) 1,163,045"
+    },
+    {
+      "sourceId": "ecb-nov",
+      "text": "Volume in millions of fine troy ounces 347.467"
+    },
+    {
+      "sourceId": "ecb-oct",
+      "text": "Gold (including gold deposits and gold swapped) 1,225,624"
+    },
+    {
+      "sourceId": "ecb-oct",
+      "text": "Volume in millions of fine troy ounces 347.468"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تغيّرت القيمة والكمية؟",
+      "paragraphs": [
+        "أظهرت بيانات نشرها البنك المركزي الأوروبي يوم الثلاثاء 15 كانون الأول أن القيمة السوقية للذهب ضمن الاحتياطيات الرسمية لمنظومة اليورو بلغت نحو 1,163 مليار يورو بنهاية تشرين الثاني، مقابل نحو 1,226 مليار يورو بنهاية تشرين الأول. ويشمل هذا البند ودائع الذهب والذهب المشمول بعمليات المبادلة.",
+        "أما الكمية المعلنة فبلغت 347.467 مليون أونصة تروي من الذهب الخالص بنهاية تشرين الثاني، مقابل 347.468 مليون أونصة بنهاية تشرين الأول. وبلغ مجموع الأصول الاحتياطية الرسمية، بما فيها الذهب، نحو 1,706 مليارات يورو في نهاية تشرين الثاني."
+      ],
+      "sourceIds": [
+        "ecb-nov",
+        "ecb-oct"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شلون نقرأ أرقام الاحتياطي؟",
+      "paragraphs": [
+        "تُقاس الكمية بالأونصات وتُحسب القيمة باليورو وفق أسعار السوق. لذلك يمكن أن تتغير القيمة كثيرًا مع بقاء الكمية شبه ثابتة، مثلما تُظهر مقارنة الشهرين. ولمعرفة مقدار تغيّر الحيازة، تُقرأ الأونصات المعلنة إلى جانب القيمة."
+      ],
+      "sourceIds": [
+        "ecb-nov",
+        "ecb-oct"
+      ]
+    }
+  ]
+}

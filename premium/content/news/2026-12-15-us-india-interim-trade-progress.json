@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-15-us-india-interim-trade-progress",
+  "eventKey": "us-india-interim-bta-talks-substantial-conclusion-december-14-2026",
+  "slot": "08",
+  "topic": "geopolitics",
+  "title": "واشنطن ونيودلهي تعلنان تقدّمًا نحو اتفاق تجاري مؤقت",
+  "summary": "أعلن الطرفان في ميامي أن المفاوضات قطعت شوطًا كبيرًا، وأنهما سيبدآن الإجراءات الداخلية تمهيدًا لتوقيع الاتفاق ودخوله حيّز التنفيذ.",
+  "publishedAt": "2026-12-15T05:07:03.557Z",
+  "sources": [
+    {
+      "id": "ap-live",
+      "publisher": "أسوشيتد برس",
+      "title": "تحديث قمة العشرين بشأن توضيح الممثل التجاري الأميركي حول اتفاق الهند",
+      "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+      "publishedAt": "2026-12-14T13:28:33Z",
+      "reviewedAt": "2026-12-15T05:07:03.557Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-report",
+      "publisher": "أسوشيتد برس",
+      "title": "تغطية المحادثات التجارية على هامش قمة مجموعة العشرين في ميامي",
+      "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+      "publishedAt": "2026-12-14T20:45:26Z",
+      "reviewedAt": "2026-12-15T05:07:03.557Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "اتجاهات الطلب على الذهب في الهند خلال الربع الثالث من 2026",
+      "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+      "publishedAt": "2026-11-03",
+      "reviewedAt": "2026-12-15T05:07:03.557Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-live",
+      "text": "have reached substantial conclusion"
+    },
+    {
+      "sourceId": "ap-report",
+      "text": "the signing ceremony on the sidelines was to acknowledge progress on an interim deal with New Delhi"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "accounting for 32% of global jewellery consumption in Q3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أُعلن في ميامي؟",
+      "paragraphs": [
+        "أعلنت الولايات المتحدة والهند، يوم الاثنين 14 كانون الأول، إحراز تقدّم كبير في مفاوضات اتفاق تجاري مؤقت، بعد لقاء الرئيس الأميركي دونالد ترامب ورئيس الوزراء الهندي ناريندرا مودي على هامش قمة مجموعة العشرين.",
+        "وفي وقت لاحق من الاثنين، أوضح الممثل التجاري الأميركي جيميسون غرير أن مراسم التوقيع كانت لإعلان ما أُنجز في المفاوضات. وبحسب البيان المشترك، تبدأ الآن الإجراءات الداخلية في البلدين تمهيدًا للتوقيع على الاتفاق المؤقت ودخوله حيّز التنفيذ."
+      ],
+      "sourceIds": [
+        "ap-live",
+        "ap-report"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يهم الخبر متابعي الذهب؟",
+      "paragraphs": [
+        "الهند من أهم أسواق الذهب. وبحسب مجلس الذهب العالمي، استحوذت على 32% من الطلب العالمي على الحلي الذهبية في الربع الثالث من 2026. لذلك يتابع أهل السوق سعر الروبية مقابل الدولار، لأنه يدخل في حساب سعر الذهب بالعملة المحلية، إلى جانب الأونصة العالمية ورسوم الاستيراد."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

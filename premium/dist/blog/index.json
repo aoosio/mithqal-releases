@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-15-us-india-interim-trade-progress",
+    "eventKey": "us-india-interim-bta-talks-substantial-conclusion-december-14-2026",
+    "slot": "08",
+    "title": "واشنطن ونيودلهي تعلنان تقدّمًا نحو اتفاق تجاري مؤقت",
+    "summary": "أعلن الطرفان في ميامي أن المفاوضات قطعت شوطًا كبيرًا، وأنهما سيبدآن الإجراءات الداخلية تمهيدًا لتوقيع الاتفاق ودخوله حيّز التنفيذ.",
+    "publishedAt": "2026-12-15T05:07:03.557Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-15-us-india-interim-trade-progress/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-14T13:28:33Z"
+      },
+      {
+        "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-14T20:45:26Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-india-focus-q3-2026",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-11-03"
+      }
+    ]
+  },
+  {
     "id": "2026-12-14-us-ten-year-yield-485",
     "eventKey": "us-treasury-ten-year-yield-december-14-2026-afternoon-session",
     "slot": "23",

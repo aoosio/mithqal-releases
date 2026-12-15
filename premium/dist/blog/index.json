@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-15-china-retail-sales-gold-demand",
+    "eventKey": "china-nbs-retail-sales-november-2026-december-15-release",
+    "slot": "12",
+    "title": "مبيعات التجزئة في الصين تنمو 0.5% وسحوبات الذهب في شنغهاي تبلغ 144 طنًا",
+    "summary": "أظهرت بيانات الصين الصادرة الثلاثاء نمو مبيعات التجزئة في تشرين الثاني بنسبة 0.5% على أساس سنوي. وفي تقرير منفصل، سجّل مجلس الذهب العالمي أقوى تشرين ثانٍ لسحوبات الذهب في شنغهاي منذ 2021.",
+    "publishedAt": "2026-12-15T09:16:58.368Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-15-china-retail-sales-gold-demand/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-15T04:52:10Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-14T14:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-us-india-interim-trade-progress",
     "eventKey": "us-india-interim-bta-talks-substantial-conclusion-december-14-2026",
     "slot": "08",

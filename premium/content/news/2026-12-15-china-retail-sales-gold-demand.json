@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-15-china-retail-sales-gold-demand",
+  "eventKey": "china-nbs-retail-sales-november-2026-december-15-release",
+  "slot": "12",
+  "topic": "demand",
+  "title": "مبيعات التجزئة في الصين تنمو 0.5% وسحوبات الذهب في شنغهاي تبلغ 144 طنًا",
+  "summary": "أظهرت بيانات الصين الصادرة الثلاثاء نمو مبيعات التجزئة في تشرين الثاني بنسبة 0.5% على أساس سنوي. وفي تقرير منفصل، سجّل مجلس الذهب العالمي أقوى تشرين ثانٍ لسحوبات الذهب في شنغهاي منذ 2021.",
+  "publishedAt": "2026-12-15T09:16:58.368Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تحديث الأسواق الآسيوية وبيانات التجزئة والاستثمار في الصين",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+      "publishedAt": "2026-12-15T04:52:10Z",
+      "reviewedAt": "2026-12-15T09:16:58.368Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تحديث سوق الذهب في الصين والطلب بالجملة في تشرين الثاني",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/china-gold-market-update-strong-wholesale-demand-november",
+      "publishedAt": "2026-12-14T14:00:00Z",
+      "reviewedAt": "2026-12-15T09:16:58.368Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "retail sales in November were up 0.5% from the same period last year"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Gold withdrawals from the Shanghai Gold Exchange (SGE) reached 144t in November"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Chinese gold ETFs shed 8.5t"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو قالت بيانات التجزئة؟",
+      "paragraphs": [
+        "أعلن المكتب الوطني للإحصاء في الصين يوم الثلاثاء 15 كانون الأول أن مبيعات التجزئة للسلع الاستهلاكية ارتفعت 0.5% في تشرين الثاني مقارنةً بالشهر نفسه من العام الماضي. وفي البيانات نفسها، انخفض الاستثمار في الأصول الثابتة 8.9% خلال أول 11 شهرًا من السنة مقارنةً بالفترة نفسها من 2025."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو سجّل سوق الذهب؟",
+      "paragraphs": [
+        "ذكر مجلس الذهب العالمي في تقريره المنشور يوم الاثنين 14 كانون الأول أن سحوبات بورصة شنغهاي للذهب بلغت 144 طنًا في تشرين الثاني، بزيادة 71% عن الشهر نفسه من العام الماضي. وفي الفترة نفسها، تراجعت حيازات صناديق الذهب المتداولة في الصين بمقدار 8.5 أطنان.",
+        "سحوبات البورصة مؤشر على الطلب بالجملة، فيما تبيّن حيازات الصناديق جانبًا من الطلب الاستثماري. وقراءة الرقمين معًا توضّح أن قنوات الطلب على الذهب قد تتحرك باتجاهات مختلفة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

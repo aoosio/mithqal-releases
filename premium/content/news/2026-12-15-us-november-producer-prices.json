@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-15-us-november-producer-prices",
+  "eventKey": "bls-ppi-2026-11-release",
+  "slot": "20",
+  "topic": "inflation",
+  "title": "أسعار المنتجين في أميركا تنخفض 0.1% في تشرين الثاني وترتفع 5.7% سنويًا",
+  "summary": "هبطت أسعار الطاقة 6.8% خلال الشهر، فيما ارتفع المؤشر باستثناء الغذاء والطاقة وخدمات التجارة 0.4%.",
+  "publishedAt": "2026-12-15T17:03:42.000Z",
+  "sources": [
+    {
+      "id": "bls",
+      "publisher": "مكتب إحصاءات العمل الأميركي",
+      "title": "مؤشرات أسعار المنتجين لشهر تشرين الثاني 2026",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "publishedAt": "2026-12-15T13:30:00Z",
+      "reviewedAt": "2026-12-15T17:03:31.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة في 9 كانون الأول",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-15T17:03:31.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "نظرة مجلس الذهب العالمي إلى سوق الذهب في 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-15T17:03:31.000Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "bls",
+      "text": "The Producer Price Index for final demand fell 0.1 percent in November"
+    },
+    {
+      "sourceId": "fed",
+      "text": "raise the target range for the federal funds rate by 1/4 percentage point"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "This has significantly increased the opportunity cost for gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أظهر تقرير تشرين الثاني؟",
+      "paragraphs": [
+        "أعلن مكتب إحصاءات العمل الأميركي في 15 كانون الأول أن أسعار المنتجين للطلب النهائي انخفضت 0.1% في تشرين الثاني مقارنة بتشرين الأول بعد التعديل الموسمي. وبقيت أعلى بـ5.7% من تشرين الثاني 2025، بعدما بلغت الزيادة السنوية 6.3% في تشرين الأول بحسب الجدول المحدّث.",
+        "تراجعت أسعار السلع 1.4% مع هبوط أسعار الطاقة 6.8%، وصعدت أسعار الخدمات 0.5%. وعند استبعاد الغذاء والطاقة وخدمات التجارة، ارتفع المؤشر 0.4% خلال الشهر و4.9% على أساس سنوي."
+      ],
+      "sourceIds": [
+        "bls"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابعه أهل الذهب؟",
+      "paragraphs": [
+        "جاء التقرير بعد أن رفع الاحتياطي الفيدرالي الفائدة في 9 كانون الأول ربع نقطة مئوية إلى نطاق 4%–4.25%.",
+        "يتابع سوق الذهب بيانات التضخم إلى جانب الفائدة وعوائد السندات. وفي تقريره الصادر في 10 كانون الأول، أشار مجلس الذهب العالمي إلى أن ارتفاع العوائد الأميركية وقوة الدولار زادا كلفة الاحتفاظ بالذهب، الذي لا يدفع فائدة. وقراءة التضخم اليوم جزء من الصورة إلى جانب حركة الدولار والعوائد."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

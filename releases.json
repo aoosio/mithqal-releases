@@ -1,7 +1,7 @@
 {
   "product": "mithqal",
   "feed": "https://github.com/aoosio/mithqal-releases/releases/download/v{version}/",
-  "updated": "2026-12-15T12:32:02.497Z",
+  "updated": "2026-12-15T15:41:42.819Z",
   "releases": [
     {
       "version": "1.13.1",
@@ -1354,6 +1354,29 @@
           "sha512": "7b5d62909b11321118183cc4a85019234b1d7ad4f2d1676c63b4d279ff806db8c611a8fb0bd66ba51ceaf4088b7b82eafb9d5fce83ebd0ff2a6b99b0e9283474",
           "signed": false,
           "sig": "dsYE5m7lIo8QCm06bMYZr4mWFHRnOTIf7XwAm7PsUjUmE8RGNhpNOsXwuWwMcP3P2WAx081T2JzlIJiQJAihBQ=="
+        }
+      }
+    },
+    {
+      "version": "1.55.1",
+      "date": "2026-12-15",
+      "kind": "subscription",
+      "minVersion": "",
+      "notes": "تنزيل المصاريف المفلترة بصيغة PDF على ورق A4 بجانب Excel، مع ملخص حسب البند وإجماليات منفصلة للعملات وترقيم الصفحات.",
+      "files": {
+        "x64": {
+          "name": "Mithqal-Setup-1.55.1-x64.exe",
+          "size": 174468830,
+          "sha512": "b02b93be5b25945023d43b3939b3bb216827396171bd5f566890f447854931c6b3277580e3b9797ef4a4b83c791cb79eef40d3ce5a38b0cf9c40a8e4bf88c028",
+          "signed": false,
+          "sig": "H+HVP9OYhFImMSHFmy6SAS6doP1W6t9//lUdVGMn4uD67uLIZssvsQcgOtZEWj6NU/lyj8sbrVANHsukzZMAAA=="
+        },
+        "ia32": {
+          "name": "Mithqal-Setup-1.55.1-ia32.exe",
+          "size": 152701978,
+          "sha512": "dd11c2212343f67c9bcc785d822751ce335bc1ee297f03cb91b11167803bfca34a0860372432c18350c1cdce3cf3e720884c2b4ebcc1d2274d8026d0ebc877ec",
+          "signed": false,
+          "sig": "folrOCWzya2CsyXRJpKItxg2F1SueTxKQjLvlW23PdvKZYsq7m7+ZLf6HqUklMmXHSPJz1WnmnpPfysoiqOaCw=="
         }
       }
     }

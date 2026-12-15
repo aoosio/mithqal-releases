@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-15-us-two-year-yield-468",
+  "eventKey": "us-treasury-two-ten-year-yields-december-15-2026-afternoon-session",
+  "slot": "23",
+  "topic": "rates",
+  "title": "عائد سندات الخزانة الأميركية لأجل سنتين يتراجع إلى 4.68%",
+  "summary": "انخفض عائد السنتين من 4.72% في أواخر تعاملات الاثنين، وسجّل عائد عشر سنوات 4.83% خلال جلسة الثلاثاء في نيويورك.",
+  "publishedAt": "2026-12-15T20:00:17.000Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "تحديث جلسة الثلاثاء في وول ستريت وعوائد الخزانة",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+      "publishedAt": "2026-12-15T04:52:10Z",
+      "reviewedAt": "2026-12-15T19:57:13Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة في 9 كانون الأول",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-15T19:57:13Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "بيان مجلس الذهب العالمي بشأن آفاق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-15T19:57:13Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "fell to 4.83% from 4.86% late Monday"
+    },
+    {
+      "sourceId": "ap",
+      "text": "fell to 4.68% from 4.72% late Monday"
+    },
+    {
+      "sourceId": "fed",
+      "text": "raise the target range for the federal funds rate by 1/4 percentage point"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "higher Treasury yields raised the opportunity cost of holding gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تغيّرت العوائد؟",
+      "paragraphs": [
+        "أفادت أسوشيتد برس في تحديث جلسة نيويورك يوم الثلاثاء 15 كانون الأول بأن عائد سندات الخزانة الأميركية لأجل سنتين تراجع أربع نقاط أساس، من 4.72% في أواخر تعاملات الاثنين إلى 4.68%.",
+        "وسجّل عائد السندات لأجل عشر سنوات 4.83%، مقابل 4.86% في أواخر تعاملات الاثنين، بفارق ثلاث نقاط أساس. القراءتان من أثناء جلسة السوق الأميركية."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب العوائد؟",
+      "paragraphs": [
+        "تأتي هذه القراءة بعد قرار الاحتياطي الفيدرالي في 9 كانون الأول برفع الفائدة ربع نقطة مئوية، إلى نطاق بين 4% و4.25%. عوائد السندات تتغير خلال التداول مع تبدّل توقعات المستثمرين.",
+        "الذهب لا يدفع فائدة، لذلك تدخل عوائد السندات في المقارنة بين الاحتفاظ به والاستثمار في أصول تدفع عائدًا. وأشار مجلس الذهب العالمي في 10 كانون الأول إلى أن ارتفاع عوائد الخزانة وقوة الدولار زادا كلفة الاحتفاظ بالذهب خلال 2026. وتبقى قراءة العوائد جزءًا من صورة تشمل الدولار والطلب على المعدن."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

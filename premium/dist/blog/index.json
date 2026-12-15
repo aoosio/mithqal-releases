@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-15-us-two-year-yield-468",
+    "eventKey": "us-treasury-two-ten-year-yields-december-15-2026-afternoon-session",
+    "slot": "23",
+    "title": "عائد سندات الخزانة الأميركية لأجل سنتين يتراجع إلى 4.68%",
+    "summary": "انخفض عائد السنتين من 4.72% في أواخر تعاملات الاثنين، وسجّل عائد عشر سنوات 4.83% خلال جلسة الثلاثاء في نيويورك.",
+    "publishedAt": "2026-12-15T20:00:17.000Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-15-us-two-year-yield-468/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-15T04:52:10Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-us-november-producer-prices",
     "eventKey": "bls-ppi-2026-11-release",
     "slot": "20",

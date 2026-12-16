@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-16-uk-november-inflation-36",
+    "eventKey": "ons-uk-cpi-november-2026-december-16-release",
+    "slot": "16",
+    "title": "التضخم البريطاني يستقر عند 3.6% قبل قرار الفائدة",
+    "summary": "بقي معدل ارتفاع أسعار المستهلكين في بريطانيا عند مستوى تشرين الأول. وساهم انخفاض أسعار الوقود في موازنة ارتفاع أسعار أخرى، منها الغذاء.",
+    "publishedAt": "2026-12-16T13:00:14.000Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-16-uk-november-inflation-36/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/britain-uk-economy-interest-rates-inflation-prices-d72c49d63bb40a48406bb1b70734efc2",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-16T12:15:56Z"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-gold-midday-3664",
     "eventKey": "gold-spot-2026-12-16-baghdad-midday-slip-from-tuesday-evening",
     "slot": "12",

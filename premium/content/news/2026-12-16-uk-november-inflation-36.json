@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-16-uk-november-inflation-36",
+  "eventKey": "ons-uk-cpi-november-2026-december-16-release",
+  "slot": "16",
+  "topic": "inflation",
+  "title": "التضخم البريطاني يستقر عند 3.6% قبل قرار الفائدة",
+  "summary": "بقي معدل ارتفاع أسعار المستهلكين في بريطانيا عند مستوى تشرين الأول. وساهم انخفاض أسعار الوقود في موازنة ارتفاع أسعار أخرى، منها الغذاء.",
+  "publishedAt": "2026-12-16T13:00:14.000Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "قراءة التضخم البريطاني في تشرين الثاني وموعد قرار الفائدة",
+      "url": "https://apnews.com/article/britain-uk-economy-interest-rates-inflation-prices-d72c49d63bb40a48406bb1b70734efc2",
+      "publishedAt": "2026-12-16T12:15:56Z",
+      "reviewedAt": "2026-12-16T12:57:53Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T12:57:53Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "the annual rate of consumer price inflation in November was unchanged at 3.6%"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أظهرت الأرقام؟",
+      "paragraphs": [
+        "أعلن مكتب الإحصاءات الوطنية في بريطانيا الأربعاء 16 كانون الأول أن أسعار المستهلكين ارتفعت 3.6% في تشرين الثاني مقارنة بالشهر نفسه من 2025. وهذه نفس وتيرة الارتفاع السنوية المسجّلة في تشرين الأول. وبحسب أسوشيتد برس، كان اقتصاديون يتوقعون ارتفاع المعدل إلى 3.7%.",
+        "ساعد تراجع أسعار الوقود في محطات التعبئة على موازنة زيادات في أسعار أخرى، منها الغذاء. وجاءت القراءة عشية قرار بنك إنجلترا الخميس 17 كانون الأول. وتبلغ الفائدة الأساسية حاليًا 4% بعد رفعها من 3.75% في تشرين الثاني، فيما يستهدف البنك تضخمًا عند 2%."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش تتابعها سوق الذهب؟",
+      "paragraphs": [
+        "تساعد قراءات التضخم في تكوين توقعات السوق لقرارات الفائدة. ويضع مجلس الذهب العالمي في تقريره الصادر في 10 كانون الأول توقعات الفائدة والدولار والتضخم ضمن عوامل تقييم الذهب. وتبقى القراءة البريطانية جزءًا من هذه الصورة إلى جانب بيانات الاقتصادات الأخرى."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

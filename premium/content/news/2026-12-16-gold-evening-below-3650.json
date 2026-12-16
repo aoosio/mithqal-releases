@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-16-gold-evening-below-3650",
+  "eventKey": "gold-spot-2026-12-16-baghdad-late-session-below-3650",
+  "slot": "23",
+  "topic": "market",
+  "title": "أونصة الذهب تنزل دون 3,650 دولارًا ليل الأربعاء",
+  "summary": "سجّلت الأونصة 3,641.40 دولار عند 11:02 مساءً بتوقيت بغداد، بانخفاض 23.04 دولار عن قراءة الظهر من المصدر نفسه.",
+  "publishedAt": "2026-12-16T20:03:01.000Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "قراءات الذهب الفوري بالدولار للأونصة",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-16T20:02:06Z",
+      "reviewedAt": "2026-12-16T20:03:01.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "bls",
+      "publisher": "مكتب إحصاءات العمل الأميركي",
+      "title": "جدول إصدارات كانون الأول وموعد تقرير أسعار الاستيراد والتصدير",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-16T20:03:01.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T20:03:01.000Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD: 3641.399902 2026-12-16T20:02:06Z; 3664.439941 2026-12-16T09:02:05Z; 3712.820068 2026-12-15T19:56:04Z"
+    },
+    {
+      "sourceId": "bls",
+      "text": "17 U.S. Import and Export Price Indexes November 2026 08:30 AM"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تراجعت الأونصة من الظهر؟",
+      "paragraphs": [
+        "سجّل الذهب الفوري 3,641.40 دولار للأونصة عند 11:02 مساء الأربعاء 16 كانون الأول بتوقيت بغداد، بحسب Gold API. وكان عند 3,664.44 دولار في قراءة الساعة 12:02 ظهرًا، أي إن الفارق بين القراءتين بلغ 23.04 دولار، أو نحو 0.63%.",
+        "وبالمقارنة مع قراءة الساعة 10:56 مساء الثلاثاء، البالغة 3,712.82 دولار، بلغ الفارق 71.42 دولار. هذه قراءات في أوقات محددة خلال التداول."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو تتابع السوق يوم الخميس؟",
+      "paragraphs": [
+        "يصدر مكتب إحصاءات العمل الأميركي مؤشرات أسعار الاستيراد والتصدير لتشرين الثاني يوم الخميس 17 كانون الأول عند 4:30 عصرًا بتوقيت بغداد. وتضيف هذه البيانات قراءة لحركة الأسعار في التجارة الأميركية. ويضع مجلس الذهب العالمي في تقريره الصادر في 10 كانون الأول التضخم والفائدة والدولار ضمن العوامل المؤثرة في تقييم الذهب."
+      ],
+      "sourceIds": [
+        "bls",
+        "wgc"
+      ]
+    }
+  ]
+}

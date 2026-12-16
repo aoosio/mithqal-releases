@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-16-gold-evening-below-3650",
+    "eventKey": "gold-spot-2026-12-16-baghdad-late-session-below-3650",
+    "slot": "23",
+    "title": "أونصة الذهب تنزل دون 3,650 دولارًا ليل الأربعاء",
+    "summary": "سجّلت الأونصة 3,641.40 دولار عند 11:02 مساءً بتوقيت بغداد، بانخفاض 23.04 دولار عن قراءة الظهر من المصدر نفسه.",
+    "publishedAt": "2026-12-16T20:03:01.000Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-16-gold-evening-below-3650/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-16T20:02:06Z"
+      },
+      {
+        "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "publisher": "مكتب إحصاءات العمل الأميركي",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16-us-november-retail-sales",
     "eventKey": "us-census-retail-sales-2026-11-december-16-release",
     "slot": "20",

@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-16-gold-midday-3664",
+  "eventKey": "gold-spot-2026-12-16-baghdad-midday-slip-from-tuesday-evening",
+  "slot": "12",
+  "topic": "market",
+  "title": "أونصة الذهب تتراجع إلى نحو 3,664 دولارًا ظهر الأربعاء",
+  "summary": "سجّل الذهب الفوري 3,664.44 دولار للأونصة عند 12:02 ظهرًا بتوقيت بغداد، بانخفاض نحو 48 دولارًا عن قراءة مساء الثلاثاء من المصدر نفسه.",
+  "publishedAt": "2026-12-16T09:02:50.000Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "قراءات الذهب الفوري بالدولار للأونصة",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-16T09:02:05Z",
+      "reviewedAt": "2026-12-16T09:02:50.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "الجدول الأسبوعي وموعد إعلان قرارات السياسة النقدية",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "publishedAt": "2026-12-15T13:50:00Z",
+      "reviewedAt": "2026-12-16T09:02:50.000Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "بيان آفاق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T09:02:50.000Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU 3664.439941 USD at 2026-12-16T09:02:05Z; XAU 3712.820068 USD at 2026-12-15T19:56:04Z"
+    },
+    {
+      "sourceId": "ecb",
+      "text": "Publication of monetary policy decisions. Time: 14:15 CET"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تغيّر سعر الأونصة؟",
+      "paragraphs": [
+        "بلغت الأونصة العالمية في قراءة Gold API نحو 3,664.44 دولار عند الساعة 12:02 ظهر الأربعاء 16 كانون الأول بتوقيت بغداد، مقابل 3,712.82 دولار عند الساعة 10:56 مساء الثلاثاء. الفارق بين القراءتين 48.38 دولار، أي نحو 1.30%.",
+        "الرقمان قراءتان للسعر الفوري بالدولار في وقتين محددين. سعر المثقال بالدينار في المحل يتأثر أيضًا بالعيار وسعر الصرف ومصنعية القطعة."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو الموعد اللي تتابعه السوق؟",
+      "paragraphs": [
+        "بحسب جدول البنك المركزي الأوروبي، تُعلن قرارات السياسة النقدية الخميس 17 كانون الأول عند 4:15 عصرًا بتوقيت بغداد. ويضع مجلس الذهب العالمي، في تقريره الصادر في 10 كانون الأول، الفائدة والدولار والتضخم بين العوامل التي يتابعها في تقييم الذهب."
+      ],
+      "sourceIds": [
+        "ecb",
+        "wgc"
+      ]
+    }
+  ]
+}

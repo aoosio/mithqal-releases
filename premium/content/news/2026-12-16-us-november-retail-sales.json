@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-16-us-november-retail-sales",
+  "eventKey": "us-census-retail-sales-2026-11-december-16-release",
+  "slot": "20",
+  "topic": "rates",
+  "title": "مبيعات التجزئة الأميركية تستقر والإنتاج الصناعي ينخفض 0.1% في تشرين الثاني",
+  "summary": "استقرت مبيعات التجزئة مقارنة بتشرين الأول، وارتفعت 0.5% عند استبعاد محطات الوقود. وسجّل الإنتاج الصناعي انخفاضه الشهري الثاني على التوالي.",
+  "publishedAt": "2026-12-16T17:00:12.000Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "مبيعات التجزئة الأميركية لشهر تشرين الثاني",
+      "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c",
+      "publishedAt": "2026-12-16T13:37:27Z",
+      "reviewedAt": "2026-12-16T16:57:02Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-industry",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "الإنتاج الصناعي واستخدام الطاقة الإنتاجية في تشرين الثاني",
+      "url": "https://www.federalreserve.gov/releases/g17/20261216/default.htm",
+      "publishedAt": "2026-12-16T14:15:00Z",
+      "reviewedAt": "2026-12-16T16:57:02Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-rate",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة في 9 كانون الأول",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-16T16:57:02Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T16:57:02Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "Retail sales were unchanged in November after posting a revised 0.3% increase in October"
+    },
+    {
+      "sourceId": "ap",
+      "text": "Excluding gas stations, retail sales rose 0.5% in November."
+    },
+    {
+      "sourceId": "fed-industry",
+      "text": "Industrial production (IP) edged down 0.1 percent in November after falling 0.4 percent in October."
+    },
+    {
+      "sourceId": "fed-rate",
+      "text": "raise the target range for the federal funds rate by 1/4 percentage point"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو أظهرت بيانات المبيعات؟",
+      "paragraphs": [
+        "أظهرت بيانات مكتب الإحصاء الأميركي المنشورة في 16 كانون الأول أن مبيعات التجزئة استقرّت تقريبًا في تشرين الثاني مقارنة بتشرين الأول، بعد زيادة معدّلة بلغت 0.3% في الشهر السابق. وبحسب أسوشيتد برس، انخفضت مبيعات محطات الوقود 5.3%، فيما ارتفعت المبيعات الإجمالية 0.5% عند استبعادها. الأرقام تقيس قيمة المبيعات بالدولار الجاري."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شلون تغيّر الإنتاج الصناعي؟",
+      "paragraphs": [
+        "أعلن الاحتياطي الفيدرالي في اليوم نفسه أن الإنتاج الصناعي تراجع 0.1% خلال تشرين الثاني بعد انخفاض 0.4% في تشرين الأول. وانخفض إنتاج المصانع 0.2%، فيما ظل إجمالي الإنتاج الصناعي أعلى 1.8% من مستواه قبل سنة."
+      ],
+      "sourceIds": [
+        "fed-industry"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش تتابع سوق الذهب هذه القراءات؟",
+      "paragraphs": [
+        "تضيف بيانات الإنفاق والإنتاج معلومات عن نشاط الاقتصاد بعد رفع الفيدرالي الفائدة إلى نطاق 4%–4.25% في 9 كانون الأول. ويضع مجلس الذهب العالمي توقعات النمو والتضخم والفائدة والدولار ضمن العوامل التي يتابعها في تقييم الذهب."
+      ],
+      "sourceIds": [
+        "fed-rate",
+        "wgc"
+      ]
+    }
+  ]
+}

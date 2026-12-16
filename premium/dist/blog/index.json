@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-16-trump-xi-g20-trade-truce",
+    "eventKey": "trump-xi-private-g20-doral-dinner-december-15-2026",
+    "slot": "08",
+    "title": "ترامب يلتقي شي في ختام قمة العشرين والهدنة التجارية بانتظار التمديد",
+    "summary": "اجتمع الرئيسان مساء 15 كانون الأول في فلوريدا. ولم تُعلن واشنطن وبكين، حتى صباح الأربعاء بتوقيت بغداد، تفاصيل تمديد الهدنة المقرر انتهاؤها في 10 كانون الثاني.",
+    "publishedAt": "2026-12-16T05:00:09.000Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-16-trump-xi-g20-trade-truce/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-15T21:19:14Z"
+      },
+      {
+        "url": "https://apnews.com/article/f8d79142d5e13539b1661991a771e148",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-15T13:44:35Z"
+      },
+      {
+        "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-15-us-two-year-yield-468",
     "eventKey": "us-treasury-two-ten-year-yields-december-15-2026-afternoon-session",
     "slot": "23",

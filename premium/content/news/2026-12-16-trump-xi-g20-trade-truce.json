@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-16-trump-xi-g20-trade-truce",
+  "eventKey": "trump-xi-private-g20-doral-dinner-december-15-2026",
+  "slot": "08",
+  "topic": "geopolitics",
+  "title": "ترامب يلتقي شي في ختام قمة العشرين والهدنة التجارية بانتظار التمديد",
+  "summary": "اجتمع الرئيسان مساء 15 كانون الأول في فلوريدا. ولم تُعلن واشنطن وبكين، حتى صباح الأربعاء بتوقيت بغداد، تفاصيل تمديد الهدنة المقرر انتهاؤها في 10 كانون الثاني.",
+  "publishedAt": "2026-12-16T05:00:09.000Z",
+  "sources": [
+    {
+      "id": "ap-meeting",
+      "publisher": "أسوشيتد برس",
+      "title": "لقاء ترامب وشي في ختام قمة العشرين",
+      "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150",
+      "publishedAt": "2026-12-15T21:19:14Z",
+      "reviewedAt": "2026-12-16T04:59:59Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-live",
+      "publisher": "أسوشيتد برس",
+      "title": "التغطية المباشرة لليوم الأخير من القمة",
+      "url": "https://apnews.com/article/f8d79142d5e13539b1661991a771e148",
+      "publishedAt": "2026-12-15T13:44:35Z",
+      "reviewedAt": "2026-12-16T04:59:59Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-truce",
+      "publisher": "أسوشيتد برس",
+      "title": "تصريح ترامب السابق عن الهدنة وموعد انتهائها",
+      "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T04:59:59Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-16T04:59:59Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-meeting",
+      "text": "possible extension of a trade truce set to expire next month"
+    },
+    {
+      "sourceId": "ap-live",
+      "text": "The private dinner is the last scheduled G20 event for Trump."
+    },
+    {
+      "sourceId": "ap-truce",
+      "text": "a trade truce set to expire on Jan. 10"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو صار بختام القمة؟",
+      "paragraphs": [
+        "التقى الرئيس الأميركي دونالد ترامب والرئيس الصيني شي جين بينغ على عشاء خاص في فلوريدا مساء الثلاثاء 15 كانون الأول بالتوقيت المحلي، بعد ختام قمة مجموعة العشرين. وقبل اللقاء، قال ترامب إن ضوابط الذكاء الاصطناعي ستكون من موضوعات النقاش.",
+        "كان ترامب قد قال في 10 كانون الأول إن الهدنة التجارية بين البلدين ستُمدَّد. وحتى صباح 16 كانون الأول بتوقيت بغداد، بقيت تفاصيل التمديد بانتظار إعلان مشترك، والموعد المقرر لانتهاء الهدنة الحالية هو 10 كانون الثاني 2027."
+      ],
+      "sourceIds": [
+        "ap-meeting",
+        "ap-live",
+        "ap-truce"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يتابع أهل الذهب الهدنة؟",
+      "paragraphs": [
+        "موعد الهدنة مهم للأسواق لأن قرارات الرسوم الجمركية تدخل في حسابات النمو والأسعار. ويضع مجلس الذهب العالمي في تقريره الصادر في 10 كانون الأول توقعات النمو والتضخم والمخاطر السياسية، إلى جانب الفائدة والدولار، ضمن العوامل التي يتابعها في تقييم سوق الذهب."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

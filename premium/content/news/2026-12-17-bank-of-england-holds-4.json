@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-17-bank-of-england-holds-4",
+  "eventKey": "bank-of-england-mpc-december-17-2026-hold-4-percent",
+  "slot": "16",
+  "topic": "rates",
+  "title": "بنك إنجلترا يثبّت الفائدة عند 4% بأغلبية 5 أصوات مقابل 4",
+  "summary": "أبقى البنك المركزي البريطاني الفائدة على حالها في قرار 17 كانون الأول. وخفّض تقديره لذروة التضخم في 2027 إلى نحو 4% مع تراجع أسعار الطاقة.",
+  "publishedAt": "2026-12-17T13:00:14.037Z",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "قرار بنك إنجلترا بتثبيت الفائدة عند 4%، تحديث 17 كانون الأول",
+      "url": "https://apnews.com/article/e59bc5a2204dde2a0505c7ff15b7b144",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17T12:59:15Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "موعد نشر قرار الفائدة الأوروبي والمؤتمر الصحفي في 17 كانون الأول",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "publishedAt": "2026-12-15T13:50:00Z",
+      "reviewedAt": "2026-12-17T12:59:22Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-17T12:59:22Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "تثبيت الفائدة عند 4% بواقع 5 أصوات مقابل 4؛ التضخم 3.6%؛ الذروة المتوقعة في 2027 نحو 4% بدلًا من 5%."
+    },
+    {
+      "sourceId": "ecb",
+      "text": "17 December: monetary policy decisions 14:15 CET; press conference 14:45 CET"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "a stronger US dollar and higher Treasury yields raised the opportunity cost of holding gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكم عضو صوّت للتثبيت؟",
+      "paragraphs": [
+        "أعلن بنك إنجلترا الخميس 17 كانون الأول تثبيت سعر الفائدة عند 4%. وأيّد القرار 5 من أعضاء لجنة السياسة النقدية، فيما فضّل 4 رفعها ربع نقطة مئوية إلى 4.25%. وكان البنك قد رفع الفائدة من 3.75% إلى 4% في تشرين الثاني.",
+        "بلغ التضخم البريطاني 3.6% في تشرين الثاني، فوق هدف البنك البالغ 2%. ومع تراجع أسعار الطاقة، يشير محضر الاجتماع إلى ذروة متوقعة عند نحو 4% في منتصف 2027، مقارنة بتقدير سابق يقارب 5%."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش تتابع سوق الذهب قرارات الفائدة؟",
+      "paragraphs": [
+        "تغيّر الفائدة قد يؤثر في أسعار الصرف وعوائد السندات. ويشير مجلس الذهب العالمي إلى أن ارتفاع العوائد يزيد العائد الذي يفوّته المستثمر إذا احتفظ بالذهب، الذي لا يدفع فائدة.",
+        "وينشر البنك المركزي الأوروبي قراره اليوم عند 4:15 عصرًا بتوقيت بغداد، ويبدأ مؤتمره الصحفي عند 4:45."
+      ],
+      "sourceIds": [
+        "wgc",
+        "ecb"
+      ]
+    }
+  ]
+}

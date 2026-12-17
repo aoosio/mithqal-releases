@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-17-gold-morning-rebound",
+  "eventKey": "gold-spot-2026-12-17-baghdad-morning-rebound-from-3641",
+  "slot": "08",
+  "topic": "market",
+  "title": "أونصة الذهب ترتد إلى نحو 3,679 دولارًا صباح الخميس",
+  "summary": "ارتفع الذهب الفوري نحو 1.03% مقارنة بقراءة مثقال عند 11:02 مساء الأربعاء، وقبل قرار الفائدة الأوروبي المقرر عصر الخميس بتوقيت بغداد.",
+  "publishedAt": "2026-12-17T05:00:11.876Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "سعر الذهب الفوري بالدولار للأونصة",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-17T04:56:36Z",
+      "reviewedAt": "2026-12-17T04:57:03Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "الجدول الرسمي لقرار الفائدة والمؤتمر الصحفي في 17 كانون الأول",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html",
+      "publishedAt": "2026-12-15T13:50:00Z",
+      "reviewedAt": "2026-12-17T04:57:22Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-17T04:56:48Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD: 3678.919922 at 2026-12-17T04:56:36Z; 3641.399902 at 2026-12-16T20:02:06Z; 3664.439941 at 2026-12-16T09:02:05Z"
+    },
+    {
+      "sourceId": "ecb",
+      "text": "17 December 2026: monetary policy decisions 14:15 CET; press conference 14:45 CET; macroeconomic projections 15:45 CET"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "a stronger US dollar and higher Treasury yields raised the opportunity cost of holding gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد ارتفعت الأونصة من ليل الأربعاء؟",
+      "paragraphs": [
+        "بلغ سعر الذهب الفوري 3,678.92 دولارًا للأونصة عند 7:56 صباح الخميس 17 كانون الأول بتوقيت بغداد، بحسب Gold API. وتزيد هذه القراءة 37.52 دولارًا على قراءة الساعة 11:02 من مساء الأربعاء، التي بلغت 3,641.40 دولارًا من المصدر نفسه.",
+        "وتجاوزت قراءة الصباح أيضًا مستوى ظهر الأربعاء البالغ 3,664.44 دولارًا. الأرقام تقارن بين لقطات داخل التداول في أوقاتها المحددة."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "موعد قرار الفائدة الأوروبي",
+      "paragraphs": [
+        "ينشر البنك المركزي الأوروبي قرار الفائدة اليوم عند 4:15 عصرًا بتوقيت بغداد، ويبدأ مؤتمره الصحفي عند 4:45. وتُنشر توقعاته الاقتصادية عند 5:45 مساءً.",
+        "تتابع أسواق الذهب قرارات البنوك المركزية لأنها قد تؤثر في أسعار الصرف وعوائد السندات. ويشير مجلس الذهب العالمي إلى أن الفائدة والدولار من بين عدة عوامل تدخل في تسعير الذهب."
+      ],
+      "sourceIds": [
+        "ecb",
+        "wgc"
+      ]
+    }
+  ]
+}

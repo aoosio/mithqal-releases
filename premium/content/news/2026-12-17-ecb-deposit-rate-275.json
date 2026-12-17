@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-17-ecb-deposit-rate-275",
+  "eventKey": "ecb-december-17-2026-rate-increase-deposit-275",
+  "slot": "20",
+  "topic": "rates",
+  "title": "المركزي الأوروبي يرفع فائدة الإيداع إلى 2.75%",
+  "summary": "رفع البنك المركزي الأوروبي فوائده الرئيسية ربع نقطة مئوية، على أن يبدأ تطبيقها في 23 كانون الأول. وارتفع تقديره لمتوسط تضخم 2027 إلى 3.1% من 2.5% في توقعات أيلول.",
+  "publishedAt": "2026-12-17T17:03:29.130Z",
+  "sources": [
+    {
+      "id": "ecb-decision",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "قرارات الفائدة وبيان السياسة النقدية في 17 كانون الأول 2026",
+      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17T17:02:46Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb-september",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "توقعات خبراء البنك لاقتصاد منطقة اليورو في أيلول 2026",
+      "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202609_ecbstaff~8e340fc69d.en.html",
+      "publishedAt": "2026-09-10",
+      "reviewedAt": "2026-12-17T17:02:57Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-17T17:02:53Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ecb-decision",
+      "text": "زيادة 25 نقطة أساس؛ الإيداع 2.75% اعتبارًا من 23 كانون الأول؛ التضخم 3.7% في تشرين الثاني؛ توقع 2027 عند 3.1%."
+    },
+    {
+      "sourceId": "ecb-september",
+      "text": "توقع أيلول لمتوسط التضخم في منطقة اليورو خلال 2027 بلغ 2.5%."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد رفع البنك الفائدة؟",
+      "paragraphs": [
+        "رفع البنك المركزي الأوروبي أسعار الفائدة الرئيسية الثلاثة بمقدار ربع نقطة مئوية يوم الخميس 17 كانون الأول. واعتبارًا من 23 كانون الأول، تصبح فائدة الإيداع 2.75%، وفائدة إعادة التمويل الرئيسية 2.90%، وفائدة الإقراض الهامشي 3.15%.",
+        "وقال البنك إن أثر ارتفاع تكاليف الطاقة استمر أكثر مما كان متوقعًا، وإن رفع الفائدة يهدف إلى الحد من انتقال هذه التكاليف إلى أسعار السلع والخدمات."
+      ],
+      "sourceIds": [
+        "ecb-decision"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شلون تغيّرت توقعات التضخم؟",
+      "paragraphs": [
+        "تباطأ التضخم السنوي في منطقة اليورو إلى 3.7% في تشرين الثاني من 4% في تشرين الأول. وفي تقدير منفصل لمتوسط عام 2027، رفع خبراء البنك توقعهم من 2.5% في أيلول إلى 3.1% في كانون الأول، وعزوا المراجعة أساسًا إلى استمرار ارتفاع أسعار الطاقة."
+      ],
+      "sourceIds": [
+        "ecb-decision",
+        "ecb-september"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "صلة القرار بسوق الذهب",
+      "paragraphs": [
+        "تتابع سوق الذهب قرارات الفائدة لأنها قد تغيّر عوائد السندات وأسعار الصرف. ويضع مجلس الذهب العالمي الفائدة والدولار والتضخم ضمن العوامل التي تؤثر في تقييم الأونصة عالميًا."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-17-ecb-deposit-rate-275",
+    "eventKey": "ecb-december-17-2026-rate-increase-deposit-275",
+    "slot": "20",
+    "title": "المركزي الأوروبي يرفع فائدة الإيداع إلى 2.75%",
+    "summary": "رفع البنك المركزي الأوروبي فوائده الرئيسية ربع نقطة مئوية، على أن يبدأ تطبيقها في 23 كانون الأول. وارتفع تقديره لمتوسط تضخم 2027 إلى 3.1% من 2.5% في توقعات أيلول.",
+    "publishedAt": "2026-12-17T17:03:29.130Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-17-ecb-deposit-rate-275/",
+    "sources": [
+      {
+        "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/shared/pdf/ecb.ds261217~7bd3260d91.en.pdf",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-17"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202609_ecbstaff~8e340fc69d.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-09-10"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-bank-of-england-holds-4",
     "eventKey": "bank-of-england-mpc-december-17-2026-hold-4-percent",
     "slot": "16",
@@ -2339,28 +2366,6 @@
         "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-11-05"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-09-wgc-weekly-inflation-watch",
-    "eventKey": "wgc-weekly-monitor-2026-11-09",
-    "slot": "16",
-    "title": "مجلس الذهب العالمي يترقب التضخم الأمريكي بعد أسبوع متقلب",
-    "summary": "تقرير جديد لمجلس الذهب العالمي يلخّص حركة الدولار والنفط والعوائد، قبل بيانات التضخم الأمريكي هذا الأسبوع. هذه أبرز نقاطه ومواعيد المتابعة بتوقيت بغداد.",
-    "publishedAt": "2026-11-09T13:00:29.346Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-09-wgc-weekly-inflation-watch/",
-    "sources": [
-      {
-        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-surprise-surprise",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "url": "https://www.bls.gov/schedule/2026/11_sched.htm",
-        "publisher": "مكتب إحصاءات العمل الأمريكي BLS",
-        "publishedAt": "2026-11-03"
       }
     ]
   }

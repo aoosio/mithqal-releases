@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-17-djibouti-tanker-sinks",
+    "eventKey": "djibouti-lilac-sinking-rescue-december-17-2026",
+    "slot": "12",
+    "title": "غرق ناقلة نفط قرب باب المندب وإنقاذ 19 شخصًا",
+    "summary": "أعلنت جيبوتي إنقاذ 19 شخصًا من أصل 26 كانوا على متن الناقلة «ليلاك»، واستمرار البحث عن 7 مفقودين. وفي حادث منفصل، أُصيبت ناقلة في مضيق هرمز وطاقمها بخير.",
+    "publishedAt": "2026-12-17T09:04:25.243Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-17-djibouti-tanker-sinks/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-17T08:20:28Z"
+      },
+      {
+        "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-17T07:14:16Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-gold-morning-rebound",
     "eventKey": "gold-spot-2026-12-17-baghdad-morning-rebound-from-3641",
     "slot": "08",

@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-17-djibouti-tanker-sinks",
+  "eventKey": "djibouti-lilac-sinking-rescue-december-17-2026",
+  "slot": "12",
+  "topic": "geopolitics",
+  "title": "غرق ناقلة نفط قرب باب المندب وإنقاذ 19 شخصًا",
+  "summary": "أعلنت جيبوتي إنقاذ 19 شخصًا من أصل 26 كانوا على متن الناقلة «ليلاك»، واستمرار البحث عن 7 مفقودين. وفي حادث منفصل، أُصيبت ناقلة في مضيق هرمز وطاقمها بخير.",
+  "publishedAt": "2026-12-17T09:04:25.243Z",
+  "sources": [
+    {
+      "id": "ap-djibouti",
+      "publisher": "أسوشيتد برس",
+      "title": "غرق الناقلة ليلاك قبالة جيبوتي وفقدان 7 أشخاص",
+      "url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc",
+      "publishedAt": "2026-12-17T08:20:28Z",
+      "reviewedAt": "2026-12-17T09:03:34Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-hormuz",
+      "publisher": "أسوشيتد برس",
+      "title": "تغطية 17 كانون الأول وإصابة ناقلة في مضيق هرمز",
+      "url": "https://apnews.com/article/fe52ff71767eec4d6bbf1ddc672993aa",
+      "publishedAt": "2026-12-17T07:14:16Z",
+      "reviewedAt": "2026-12-17T09:03:34Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "خطاب ميشيل بومان عن الاقتصاد الأميركي وسياسة الفائدة",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "publishedAt": "2026-12-16",
+      "reviewedAt": "2026-12-17T09:03:45Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-17T09:03:45Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-djibouti",
+      "text": "نجا 19 من 26 شخصًا، وبقي 7 في عداد المفقودين؛ الناقلة أفرغت حمولتها النفطية قبل الحادث."
+    },
+    {
+      "sourceId": "ap-hormuz",
+      "text": "أُصيبت ناقلة بمقذوف مجهول في هرمز ليل الأربعاء، والطاقم بخير، بحسب هيئة عمليات التجارة البحرية البريطانية."
+    },
+    {
+      "sourceId": "fed",
+      "text": "higher energy costs appear to be passing through to prices of the most exposed goods and services"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكم شخص أنقذوا؟",
+      "paragraphs": [
+        "غرقت ناقلة النفط «ليلاك» الأربعاء 16 كانون الأول في خليج عدن قبالة جيبوتي، قرب مضيق باب المندب. ونقلت أسوشيتد برس صباح الخميس عن السلطات الجيبوتية إنقاذ 19 من أصل 26 شخصًا كانوا على متنها، بينهم مصابان، فيما استمر البحث عن 7 مفقودين.",
+        "وقال وزير الاقتصاد والمالية الجيبوتي إن الناقلة كانت قد أفرغت كامل حمولتها النفطية قبل الحادث. وأعلنت الرئاسة فتح تحقيق لمعرفة سبب الحريق."
+      ],
+      "sourceIds": [
+        "ap-djibouti"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "بلاغ آخر من مضيق هرمز",
+      "paragraphs": [
+        "في حادث منفصل ليل الأربعاء، أُصيبت ناقلة أثناء عبورها مضيق هرمز. ونقلت أسوشيتد برس الخميس عن هيئة عمليات التجارة البحرية البريطانية أن جميع أفراد الطاقم بخير."
+      ],
+      "sourceIds": [
+        "ap-hormuz"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش تهم أخبار الشحن سوق الذهب؟",
+      "paragraphs": [
+        "إذا تأثرت إمدادات النفط، قد تنتقل زيادة تكاليف الطاقة إلى أسعار بعض السلع والخدمات، وهي قناة أشارت إليها ميشيل بومان من الاحتياطي الفيدرالي في خطابها يوم 16 كانون الأول. ويضع مجلس الذهب العالمي مخاطر التوترات السياسية إلى جانب التضخم والدولار والفائدة ضمن العوامل التي تتابعها سوق الذهب."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-20-bank-of-japan-rate-150",
+    "eventKey": "bank-of-japan-december-18-2026-rate-increase-150",
+    "slot": "08",
+    "title": "بنك اليابان يرفع الفائدة إلى 1.5%، أعلى مستوى في 31 عامًا",
+    "summary": "رفع بنك اليابان الفائدة ربع نقطة مئوية يوم الجمعة 18 كانون الأول. وأيّد القرار 7 أعضاء مقابل عضوين فضّلا التريّث.",
+    "publishedAt": "2026-12-20T08:04:59.181Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-20-bank-of-japan-rate-150/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-18T03:01:06Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/apac-quarterly-japans-inflation-problem",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-09-17"
+      }
+    ]
+  },
+  {
     "id": "2026-12-17-ecb-deposit-rate-275",
     "eventKey": "ecb-december-17-2026-rate-increase-deposit-275",
     "slot": "20",
@@ -2338,28 +2360,6 @@
       {
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
         "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-05"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-09-ny-fed-inflation-expectations",
-    "eventKey": "ny-fed-sce-october-2026",
-    "slot": "23",
-    "title": "فيدرالي نيويورك: توقعات التضخم لسنة تبقى عند 3.9%",
-    "summary": "مسح أكتوبر المنشور اليوم أبقى توقعات التضخم مستقرة، مع تباين في نظرة الأسر الأمريكية إلى سوق العمل.",
-    "publishedAt": "2026-11-09T20:08:53.075Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-09-ny-fed-inflation-expectations/",
-    "sources": [
-      {
-        "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261109",
-        "publisher": "بنك الاحتياطي الفيدرالي في نيويورك",
         "publishedAt": "2026-11-09"
       },
       {

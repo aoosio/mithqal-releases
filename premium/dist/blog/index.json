@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-20-ukraine-zaporizhzhia-power-outage",
+    "eventKey": "ukraine-zaporizhzhia-power-outage-december-20-2026",
+    "slot": "16",
+    "title": "انقطاع الكهرباء عن أكثر من 40 ألف أسرة في زابوريجيا قبل هدنتَي الأعياد",
+    "summary": "أعلن الرئيس الأوكراني تضرر شبكة الكهرباء في زابوريجيا الأحد، فيما أفادت الطوارئ بمقتل 4 أشخاص وإصابة 65 خلال 24 ساعة.",
+    "publishedAt": "2026-12-20T13:05:16.547Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-20-ukraine-zaporizhzhia-power-outage/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-20T10:47:39Z"
+      },
+      {
+        "url": "https://apnews.com/article/vatican-russia-ukraine-cuba-migration-f33bf3ab8b3c7c2524795e94ae2dfa36",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-20T12:04:49Z"
+      },
+      {
+        "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20-bank-of-japan-rate-150",
     "eventKey": "bank-of-japan-december-18-2026-rate-increase-150",
     "slot": "08",
@@ -2339,33 +2366,6 @@
         "url": "https://www.bls.gov/schedule/2026/11_sched.htm",
         "publisher": "مكتب إحصاءات العمل الأمريكي",
         "publishedAt": "2026-11-03"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-10-us-treasury-yields-november-9",
-    "eventKey": "us-treasury-par-yields-2026-11-09",
-    "slot": "08",
-    "title": "العائد الأمريكي لعشر سنوات يرتفع إلى 4.88% في قراءة 9 نوفمبر",
-    "summary": "أظهرت بيانات الخزانة الأمريكية زيادة محدودة بالعائد الاسمي والحقيقي لعشر سنوات مقارنة بقراءة 6 نوفمبر.",
-    "publishedAt": "2026-11-10T08:06:28.402Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-10-us-treasury-yields-november-9/",
-    "sources": [
-      {
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
-        "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-05"
       }
     ]
   }

@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-20-ukraine-zaporizhzhia-power-outage",
+  "eventKey": "ukraine-zaporizhzhia-power-outage-december-20-2026",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "انقطاع الكهرباء عن أكثر من 40 ألف أسرة في زابوريجيا قبل هدنتَي الأعياد",
+  "summary": "أعلن الرئيس الأوكراني تضرر شبكة الكهرباء في زابوريجيا الأحد، فيما أفادت الطوارئ بمقتل 4 أشخاص وإصابة 65 خلال 24 ساعة.",
+  "sources": [
+    {
+      "id": "ap-ukraine",
+      "publisher": "أسوشيتد برس",
+      "title": "تقرير 20 كانون الأول عن زابوريجيا وانقطاع الكهرباء",
+      "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+      "publishedAt": "2026-12-20T10:47:39Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-20T13:05:16.547Z"
+    },
+    {
+      "id": "ap-truces",
+      "publisher": "أسوشيتد برس",
+      "title": "متابعة هدنتَي عيد الميلاد ورأس السنة في أوكرانيا",
+      "url": "https://apnews.com/article/vatican-russia-ukraine-cuba-migration-f33bf3ab8b3c7c2524795e94ae2dfa36",
+      "publishedAt": "2026-12-20T12:04:49Z",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-20T13:05:16.547Z"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق سوق الذهب في 2027",
+      "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks",
+      "publishedAt": "2026-12-10",
+      "reviewedVia": "web",
+      "reviewedAt": "2026-12-20T13:05:16.547Z"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-ukraine",
+      "text": "أكثر من 40 ألف أسرة بلا كهرباء في زابوريجيا، ومقتل 4 وإصابة 65 خلال 24 ساعة بحسب الطوارئ."
+    },
+    {
+      "sourceId": "ap-truces",
+      "text": "ترامب أعلن هدنتين للأعياد بعد اتصاله ببوتين الجمعة، وبابا الفاتيكان رحّب بالإعلان الأحد."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "interest rates, the US dollar, growth, inflation and geopolitical risk"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكم أسرة تضررت؟",
+      "paragraphs": [
+        "قال الرئيس الأوكراني فولوديمير زيلينسكي الأحد 20 كانون الأول إن أضرارًا في شبكة الكهرباء بمنطقة زابوريجيا تركت أكثر من 40 ألف أسرة بلا كهرباء. ونقلت أسوشيتد برس عن هيئة الطوارئ الأوكرانية مقتل 4 أشخاص وإصابة 65 في المنطقة خلال الساعات الأربع والعشرين السابقة."
+      ],
+      "sourceIds": [
+        "ap-ukraine"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو وضع هدنتَي الأعياد؟",
+      "paragraphs": [
+        "جاءت الحصيلة بعد إعلان الرئيس الأميركي دونالد ترامب هدنتين مؤقتتين لعيد الميلاد ورأس السنة إثر اتصال مع الرئيس الروسي فلاديمير بوتين يوم الجمعة. ورحّب بابا الفاتيكان ليون الرابع عشر بالإعلان يوم الأحد، ودعا إلى الالتزام بالهدنتين."
+      ],
+      "sourceIds": [
+        "ap-truces"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "وين يدخل الذهب في الصورة؟",
+      "paragraphs": [
+        "يضع مجلس الذهب العالمي المخاطر الجيوسياسية ضمن عوامل تقييم الأونصة، إلى جانب الفائدة والدولار والتضخم. وتبقى متابعة تنفيذ الهدنتين جزءًا من متابعة المخاطر الدولية اللي تنظر إلها سوق الذهب مع هذه العوامل."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-20T13:05:16.547Z"
+}

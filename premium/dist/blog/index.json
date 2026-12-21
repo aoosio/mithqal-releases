@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-21-gold-late-below-3620",
+    "eventKey": "gold-spot-2026-12-21-baghdad-late-session-below-3620",
+    "slot": "23",
+    "title": "الذهب يتراجع إلى نحو 3,620 دولارًا للأونصة ليل الاثنين",
+    "summary": "سجّل الذهب الفوري 3,619.66 دولارًا عند 11 مساءً بتوقيت بغداد، أقل بنحو 30 دولارًا من قراءة الظهر. وبلغ عائد سندات الخزانة الأميركية لعشر سنوات 5.01% خلال تداولات الاثنين، بحسب أسوشيتد برس.",
+    "publishedAt": "2026-12-21T20:00:25.483Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-21-gold-late-below-3620/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-21T20:00:05Z"
+      },
+      {
+        "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-21T05:20:55Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-21-wgc-weekly-gold-etf-flows",
     "eventKey": "world-gold-council-weekly-markets-monitor-2026-12-21",
     "slot": "20",
@@ -2349,28 +2376,6 @@
         "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_05~d82730508f.en.html",
         "publisher": "البنك المركزي الأوروبي",
         "publishedAt": "2026-11-11"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-11-bowman-inflation-policy-outlook",
-    "eventKey": "bowman-economic-outlook-2026-11-10",
-    "slot": "12",
-    "title": "بومان: التضخم أكثر استمرارًا، وقرار الفائدة ينتظر البيانات",
-    "summary": "بومان تحذّر من استمرار ضغوط الأسعار. تقديرها لتضخم الاستهلاك الأساسي لا يمثل نتيجة التقرير الرسمي أو قرارًا للفائدة.",
-    "publishedAt": "2026-11-11T09:03:54.353Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-11-bowman-inflation-policy-outlook/",
-    "sources": [
-      {
-        "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
-        "publisher": "الاحتياطي الفيدرالي الأمريكي",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-05"
       }
     ]
   }

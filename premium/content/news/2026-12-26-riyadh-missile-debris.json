@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-26-riyadh-missile-debris",
+  "eventKey": "ap-riyadh-missile-debris-casualties-2026-12-26",
+  "slot": "20",
+  "topic": "geopolitics",
+  "title": "السعودية تعلن مقتل امرأتين وإصابة 24 شخصًا بسقوط حطام صاروخ في الرياض",
+  "summary": "أعلن الدفاع المدني السعودي حصيلة حادث السبت 26 كانون الأول. وتأتي الواقعة وسط توتر إقليمي يتابعه سوق الذهب إلى جانب أسعار الطاقة والفائدة.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "url": "https://apnews.com/article/saudi-riyadh-attack-houthis-yemen-missile-dc0c56ad2f4e5d4f32a0f20ad4e88818",
+      "publishedAt": "2026-12-26T14:54:48Z",
+      "reviewedAt": "2026-12-26T16:58:50Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "Weekly Markets Monitor — 21 December 2026",
+      "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-26T16:58:50Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "It said civilian facilities in Riyadh were damaged and 24 other people were hurt"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "persistent geopolitical risks could support gold through safe-haven demand"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "ماذا أعلنت السلطات السعودية؟",
+      "paragraphs": [
+        "قال الدفاع المدني السعودي إن حطام صاروخ جرى اعتراضه فوق الرياض يوم السبت 26 كانون الأول أدى إلى مقتل امرأتين وإصابة 24 شخصًا، وألحق أضرارًا بمنشآت مدنية، بحسب أسوشيتد برس. ونسبت السلطات السعودية إطلاق الصاروخ إلى الحوثيين في اليمن.",
+        "وأفادت الوكالة بأن هذه أول وفيات يُعلَن عنها في الرياض جراء هجمات من هذا النوع منذ تشرين الأول. وتأتي الواقعة بعد تكرار الهجمات في الأشهر الأخيرة."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "لماذا يتابع سوق الذهب هذه التطورات؟",
+      "paragraphs": [
+        "أشار مجلس الذهب العالمي في تقريره الأسبوعي الصادر في 21 كانون الأول إلى أن استمرار التوتر في المنطقة قد يدفع بعض المستثمرين إلى الذهب، وأن أي اضطراب في إمدادات الطاقة قد يزيد الضبابية حول التضخم. هذا سياق عام سبق حادث السبت؛ ولا يثبت الخبر وحده حصول اضطراب في صادرات النفط أو تحرك في سعر أونصة الذهب."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-26T17:00:00.376Z"
+}

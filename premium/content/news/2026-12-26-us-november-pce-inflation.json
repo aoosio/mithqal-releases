@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-26-us-november-pce-inflation",
+  "eventKey": "bea-personal-income-outlays-pce-2026-11",
+  "slot": "12",
+  "topic": "inflation",
+  "title": "التضخم الأميركي وفق مؤشر الإنفاق يستقر عند 3.8% في تشرين الثاني",
+  "summary": "أظهر تقرير 23 كانون الأول أن التضخم الأساسي بلغ 3.4% سنويًا، فيما تباطأت زيادة المؤشر العام من 0.3% إلى 0.1% على أساس شهري.",
+  "publishedAt": "2026-12-26T12:45:34.987Z",
+  "sources": [
+    {
+      "id": "bea",
+      "publisher": "مكتب التحليل الاقتصادي الأميركي",
+      "title": "Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "publishedAt": "2026-12-23T13:30:00Z",
+      "reviewedAt": "2026-12-26T12:45:34.987Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "bea-oct",
+      "publisher": "مكتب التحليل الاقتصادي الأميركي",
+      "title": "Personal Income and Outlays, October 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026/",
+      "publishedAt": "2026-11-25T13:30:00Z",
+      "reviewedAt": "2026-12-26T12:45:34.987Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-26T12:45:34.987Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "Gold Outlook 2027: Navigating the bends",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-26T12:45:34.987Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "bea",
+      "text": "the PCE price index for November increased 3.8 percent"
+    },
+    {
+      "sourceId": "bea-oct",
+      "text": "the PCE price index for October increased 3.8 percent"
+    },
+    {
+      "sourceId": "fed",
+      "text": "to 4 to 4-1/4 percent"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "gold becomes more attractive as bond yields fall"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "ماذا أظهر التقرير؟",
+      "paragraphs": [
+        "نشر مكتب التحليل الاقتصادي الأميركي في 23 كانون الأول بيانات مؤشر أسعار نفقات الاستهلاك الشخصي لشهر تشرين الثاني. ارتفع المؤشر 3.8% مقارنة بالشهر نفسه من العام الماضي، وهي النسبة نفسها التي أُعلنت لتشرين الأول. وبلغ التضخم الأساسي، الذي يستثني الغذاء والطاقة، 3.4% سنويًا مقابل 3.3% في تقرير الشهر السابق.",
+        "مقارنة بتشرين الأول، ارتفع المؤشر العام 0.1% والأساسي 0.2%. هكذا تباطأت الزيادة الشهرية في المؤشرين، بينما ارتفعت القراءة السنوية للأساسي. الفارق أن كل قراءة تقارن الأسعار بفترة مختلفة."
+      ],
+      "sourceIds": [
+        "bea",
+        "bea-oct"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "لماذا يهم متابعي الذهب؟",
+      "paragraphs": [
+        "كان الاحتياطي الفيدرالي قد رفع الفائدة في 9 كانون الأول إلى نطاق 4%–4.25%. ويتابع سوق الذهب بيانات التضخم لأنها تساعد في قراءة مسار الفائدة. ويوضح مجلس الذهب العالمي أن ارتفاع عوائد السندات قد يزيد جاذبيتها مقارنة بالذهب، الذي لا يدفع فائدة. تبقى العوائد والدولار والطلب عوامل منفصلة، لذلك لا تكفي قراءة التضخم وحدها لتفسير حركة الأونصة."
+      ],
+      "sourceIds": [
+        "fed",
+        "wgc"
+      ]
+    }
+  ]
+}

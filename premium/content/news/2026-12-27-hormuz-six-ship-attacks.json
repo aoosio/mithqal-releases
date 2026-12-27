@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-27-hormuz-six-ship-attacks",
+  "eventKey": "ukmto-hormuz-six-attacks-three-days-2026-12-27",
+  "slot": "20",
+  "topic": "geopolitics",
+  "title": "رصد بحري يؤكد 6 هجمات على سفن في هرمز ومحيطه خلال 3 أيام",
+  "summary": "أوردت أسوشيتد برس حصيلة جديدة عن هيئة عمليات التجارة البحرية البريطانية، التي قالت إن حركة السفن التجارية ما زالت منخفضة مقارنة بالفترة نفسها من العام الماضي.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "url": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f",
+      "publishedAt": "2026-12-27T09:55:58Z",
+      "reviewedAt": "2026-12-27T17:02:43.964Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "Weekly Markets Monitor — 21 December 2026",
+      "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-27T17:02:43.964Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "Monitor confirms 6 attacks on ships in past 3 days"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "potential energy disruptions adding to inflation uncertainty"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "ماذا أضاف التحديث البحري؟",
+      "paragraphs": [
+        "نقلت أسوشيتد برس في تحديثها يوم الأحد 27 كانون الأول عن هيئة عمليات التجارة البحرية البريطانية تأكيد 6 هجمات على سفن في مضيق هرمز والمياه المحيطة به خلال 3 أيام. الرقم حصيلة للفترة، ولا يعني تسجيل 6 هجمات إضافية بعد بلاغ الجبيل الذي تناولته نشرة الظهر.",
+        "وقالت الهيئة إن حركة السفن التجارية ما زالت منخفضة مقارنة بالفترة نفسها من العام الماضي. ولم يتضمن التحديث رقمًا يبيّن شكد تغيّرت كميات النفط المشحونة خلال الأيام الثلاثة."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "لماذا يهم متابعي الذهب؟",
+      "paragraphs": [
+        "أشار مجلس الذهب العالمي في تقريره الصادر في 21 كانون الأول إلى أن استمرار التوتر الإقليمي قد يزيد الطلب على الذهب بوصفه ملاذًا، بينما قد يضيف اضطراب إمدادات الطاقة ضبابية إلى توقعات التضخم. هذا يوضح سبب متابعة الشحن، لكنه لا يثبت أن الحصيلة الجديدة حرّكت سعر الأونصة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-27T17:02:43.964Z"
+}

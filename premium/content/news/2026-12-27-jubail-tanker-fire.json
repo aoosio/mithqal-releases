@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-27-jubail-tanker-fire",
+  "eventKey": "ukmto-jubail-tanker-fire-271-26",
+  "slot": "12",
+  "topic": "geopolitics",
+  "title": "بلاغ عن إصابة ناقلة قرب الجبيل السعودية وسلامة طاقمها",
+  "summary": "نشرت أسوشيتد برس يوم 27 كانون الأول تفاصيل بلاغ بحري عن حريق على ناقلة قرب الساحل السعودي. البلاغ لا يثبت توقف الشحن أو تحرك أسعار الذهب.",
+  "sources": [
+    {
+      "id": "ap",
+      "publisher": "أسوشيتد برس",
+      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "url": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f",
+      "publishedAt": "2026-12-27T09:55:58Z",
+      "reviewedAt": "2026-12-27T11:52:32.308Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "Weekly Markets Monitor — 21 December 2026",
+      "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-27T11:52:32.308Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap",
+      "text": "The impact hit the engine room and sparked a fire on the upper deck, but the crew was safe and accounted for"
+    },
+    {
+      "sourceId": "wgc",
+      "text": "persistent geopolitical risks could support gold through safe-haven demand"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "ماذا ورد في البلاغ البحري؟",
+      "paragraphs": [
+        "نقلت أسوشيتد برس يوم الأحد 27 كانون الأول عن هيئة عمليات التجارة البحرية البريطانية أنها تلقّت بلاغًا عن إصابة ناقلة قبالة الجبيل في السعودية. وأفادت الهيئة بأن المقذوف أصاب غرفة المحركات، واندلع حريق على السطح العلوي، فيما كان جميع أفراد الطاقم بخير.",
+        "وأوردت الوكالة بلاغًا منفصلًا نُشر الأحد أيضًا عن إصابة ناقلة أخرى كانت في طريقها إلى مضيق هرمز قبل يومين، من دون إصابات أو أضرار مُبلّغ عنها. البلاغان يتعلقان بحادثين منفصلين."
+      ],
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ما علاقة الشحن بسوق الذهب؟",
+      "paragraphs": [
+        "أشار مجلس الذهب العالمي في تقريره الصادر في 21 كانون الأول إلى أن استمرار التوتر في المنطقة قد يزيد الإقبال على الذهب بصفته ملاذًا، وأن أي تعطل في إمدادات الطاقة قد يزيد الضبابية حول التضخم. لذلك يهم متابعة ما إذا كانت البلاغات ستتبعها بيانات عن تأخير الشحن أو انخفاض الصادرات. هذه البلاغات وحدها لا تثبت تغير الإمدادات أو اتجاه الأونصة."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-27T11:52:32.308Z"
+}

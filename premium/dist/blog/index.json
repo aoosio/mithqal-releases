@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-27-jubail-tanker-fire",
+    "eventKey": "ukmto-jubail-tanker-fire-271-26",
+    "slot": "12",
+    "title": "بلاغ عن إصابة ناقلة قرب الجبيل السعودية وسلامة طاقمها",
+    "summary": "نشرت أسوشيتد برس يوم 27 كانون الأول تفاصيل بلاغ بحري عن حريق على ناقلة قرب الساحل السعودي. البلاغ لا يثبت توقف الشحن أو تحرك أسعار الذهب.",
+    "publishedAt": "2026-12-27T11:52:32.308Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-27-jubail-tanker-fire/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-27T09:55:58Z"
+      },
+      {
+        "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-riyadh-missile-debris",
     "eventKey": "ap-riyadh-missile-debris-casualties-2026-12-26",
     "slot": "20",
@@ -2389,28 +2411,6 @@
         "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-11-05"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-13-us-treasury-yields-november-12",
-    "eventKey": "us-treasury-par-yields-2026-11-12",
-    "slot": "08",
-    "title": "العائد الأمريكي لعشر سنوات يرتفع إلى 5.10% في قراءة 12 نوفمبر",
-    "summary": "زيادة 12 نقطة أساس عن 10 نوفمبر، مع صعود العائد الحقيقي لعشر سنوات إلى 2.86%.",
-    "publishedAt": "2026-11-13T05:00:51Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-13-us-treasury-yields-november-12/",
-    "sources": [
-      {
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
-        "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026",
-        "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-12"
       }
     ]
   }

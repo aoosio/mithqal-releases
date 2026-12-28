@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-28-gold-morning-near-3612",
+    "eventKey": "gold-spot-2026-12-28-baghdad-morning-near-3612",
+    "slot": "08",
+    "title": "أونصة الذهب قرب 3,612 دولارًا صباح الاثنين",
+    "summary": "سجّل الذهب الفوري نحو 3,612 دولارًا للأونصة عند الساعة 8:05 صباحًا بتوقيت بغداد، مع عودة التعاملات بعد عطلة نهاية الأسبوع. وينشر الفيدرالي محضر اجتماعه الأخير يوم الأربعاء.",
+    "publishedAt": "2026-12-28T05:06:45.642Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-28-gold-morning-near-3612/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-28T05:05:47Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-21"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-hormuz-six-ship-attacks",
     "eventKey": "ukmto-hormuz-six-attacks-three-days-2026-12-27",
     "slot": "20",
@@ -2389,28 +2416,6 @@
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-14-jefferson-inflation-policy-signal",
-    "eventKey": "jefferson-economic-outlook-2026-11-13",
-    "slot": "08",
-    "title": "جيفرسون: مسار التضخم الإشارة الأهم للسياسة النقدية",
-    "summary": "نائب رئيس الفيدرالي يشدّد على استمرار التضخم وتماسك العمل، بخطاب مؤرخ 13 نوفمبر يعرض رأيه الشخصي.",
-    "publishedAt": "2026-11-14T05:50:56.196Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-14-jefferson-inflation-policy-signal/",
-    "sources": [
-      {
-        "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
-        "publisher": "مجلس الاحتياطي الفيدرالي الأمريكي",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "url": "https://www.gold.org/goldhub/research/gold-market-commentary-october-2026",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-05"
       }
     ]
   }

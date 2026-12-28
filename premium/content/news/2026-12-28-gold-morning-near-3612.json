@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-28-gold-morning-near-3612",
+  "eventKey": "gold-spot-2026-12-28-baghdad-morning-near-3612",
+  "slot": "08",
+  "topic": "market",
+  "title": "أونصة الذهب قرب 3,612 دولارًا صباح الاثنين",
+  "summary": "سجّل الذهب الفوري نحو 3,612 دولارًا للأونصة عند الساعة 8:05 صباحًا بتوقيت بغداد، مع عودة التعاملات بعد عطلة نهاية الأسبوع. وينشر الفيدرالي محضر اجتماعه الأخير يوم الأربعاء.",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "Gold Spot Price — XAU/USD",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-28T05:05:47Z",
+      "reviewedAt": "2026-12-28T05:06:45.642Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-calendar",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "Federal Reserve Board Calendar — December 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28T05:06:45.642Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-28T05:06:45.642Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU: 3,612.360107 USD at 05:05:47 UTC on 2026-12-28"
+    },
+    {
+      "sourceId": "fed-calendar",
+      "text": "FOMC Minutes — Meeting of December 8-9 — December 30, 2:00 p.m."
+    },
+    {
+      "sourceId": "fed",
+      "text": "raise the target range for the federal funds rate by 1/4 percentage point"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت الأونصة صباح الاثنين؟",
+      "paragraphs": [
+        "أظهرت بيانات Gold API أن سعر أونصة الذهب الفوري بلغ 3,612.36 دولارًا عند الساعة 8:05 صباحًا بتوقيت بغداد يوم الاثنين 28 كانون الأول. هذا سعر عالمي عند وقت محدد، وليس سعر إغلاق الجلسة أو سعر بيع المصوغات عند الصائغ."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ما الموعد الذي يراقبه السوق؟",
+      "paragraphs": [
+        "يُظهر جدول الاحتياطي الفيدرالي الأميركي أن محضر اجتماع 8 و9 كانون الأول يُنشر الأربعاء 30 كانون الأول، الساعة 10 مساءً بتوقيت بغداد. وكان الفيدرالي قد رفع الفائدة في ذلك الاجتماع بربع نقطة مئوية إلى نطاق 4%–4.25%. المحضر يوضح النقاش الذي سبق القرار ولا يمثل قرار فائدة جديدًا."
+      ],
+      "sourceIds": [
+        "fed-calendar",
+        "fed"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "كيف تقرأ السعر في العراق؟",
+      "paragraphs": [
+        "القراءة تخص الأونصة بالدولار. وعند احتساب القيمة المرجعية للمثقال بالدينار يدخل سعر الصرف المحلي والعيار في الحساب، فيما قد يختلف سعر القطعة في المحل بسبب أجور الصياغة."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-28T05:06:45.642Z"
+}

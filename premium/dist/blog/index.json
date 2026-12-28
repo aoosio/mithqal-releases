@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-28-cuba-us-strikes-gold-markets",
+    "eventKey": "us-announces-cuba-strikes-havana-2026-12-28",
+    "slot": "12",
+    "title": "واشنطن تعلن ضربات في كوبا والذهب قرب 3,600 دولار ظهر الاثنين",
+    "summary": "أعلن الرئيس الأميركي دونالد ترامب تنفيذ ضربات في كوبا يوم الاثنين 28 كانون الأول. وفي تداولات اليوم، ارتفع برنت قليلًا وسجّل الذهب الفوري نحو 3,600 دولار للأونصة وقت الظهر ببغداد.",
+    "publishedAt": "2026-12-28T09:02:40.067Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-28-cuba-us-strikes-gold-markets/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-28"
+      },
+      {
+        "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-28T05:13:40Z"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-28T09:00:47Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-gold-morning-near-3612",
     "eventKey": "gold-spot-2026-12-28-baghdad-morning-near-3612",
     "slot": "08",
@@ -2389,28 +2416,6 @@
         "url": "https://apnews.com/article/mideast-news-israel-gaza-iran-november-15-2026-3b4adde832dadd333451fd2f7a51908c",
         "publisher": "أسوشيتد برس AP",
         "publishedAt": "2026-11-15"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-14-ap-hormuz-tanker-report",
-    "eventKey": "ap-iran-state-tv-hormuz-tankers-2026-11-14",
-    "slot": "20",
-    "title": "AP تنقل إعلاناً إيرانياً عن إصابة 3 ناقلات قرب هرمز",
-    "summary": "رواية نقلتها الوكالة عن التلفزيون الإيراني، مع غياب تفاصيل جنسيات السفن أو الإصابات البشرية.",
-    "publishedAt": "2026-11-14T17:02:36.168Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-14-ap-hormuz-tanker-report/",
-    "sources": [
-      {
-        "url": "https://apnews.com/article/mideast-news-israel-gaza-iran-november-14-ade76bebaf22135168aac6eb3016bc19",
-        "publisher": "أسوشيتد برس AP",
-        "publishedAt": "2026-11-14"
       },
       {
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",

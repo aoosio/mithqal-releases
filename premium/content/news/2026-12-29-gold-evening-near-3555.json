@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-29-gold-evening-near-3555",
+  "eventKey": "gold-spot-2026-12-29-baghdad-evening-near-3555",
+  "slot": "20",
+  "topic": "market",
+  "title": "الذهب يتراجع إلى نحو 3,555 دولارًا للأونصة مساء الثلاثاء",
+  "summary": "سجّل الذهب الفوري 3,555.42 دولارًا للأونصة الساعة 8:03 مساءً بتوقيت بغداد يوم الثلاثاء 29 كانون الأول، بتراجع يقارب 35 دولارًا عن قراءة العصر من المصدر نفسه.",
+  "publishedAt": "2026-12-29T17:04:37.959Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-29T17:03:54Z",
+      "reviewedAt": "2026-12-29T17:04:37.959Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-markets",
+      "publisher": "أسوشيتد برس",
+      "title": "تحديث تداولات الأسهم وعوائد الخزانة الأميركية يوم الثلاثاء",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6",
+      "publishedAt": "2026-12-29T04:17:35Z",
+      "reviewedAt": "2026-12-29T17:04:37.959Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "متابعة الأسواق الأسبوعية في 21 كانون الأول 2026",
+      "url": "https://www.gold.org/download/file/21490/WMM_21_Dec_2026_Twice_the_fun.pdf",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-29T17:04:37.959Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD: 3,555.419922 at 2026-12-29T17:03:54Z; 3,590.350098 at 2026-12-29T12:08:53Z."
+    },
+    {
+      "sourceId": "ap-markets",
+      "text": "U.S. 10-year Treasury yield: 5.07%, from 5.03% late Monday."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "Weekly market monitor discusses Treasury yields and the dollar as factors for gold."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تراجعت الأونصة؟",
+      "paragraphs": [
+        "أظهرت بيانات Gold API قراءة 3,555.42 دولارًا للأونصة عند الساعة 8:03 مساءً ببغداد. وكانت القراءة الساعة 3:08 عصرًا عند 3,590.35 دولارًا. الفرق بين الرصدين 34.93 دولارًا، أي قرابة 1%. هذي مقارنة بين سعرين فوريين خلال الجلسة، وسعر الإغلاق يتحدد مع نهاية التداول."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد بلغ عائد الخزانة الأميركية؟",
+      "paragraphs": [
+        "في تغطيتها للتداولات الأميركية صباح الثلاثاء، ذكرت أسوشيتد برس أن عائد سندات الخزانة الأميركية لأجل 10 سنوات بلغ 5.07%، مقابل 5.03% في أواخر تداولات الاثنين. القراءتان تخصان سوق السندات في وقت مختلف عن قراءة الذهب المسائية."
+      ],
+      "sourceIds": [
+        "ap-markets"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش ينذكر العائد ويا الذهب؟",
+      "paragraphs": [
+        "يتابع مجلس الذهب العالمي عوائد السندات والدولار ضمن عوامل حركة الذهب. ارتفاع العائد يزيد الدخل الممكن من السندات، فيما الذهب نفسه ما يدفع فائدة. تحديد أثر العائد على حركة الأونصة يحتاج مقارنة بتحركات بقية عوامل السوق."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

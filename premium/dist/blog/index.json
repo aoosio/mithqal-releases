@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-29-us-seven-year-auction",
+    "eventKey": "us-treasury-seven-year-note-auction-2026-12-29-91282cse2",
+    "slot": "23",
+    "title": "عائد مزاد الخزانة الأميركية لأجل 7 سنوات يرتفع إلى 4.985%",
+    "summary": "طرحت الخزانة الأميركية سندات لأجل 7 سنوات بقيمة 44 مليار دولار يوم الثلاثاء 29 كانون الأول. ارتفع عائد المزاد مقارنةً بتشرين الثاني، فيما سجّلت أونصة الذهب نحو 3,542 دولارًا ليلًا بتوقيت بغداد.",
+    "publishedAt": "2026-12-29T20:02:13.166Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-29-us-seven-year-auction/",
+    "sources": [
+      {
+        "url": "https://fiscaldata.treasury.gov/datasets/treasury-securities-auctions-data/treasury-securities-auctions-data-updated",
+        "publisher": "وزارة الخزانة الأميركية",
+        "publishedAt": "2026-12-29"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-29T20:00:24Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-gold-evening-near-3555",
     "eventKey": "gold-spot-2026-12-29-baghdad-evening-near-3555",
     "slot": "20",
@@ -2409,28 +2431,6 @@
         "url": "https://www.reuters.com/world/india/gold-edges-higher-investors-await-warsh-remarks-rate-signals-2026-11-16/",
         "publisher": "رويترز",
         "publishedAt": "2026-11-16T01:25:00Z"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-16-ecb-sovereign-debt-yield-risks",
-    "eventKey": "ecb-vujcic-financial-stability-speech-2026-11-16",
-    "slot": "12",
-    "title": "تحذير أوروبي من مخاطر الديون والعوائد الطويلة",
-    "summary": "خطاب جديد لنائب رئيس المركزي الأوروبي يربط هشاشة الديون بضغوط العوائد، ويحذّر من استمرار أثر صدمة الطاقة.",
-    "publishedAt": "2026-11-16T09:07:01.385Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-16-ecb-sovereign-debt-yield-risks/",
-    "sources": [
-      {
-        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-        "publisher": "البنك المركزي الأوروبي",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
       }
     ]
   }

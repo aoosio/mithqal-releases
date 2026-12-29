@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-29-gold-below-3600",
+  "eventKey": "gold-spot-2026-12-29-baghdad-below-3600",
+  "slot": "12",
+  "topic": "market",
+  "title": "الذهب دون 3,600 دولار للأونصة بعد ظهر الثلاثاء",
+  "summary": "سجّل الذهب الفوري 3,590.35 دولارًا للأونصة عند الساعة 3:08 عصرًا بتوقيت بغداد يوم الثلاثاء 29 كانون الأول، أي أقل بنحو 10 دولارات من قراءة ظهر الاثنين.",
+  "publishedAt": "2026-12-29T12:09:56.410Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-29T12:08:53Z",
+      "reviewedAt": "2026-12-29T12:09:56.410Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-markets",
+      "publisher": "أسوشيتد برس",
+      "title": "متابعة الأسهم والنفط والعملات يوم الثلاثاء",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6",
+      "publishedAt": "2026-12-29T04:17:35Z",
+      "reviewedAt": "2026-12-29T12:09:56.410Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-calendar",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "جدول الاحتياطي الفيدرالي لشهر كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2025-06-24",
+      "reviewedAt": "2026-12-29T12:09:56.410Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD: 3,590.350098 at 2026-12-29T12:08:53Z; 3,600.439941 at 2026-12-28T09:00:47Z, recorded in the prior bulletin."
+    },
+    {
+      "sourceId": "ap-markets",
+      "text": "Dollar: 162.61 yen from 162.74. Euro: $1.0681 from $1.0689."
+    },
+    {
+      "sourceId": "fed-calendar",
+      "text": "December 30, 2:00 p.m.: FOMC Minutes, meeting of December 8–9."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت الأونصة؟",
+      "paragraphs": [
+        "بلغ سعر الأونصة الفوري 3,590.35 دولارًا عصر الثلاثاء وفق Gold API. وفي رصد ظهر الاثنين، سجّل المصدر نفسه 3,600.44 دولارًا. الفرق 10.09 دولارات للأونصة بين قراءتين في وقتين مختلفين من التداول."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شلون تحرّك الدولار؟",
+      "paragraphs": [
+        "في قراءتها لتداولات الثلاثاء، ذكرت أسوشيتد برس أن الدولار تراجع من 162.74 إلى 162.61 ينًا، بينما انخفض اليورو من 1.0689 إلى 1.0681 دولار. هذي القراءات تخص عملات مختلفة، وتبيّن أن الدولار تحرّك باتجاهين مختلفين أمام الين واليورو في الرصد نفسه."
+      ],
+      "sourceIds": [
+        "ap-markets"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو الموعد الجاي؟",
+      "paragraphs": [
+        "ينشر الاحتياطي الفيدرالي يوم الأربعاء 30 كانون الأول، الساعة 10 ليلًا بتوقيت بغداد، محضر اجتماعه المنعقد يومي 8 و9 كانون الأول. المحضر يوضح النقاش اللي دار في الاجتماع، والقراءات الحالية للذهب والعملات ما تكفي وحدها لمعرفة اتجاه السعر بعد نشره."
+      ],
+      "sourceIds": [
+        "fed-calendar",
+        "gold-api",
+        "ap-markets"
+      ]
+    }
+  ]
+}

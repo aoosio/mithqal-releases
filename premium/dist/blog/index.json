@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-29-gold-below-3600",
+    "eventKey": "gold-spot-2026-12-29-baghdad-below-3600",
+    "slot": "12",
+    "title": "الذهب دون 3,600 دولار للأونصة بعد ظهر الثلاثاء",
+    "summary": "سجّل الذهب الفوري 3,590.35 دولارًا للأونصة عند الساعة 3:08 عصرًا بتوقيت بغداد يوم الثلاثاء 29 كانون الأول، أي أقل بنحو 10 دولارات من قراءة ظهر الاثنين.",
+    "publishedAt": "2026-12-29T12:09:56.410Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-29-gold-below-3600/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-29T12:08:53Z"
+      },
+      {
+        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-29T04:17:35Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-iraq-21k-reference-falls",
     "eventKey": "iraqsm-21k-mithqal-reference-2026-12-28-vs-2026-12-27",
     "slot": "16",
@@ -2394,28 +2421,6 @@
         "url": "https://apnews.com/article/263988f2ec1894d3bf88522fd12500a6",
         "publisher": "أسوشيتد برس AP",
         "publishedAt": "2026-11-16"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-15-ap-aden-evening-explosions",
-    "eventKey": "ap-aden-evening-explosions-2026-11-15",
-    "slot": "23",
-    "title": "AP: انفجارات في عدن مساء الأحد",
-    "summary": "مراسل الوكالة سمع انفجارات مساءً، فيما نسبت وسائل إعلام محلية هجوماً صاروخياً إلى الحوثيين، وسط تصعيد قرب باب المندب.",
-    "publishedAt": "2026-11-15T20:03:07.532Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-15-ap-aden-evening-explosions/",
-    "sources": [
-      {
-        "url": "https://apnews.com/article/3b4adde832dadd333451fd2f7a51908c",
-        "publisher": "أسوشيتد برس AP",
-        "publishedAt": "2026-11-15"
       },
       {
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",

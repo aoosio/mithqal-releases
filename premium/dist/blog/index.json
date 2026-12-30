@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-30-fed-minutes-inflation-rates",
+    "eventKey": "fed-fomc-december-8-9-minutes-release-2026-12-30",
+    "slot": "23",
+    "title": "محضر الفيدرالي يكشف مخاوف من استمرار التضخم وترجيح زيادات أخرى بالفائدة",
+    "summary": "أظهر محضر اجتماع 8 و9 كانون الأول، المنشور الأربعاء 30 كانون الأول، أن معظم المشاركين رأوا أن التقدم نحو هدف التضخم البالغ 2% توقف. ورجّح جميع المشاركين تقريبًا أن زيادات أخرى للفائدة قد تكون مناسبة وفق توقعاتهم الأساسية وقت الاجتماع.",
+    "publishedAt": "2026-12-30T20:05:15.820Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-30-fed-minutes-inflation-rates/",
+    "sources": [
+      {
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-30T19:00:00Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-30T19:00:00Z"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-30T20:04:26Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-ecb-euro-dollar-year-low",
     "eventKey": "ecb-euro-reference-exchange-rate-2026-12-30-usd-10597",
     "slot": "20",
@@ -2439,28 +2471,6 @@
         "url": "https://apnews.com/article/582e0b5d51be06f0ed630fac24f39b72",
         "publisher": "أسوشيتد برس AP",
         "publishedAt": "2026-11-17"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-17-uk-wages-and-labour-market",
-    "eventKey": "uk-labour-market-november-2026-release",
-    "slot": "12",
-    "title": "بريطانيا: نمو الأجور يتباطأ والبطالة تنخفض إلى 4.6%",
-    "summary": "بيانات 17 نوفمبر تظهر نمو الأجور دون المكافآت بنسبة 3.5% سنويًا، مع انخفاض البطالة وتراجع الوظائف الشاغرة. إشارات متباينة يتابعها بنك إنجلترا لتقييم ضغوط التضخم.",
-    "publishedAt": "2026-11-17T09:06:54.737Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-17-uk-wages-and-labour-market/",
-    "sources": [
-      {
-        "url": "https://www.reuters.com/world/uk/uk-wage-growth-slows-35-three-months-september-2026-11-17/",
-        "publisher": "رويترز",
-        "publishedAt": "2026-11-17T07:07:00Z"
       },
       {
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",

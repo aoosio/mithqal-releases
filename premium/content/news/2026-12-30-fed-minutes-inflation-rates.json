@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-30-fed-minutes-inflation-rates",
+  "eventKey": "fed-fomc-december-8-9-minutes-release-2026-12-30",
+  "slot": "23",
+  "topic": "rates",
+  "title": "محضر الفيدرالي يكشف مخاوف من استمرار التضخم وترجيح زيادات أخرى بالفائدة",
+  "summary": "أظهر محضر اجتماع 8 و9 كانون الأول، المنشور الأربعاء 30 كانون الأول، أن معظم المشاركين رأوا أن التقدم نحو هدف التضخم البالغ 2% توقف. ورجّح جميع المشاركين تقريبًا أن زيادات أخرى للفائدة قد تكون مناسبة وفق توقعاتهم الأساسية وقت الاجتماع.",
+  "publishedAt": "2026-12-30T20:05:15.820Z",
+  "sources": [
+    {
+      "id": "fed-minutes",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "محضر اجتماع لجنة السوق المفتوحة يومي 8 و9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "reviewedAt": "2026-12-30T20:05:15.820Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-release",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان نشر محضر اجتماع كانون الأول",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "reviewedAt": "2026-12-30T20:05:15.820Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-30T20:04:26Z",
+      "reviewedAt": "2026-12-30T20:05:15.820Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق الذهب لعام 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-30T20:05:15.820Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "fed-minutes",
+      "text": "Most: disinflation progress stalled. Almost all: further increases likely appropriate. Two: larger hikes conditional. All supported a 25-basis-point increase to 4%–4.25%."
+    },
+    {
+      "sourceId": "fed-release",
+      "text": "December 30, 2:00 p.m. EST: published minutes of the December 8–9 FOMC meeting."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,520.860107 at 20:04:26 UTC on December 30."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "The gold outlook identifies interest rates and currency moves as factors affecting gold."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو كشف المحضر؟",
+      "paragraphs": [
+        "نشر الفيدرالي المحضر الساعة 10 ليلًا بتوقيت بغداد. وبيّن أن كثيرًا من المشاركين قلقوا من استمرار التضخم مع تغيّر طريقة تسعير الشركات تحت ضغط التكاليف. ورأى اثنان أن زيادات أكبر من ربع نقطة مئوية قد تصير مناسبة إذا ظل التقدم نحو هدف 2% ضعيفًا."
+      ],
+      "sourceIds": [
+        "fed-minutes",
+        "fed-release"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد صارت الفائدة بقرار كانون الأول؟",
+      "paragraphs": [
+        "أيّد جميع المشاركين رفع نطاق الفائدة ربع نقطة مئوية إلى 4.00%–4.25% في اجتماع 8 و9 كانون الأول. وأوضح المحضر أن القرارات المقبلة تعتمد على البيانات الجديدة وتغيّر التوقعات والمخاطر."
+      ],
+      "sourceIds": [
+        "fed-minutes"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت أونصة الذهب؟",
+      "paragraphs": [
+        "سجّلت الأونصة الفورية 3,520.86 دولارًا عند الساعة 11:04 ليلًا بتوقيت بغداد، وفق Gold API."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش أهل الذهب يتابعون الفائدة؟",
+      "paragraphs": [
+        "الذهب ما يدفع فائدة. ولما ترتفع عوائد السندات، يزيد العائد اللي يفوّته المستثمر إذا احتفظ بالذهب. ويذكر مجلس الذهب العالمي أن الصرف والطلب والمخاطر تدخل أيضًا بحركة السعر."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

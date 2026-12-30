@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-30-gold-afternoon-below-3530",
+  "eventKey": "gold-spot-2026-12-30-baghdad-afternoon-below-3530",
+  "slot": "16",
+  "topic": "market",
+  "title": "أونصة الذهب تنزل دون 3,530 دولارًا قبيل الرابعة عصرًا",
+  "summary": "سجّلت الأونصة الفورية 3,527.69 دولارًا قبيل الرابعة عصر الأربعاء 30 كانون الأول بتوقيت بغداد، بانخفاض 26.53 دولارًا عن قراءة ما قبل الظهر. وبلغ سعر بيع 100 دولار في بورصة الكفاح 168,400 دينار.",
+  "publishedAt": "2026-12-30T13:00:00.385Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-30T12:57:55Z",
+      "reviewedAt": "2026-12-30T12:59:44Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "baghdad-fx",
+      "publisher": "الأسواق (IQWealth)",
+      "title": "سعر الدولار في العراق يوم 30 كانون الأول 2026",
+      "url": "https://iraqsm.com/fx/2026-12-30",
+      "publishedAt": "2026-12-30T08:00:00+03:00",
+      "reviewedAt": "2026-12-30T12:59:44Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-calendar",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "جدول الاحتياطي الفيدرالي لشهر كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2025-06-24",
+      "reviewedAt": "2026-12-30T12:59:44Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-decision",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "بيان قرار الفائدة في 9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "reviewedAt": "2026-12-30T12:59:44Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,527.689941 at 12:57:55 UTC; 3,554.219971 at 08:55:55 UTC on 30 December."
+    },
+    {
+      "sourceId": "baghdad-fx",
+      "text": "بغداد الساعة 15:28: سعر بيع 100 دولار في بورصة الكفاح 168,400 دينار."
+    },
+    {
+      "sourceId": "fed-calendar",
+      "text": "30 December, 2:00 p.m. Eastern: FOMC minutes from December 8–9."
+    },
+    {
+      "sourceId": "fed-decision",
+      "text": "9 December: target range raised by 25 basis points to 4.00%–4.25%."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد نزلت الأونصة؟",
+      "paragraphs": [
+        "أظهر Gold API أن الذهب الفوري سجّل 3,527.69 دولارًا للأونصة عند الساعة 3:57 عصرًا بتوقيت بغداد. وكان قد سجّل 3,554.22 دولارًا عند الساعة 11:55 صباحًا بحسب المصدر نفسه. الفرق بين القراءتين 26.53 دولارًا، أي نحو 0.75%."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد كان الدولار ببغداد؟",
+      "paragraphs": [
+        "بلغ سعر بيع 100 دولار في بورصة الكفاح 168,400 دينار عند الساعة 3:28 عصرًا. عند تحويل قراءة الأونصة بهذا الصرف، تطلع القيمة المعدنية لمثقال عيار 21 نحو 835,600 دينار لوزن 5 غرامات، قبل المصنعية وهامش المحل."
+      ],
+      "sourceIds": [
+        "baghdad-fx",
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "متى ينزل محضر الفيدرالي؟",
+      "paragraphs": [
+        "ينشر الفيدرالي محضر اجتماعه الساعة 10 ليلًا بتوقيت بغداد. المحضر يرجع لاجتماع 8 و9 كانون الأول، اللي رفع بيه نطاق الفائدة ربع نقطة مئوية إلى 4.00%–4.25%. القراءتان المذكورتان للذهب سبقتا موعد نشر المحضر."
+      ],
+      "sourceIds": [
+        "fed-calendar",
+        "fed-decision",
+        "gold-api"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-30-gold-afternoon-below-3530",
+    "eventKey": "gold-spot-2026-12-30-baghdad-afternoon-below-3530",
+    "slot": "16",
+    "title": "أونصة الذهب تنزل دون 3,530 دولارًا قبيل الرابعة عصرًا",
+    "summary": "سجّلت الأونصة الفورية 3,527.69 دولارًا قبيل الرابعة عصر الأربعاء 30 كانون الأول بتوقيت بغداد، بانخفاض 26.53 دولارًا عن قراءة ما قبل الظهر. وبلغ سعر بيع 100 دولار في بورصة الكفاح 168,400 دينار.",
+    "publishedAt": "2026-12-30T13:00:00.385Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-30-gold-afternoon-below-3530/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-30T12:57:55Z"
+      },
+      {
+        "url": "https://iraqsm.com/fx/2026-12-30",
+        "publisher": "الأسواق (IQWealth)",
+        "publishedAt": "2026-12-30T08:00:00+03:00"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-09T19:00:00Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-ecb-november-money-growth",
     "eventKey": "ecb-monetary-developments-2026-11-release-2026-12-30",
     "slot": "12",
@@ -2424,28 +2456,6 @@
         "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-waller-dollar",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-11-16"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-16-warsh-technology-policy-scenarios",
-    "eventKey": "warsh-productivity-jobs-opening-2026-11-16",
-    "slot": "23",
-    "title": "وارش: التقنية الجديدة قد تغيّر النمو والوظائف والسياسة النقدية",
-    "summary": "رئيس الفيدرالي يعرض مسارات اقتصادية بديلة للذكاء الفائق، ويشدد على أنها سيناريوهات توضيحية وليست توقعات.",
-    "publishedAt": "2026-11-16T20:05:39.598Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-16-warsh-technology-policy-scenarios/",
-    "sources": [
-      {
-        "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-        "publisher": "مجلس الاحتياطي الفيدرالي",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
       }
     ]
   }

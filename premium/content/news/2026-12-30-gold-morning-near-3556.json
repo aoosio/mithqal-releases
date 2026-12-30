@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-30-gold-morning-near-3556",
+  "eventKey": "gold-spot-2026-12-30-baghdad-morning-near-3556",
+  "slot": "08",
+  "topic": "market",
+  "title": "أونصة الذهب ترتفع إلى نحو 3,556 دولارًا صباح الأربعاء",
+  "summary": "سجّل الذهب الفوري 3,555.52 دولارًا للأونصة الساعة 8 صباحًا بتوقيت بغداد يوم الأربعاء 30 كانون الأول، بزيادة نحو 13 دولارًا عن قراءة ليلة الثلاثاء. وينشر الفيدرالي محضر اجتماعه عند الساعة 10 ليلًا بتوقيت بغداد.",
+  "publishedAt": "2026-12-30T05:01:57.485Z",
+  "sources": [
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-30T05:00:25Z",
+      "reviewedAt": "2026-12-30T05:01:57.485Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "treasury",
+      "publisher": "وزارة الخزانة الأميركية",
+      "title": "جدول العوائد اليومية لسندات الخزانة في كانون الأول 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "publishedAt": "2026-12-29",
+      "reviewedAt": "2026-12-30T05:01:57.485Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-calendar",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "جدول الاحتياطي الفيدرالي لشهر كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": "2025-06-24",
+      "reviewedAt": "2026-12-30T05:01:57.485Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD 3,555.520020 at 2026-12-30T05:00:25Z; 3,542.209961 at 2026-12-29T20:00:24Z."
+    },
+    {
+      "sourceId": "treasury",
+      "text": "December 29 and 28, 10-year: 5.07% and 5.04%; 2-year: 4.85% on both dates."
+    },
+    {
+      "sourceId": "fed-calendar",
+      "text": "December 30, 2:00 p.m. Eastern: FOMC Minutes, meeting of December 8–9."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تغيّرت الأونصة من ليلة الثلاثاء؟",
+      "paragraphs": [
+        "عند الساعة 8 صباحًا بتوقيت بغداد، أظهرت بيانات Gold API أن الذهب الفوري بلغ 3,555.52 دولارًا للأونصة. وكان 3,542.21 دولارًا عند الساعة 11 ليلًا الثلاثاء وفق المصدر نفسه. الفرق 13.31 دولارًا، أي قرابة 0.4% بين القراءتين."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شنو سجّل جدول الخزانة؟",
+      "paragraphs": [
+        "أظهر الجدول اليومي للخزانة الأميركية أن العائد المرجعي لأجل 10 سنوات بلغ 5.07% يوم الثلاثاء 29 كانون الأول، مقابل 5.04% يوم الاثنين. وبقي العائد لأجل سنتين عند 4.85% في اليومين. هذي أرقام سوق السندات الأميركية بتواريخها، وقراءة الأونصة تخص صباح الأربعاء."
+      ],
+      "sourceIds": [
+        "treasury",
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "متى ينشر الفيدرالي المحضر؟",
+      "paragraphs": [
+        "موعد نشر محضر اجتماع 8 و9 كانون الأول هو الساعة 10 ليلًا بتوقيت بغداد يوم الأربعاء. المحضر يعرض النقاش اللي دار بالاجتماع، وتبقى أرقام الذهب الواردة هنا قراءات عند أوقات محددة من التداول."
+      ],
+      "sourceIds": [
+        "fed-calendar",
+        "gold-api"
+      ]
+    }
+  ]
+}

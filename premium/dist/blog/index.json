@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-30-gold-morning-near-3556",
+    "eventKey": "gold-spot-2026-12-30-baghdad-morning-near-3556",
+    "slot": "08",
+    "title": "أونصة الذهب ترتفع إلى نحو 3,556 دولارًا صباح الأربعاء",
+    "summary": "سجّل الذهب الفوري 3,555.52 دولارًا للأونصة الساعة 8 صباحًا بتوقيت بغداد يوم الأربعاء 30 كانون الأول، بزيادة نحو 13 دولارًا عن قراءة ليلة الثلاثاء. وينشر الفيدرالي محضر اجتماعه عند الساعة 10 ليلًا بتوقيت بغداد.",
+    "publishedAt": "2026-12-30T05:01:57.485Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-30-gold-morning-near-3556/",
+    "sources": [
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-30T05:00:25Z"
+      },
+      {
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+        "publisher": "وزارة الخزانة الأميركية",
+        "publishedAt": "2026-12-29"
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2025-06-24"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-us-seven-year-auction",
     "eventKey": "us-treasury-seven-year-note-auction-2026-12-29-91282cse2",
     "slot": "23",
@@ -2414,23 +2441,6 @@
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-16-gold-october-2025-low",
-    "eventKey": "reuters-gold-october-2025-low-2026-11-16",
-    "slot": "16",
-    "title": "الذهب يلامس أدنى مستوى منذ أكتوبر 2025",
-    "summary": "رويترز: الأونصة لامست 3,830 دولار خلال جلسة الاثنين، ثم سجلت 3,874.49 دولار عند قراءة 11:17 بتوقيت غرينتش.",
-    "publishedAt": "2026-11-16T13:05:53.766Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-16-gold-october-2025-low/",
-    "sources": [
-      {
-        "url": "https://www.reuters.com/world/india/gold-edges-higher-investors-await-warsh-remarks-rate-signals-2026-11-16/",
-        "publisher": "رويترز",
-        "publishedAt": "2026-11-16T01:25:00Z"
       }
     ]
   }

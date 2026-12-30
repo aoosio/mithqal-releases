@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-30-ecb-november-money-growth",
+  "eventKey": "ecb-monetary-developments-2026-11-release-2026-12-30",
+  "slot": "12",
+  "topic": "rates",
+  "title": "نمو المعروض النقدي في منطقة اليورو يتباطأ إلى 2.9%",
+  "summary": "أظهرت بيانات المركزي الأوروبي الصادرة في 30 كانون الأول تباطؤ نمو المعروض النقدي الواسع في تشرين الثاني إلى 2.9% سنويًا، مقابل 3.6% في تشرين الأول، فيما تسارع نمو قروض الشركات.",
+  "publishedAt": "2026-12-30T09:01:29.128Z",
+  "sources": [
+    {
+      "id": "ecb-money",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "التطورات النقدية في منطقة اليورو في تشرين الثاني 2026",
+      "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "publishedAt": "2026-12-30T09:00:00Z",
+      "reviewedAt": "2026-12-30T09:01:29.128Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb-rates",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "قرارات السياسة النقدية في 17 كانون الأول 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-30T09:01:29.128Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-30T08:55:55Z",
+      "reviewedAt": "2026-12-30T09:01:29.128Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ecb-money",
+      "text": "November versus October: M3 2.9% vs 3.6%, household loans 3.0% vs 3.1%, non-financial corporations 4.8% vs 4.5%."
+    },
+    {
+      "sourceId": "ecb-rates",
+      "text": "Deposit facility rate 2.75%, effective 23 December 2026."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU USD 3,554.219971 at 2026-12-30T08:55:55Z."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو اللي تغيّر بتشرين الثاني؟",
+      "paragraphs": [
+        "قال المركزي الأوروبي إن نمو المعروض النقدي الواسع، المعروف بـ M3، تباطأ إلى 2.9% على أساس سنوي من 3.6% في تشرين الأول. المؤشر يجمع النقد المتداول والودائع وبعض الأدوات المالية القصيرة الأجل. وتراجع نمو القروض المعدّلة للأسر من 3.1% إلى 3.0%، فيما تسارع نمو قروض الشركات غير المالية من 4.5% إلى 4.8%."
+      ],
+      "sourceIds": [
+        "ecb-money"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو علاقة البيانات بالفائدة والذهب؟",
+      "paragraphs": [
+        "توضح البيانات شلون تتحرك السيولة والقروض بمنطقة اليورو. وهي تخص تشرين الثاني، قبل قرار المركزي الأوروبي في 17 كانون الأول برفع فائدة الإيداع إلى 2.75%. سوق الذهب يتابع الفائدة وأسعار الصرف، وهذه الأرقام وحدها ما تحدد اتجاه الأونصة."
+      ],
+      "sourceIds": [
+        "ecb-money",
+        "ecb-rates"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد كانت الأونصة قبيل الظهر؟",
+      "paragraphs": [
+        "سجّلت الأونصة الفورية 3,554.22 دولارًا عند الساعة 11:55 صباحًا بتوقيت بغداد، بحسب Gold API. القراءة سبقت صدور البيانات الأوروبية بدقائق."
+      ],
+      "sourceIds": [
+        "gold-api",
+        "ecb-money"
+      ]
+    }
+  ]
+}

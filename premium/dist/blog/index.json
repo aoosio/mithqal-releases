@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-30-ecb-november-money-growth",
+    "eventKey": "ecb-monetary-developments-2026-11-release-2026-12-30",
+    "slot": "12",
+    "title": "نمو المعروض النقدي في منطقة اليورو يتباطأ إلى 2.9%",
+    "summary": "أظهرت بيانات المركزي الأوروبي الصادرة في 30 كانون الأول تباطؤ نمو المعروض النقدي الواسع في تشرين الثاني إلى 2.9% سنويًا، مقابل 3.6% في تشرين الأول، فيما تسارع نمو قروض الشركات.",
+    "publishedAt": "2026-12-30T09:01:29.128Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-30-ecb-november-money-growth/",
+    "sources": [
+      {
+        "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-30T09:00:00Z"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-17"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-30T08:55:55Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-gold-morning-near-3556",
     "eventKey": "gold-spot-2026-12-30-baghdad-morning-near-3556",
     "slot": "08",
@@ -2413,28 +2440,6 @@
       {
         "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
         "publisher": "مجلس الاحتياطي الفيدرالي",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-16-ny-fed-manufacturing-prices",
-    "eventKey": "ny-fed-empire-state-november-2026",
-    "slot": "20",
-    "title": "تصنيع نيويورك يتباطأ في نوفمبر وضغوط الأسعار تستمر",
-    "summary": "فيدرالي نيويورك: مؤشر النشاط تراجع إلى 7.8، مع استمرار نمو التوظيف وتباطؤ وتيرة زيادة الأسعار.",
-    "publishedAt": "2026-11-16T17:00:19.620Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-16-ny-fed-manufacturing-prices/",
-    "sources": [
-      {
-        "url": "https://www.newyorkfed.org/medialibrary/media/survey/empire/empire2026/2026_11_empire-state-manufacturing-survey.pdf",
-        "publisher": "بنك الاحتياطي الفيدرالي في نيويورك",
         "publishedAt": "2026-11-16"
       },
       {

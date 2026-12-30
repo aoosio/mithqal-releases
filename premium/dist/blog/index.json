@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-30-ecb-euro-dollar-year-low",
+    "eventKey": "ecb-euro-reference-exchange-rate-2026-12-30-usd-10597",
+    "slot": "20",
+    "title": "اليورو ينزل إلى 1.0597 دولار بأدنى سعر مرجعي له في 2026 حتى الآن",
+    "summary": "أظهر جدول البنك المركزي الأوروبي يوم الأربعاء 30 كانون الأول تراجع السعر المرجعي لليورو من 1.0662 إلى 1.0597 دولار، بانخفاض نحو 0.61% عن الثلاثاء. وهي أدنى قراءة يومية منشورة في سجل البنك لعام 2026 حتى ذلك التاريخ.",
+    "publishedAt": "2026-12-30T17:00:00.387Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-30-ecb-euro-dollar-year-low/",
+    "sources": [
+      {
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/usd.xml",
+        "publisher": "البنك المركزي الأوروبي",
+        "publishedAt": "2026-12-30"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-30T16:58:26Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-gold-afternoon-below-3530",
     "eventKey": "gold-spot-2026-12-30-baghdad-afternoon-below-3530",
     "slot": "16",
@@ -2434,28 +2466,6 @@
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-17-dollar-new-19-month-high",
-    "eventKey": "reuters-dollar-new-19-month-high-2026-11-17",
-    "slot": "08",
-    "title": "الدولار يسجل قمة جديدة منذ أبريل 2025",
-    "summary": "رويترز: مؤشر الدولار يصل إلى 103.66 في التداولات الآسيوية يوم 17 نوفمبر، مع استمرار رهانات تشديد الفائدة الأمريكية. هذا مؤشر عالمي، وليس سعر صرف الدولار بالدينار.",
-    "publishedAt": "2026-11-17T05:00:17.388Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-17-dollar-new-19-month-high/",
-    "sources": [
-      {
-        "url": "https://www.reuters.com/world/africa/us-dollar-hits-19-month-peak-fed-hike-bets-aussie-dips-2026-11-17/",
-        "publisher": "رويترز",
-        "publishedAt": "2026-11-17T01:42:00Z"
-      },
-      {
-        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-waller-dollar",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-16"
       }
     ]
   }

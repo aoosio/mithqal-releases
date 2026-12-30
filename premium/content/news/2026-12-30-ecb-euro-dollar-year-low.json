@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-30-ecb-euro-dollar-year-low",
+  "eventKey": "ecb-euro-reference-exchange-rate-2026-12-30-usd-10597",
+  "slot": "20",
+  "topic": "dollar",
+  "title": "اليورو ينزل إلى 1.0597 دولار بأدنى سعر مرجعي له في 2026 حتى الآن",
+  "summary": "أظهر جدول البنك المركزي الأوروبي يوم الأربعاء 30 كانون الأول تراجع السعر المرجعي لليورو من 1.0662 إلى 1.0597 دولار، بانخفاض نحو 0.61% عن الثلاثاء. وهي أدنى قراءة يومية منشورة في سجل البنك لعام 2026 حتى ذلك التاريخ.",
+  "publishedAt": "2026-12-30T17:00:00.387Z",
+  "sources": [
+    {
+      "id": "ecb-table",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "جدول السعر المرجعي لليورو مقابل الدولار",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+      "publishedAt": "2026-12-30",
+      "reviewedAt": "2026-12-30T16:59:26Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ecb-history",
+      "publisher": "البنك المركزي الأوروبي",
+      "title": "السجل التاريخي لأسعار صرف اليورو المرجعية مقابل الدولار",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/usd.xml",
+      "publishedAt": "2026-12-30",
+      "reviewedAt": "2026-12-30T16:59:26Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-30T16:58:26Z",
+      "reviewedAt": "2026-12-30T16:59:26Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق الذهب لعام 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-30T16:59:26Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ecb-table",
+      "text": "EUR 1: USD 1.0677 on 28 December; 1.0662 on 29 December; 1.0597 on 30 December 2026."
+    },
+    {
+      "sourceId": "ecb-history",
+      "text": "Minimum of 255 observations in 2026 through December 30: USD 1.0597 per EUR."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,523.840088 at 16:58:26 UTC on 30 December 2026."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "The report identifies exchange rates, interest rates, demand and risk as factors in gold pricing."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد تراجع اليورو؟",
+      "paragraphs": [
+        "كل يورو كان يعادل 1.0677 دولار يوم الاثنين 28 كانون الأول، ثم 1.0662 دولار الثلاثاء و1.0597 دولار الأربعاء. الفرق من الثلاثاء نحو 0.61%. وبمراجعة السجل اليومي للبنك، تبين أن قراءة الأربعاء هي الأدنى من بداية السنة حتى 30 كانون الأول."
+      ],
+      "sourceIds": [
+        "ecb-table",
+        "ecb-history"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد سجلت أونصة الذهب؟",
+      "paragraphs": [
+        "سجّلت الأونصة الفورية 3,523.84 دولارًا عند الساعة 7:58 مساءً بتوقيت بغداد، حسب Gold API. هذي قراءة للأونصة في وقت محدد من جلسة الأربعاء."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شلون يدخل الصرف بحساب الذهب؟",
+      "paragraphs": [
+        "إذا بقى سعر الأونصة بالدولار ثابت، ضعف اليورو يعني أنها تكلف يوروهات أكثر. ومجلس الذهب العالمي يذكر الصرف والفائدة والطلب ضمن العوامل اللي يتابعها بسوق الذهب. ولحساب قيمة الذهب بالدينار العراقي، سعر صرف الدولار مقابل الدينار هو الرقم اللي يدخل بالحسبة."
+      ],
+      "sourceIds": [
+        "ecb-table",
+        "wgc"
+      ]
+    }
+  ]
+}

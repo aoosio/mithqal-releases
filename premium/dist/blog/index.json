@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-31-iraq-21k-reference-rises",
+    "eventKey": "iraqsm-21k-mithqal-reference-2026-12-31-vs-2026-12-30",
+    "slot": "12",
+    "title": "القيمة المرجعية لمثقال عيار 21 ترتفع إلى 844,250 دينارًا",
+    "summary": "بلغت القيمة المعدنية لمثقال عيار 21 في نشرة الأسواق ظهر الخميس 31 كانون الأول 844,250 دينارًا، أعلى بـ9,555 دينارًا من رصد الأربعاء. وسجّل سعر بيع 100 دولار في بورصة الكفاح 168,500 دينار عند الساعة 11:59 صباحًا.",
+    "publishedAt": "2026-12-31T09:05:57.196Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-31-iraq-21k-reference-rises/",
+    "sources": [
+      {
+        "url": "https://iraqsm.com/gold/2026-12-31",
+        "publisher": "الأسواق (IQWealth)",
+        "publishedAt": "2026-12-31T08:00:00+03:00"
+      },
+      {
+        "url": "https://iraqsm.com/gold/2026-12-30",
+        "publisher": "الأسواق (IQWealth)",
+        "publishedAt": "2026-12-30T08:00:00+03:00"
+      },
+      {
+        "url": "https://iraqsm.com/fx/2026-12-31",
+        "publisher": "الأسواق (IQWealth)",
+        "publishedAt": "2026-12-31T08:00:00+03:00"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-31T09:04:57Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-gold-morning-rebounds-near-3576",
     "eventKey": "gold-spot-2026-12-31-baghdad-morning-near-3576",
     "slot": "08",
@@ -2454,28 +2486,6 @@
         "url": "https://www.gold.org/goldhub/gold-focus/2026/11/china-gold-market-update-robust-demand-october",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-11-17"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-17-us-import-prices-october",
-    "eventKey": "bls-import-export-prices-2026-10",
-    "slot": "20",
-    "title": "أسعار الواردات الأمريكية ترتفع 1.1% في أكتوبر",
-    "summary": "بيانات أمريكية صدرت في 17 تشرين الثاني تسجّل زيادة شهرية في أسعار الواردات والصادرات. الأرقام السنوية لبعض المؤشرات غير متاحة، وهذه قراءة للتقرير وسياقه ضمن متابعة الذهب.",
-    "publishedAt": "2026-11-17T17:03:08.246Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-17-us-import-prices-october/",
-    "sources": [
-      {
-        "url": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
-        "publisher": "مكتب إحصاءات العمل الأمريكي BLS",
-        "publishedAt": "2026-11-17T13:30:00Z"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
       }
     ]
   }

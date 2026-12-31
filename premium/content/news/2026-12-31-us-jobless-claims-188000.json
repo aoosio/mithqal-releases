@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-31-us-jobless-claims-188000",
+  "eventKey": "us-dol-initial-claims-week-ending-2026-12-26-release-2026-12-31",
+  "slot": "20",
+  "topic": "jobs",
+  "title": "طلبات إعانة البطالة الجديدة بأميركا ترتفع إلى 188 ألفًا",
+  "summary": "وزارة العمل الأميركية سجّلت 188 ألف طلب جديد في الأسبوع المنتهي في 26 كانون الأول، بزيادة 6 آلاف عن الأسبوع السابق بعد تعديل رقمه. وصعد متوسط أربعة أسابيع إلى 186,250 طلبًا.",
+  "publishedAt": "2026-12-31T17:00:01.627Z",
+  "sources": [
+    {
+      "id": "us-dol",
+      "publisher": "وزارة العمل الأميركية",
+      "title": "تقرير طلبات إعانة البطالة الأسبوعي الصادر في 31 كانون الأول 2026",
+      "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261902.pdf",
+      "publishedAt": "2026-12-31T13:30:00Z",
+      "reviewedAt": "2026-12-31T16:56:40Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-minutes",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "محضر اجتماع لجنة السوق المفتوحة يومي 8 و9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "reviewedAt": "2026-12-31T16:56:40Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-31T16:56:28Z",
+      "reviewedAt": "2026-12-31T16:56:40Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "us-dol",
+      "text": "December 26 initial claims: 188,000 vs revised 182,000. Four-week average 186,250. December 19 continuing claims 1,637,000."
+    },
+    {
+      "sourceId": "fed-minutes",
+      "text": "Future decisions depend on incoming data, the evolving outlook and risks to employment and inflation goals."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,575.969971 at 16:56:28 UTC on December 31."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكم طلب جديد سجّلت أميركا؟",
+      "paragraphs": [
+        "قالت وزارة العمل في تقرير الخميس 31 كانون الأول إن الطلبات الجديدة، بعد التعديل الموسمي، وصلت إلى 188 ألفًا في الأسبوع المنتهي في 26 كانون الأول. وعدّلت الوزارة رقم الأسبوع السابق من 181 ألفًا إلى 182 ألفًا. وصعد متوسط أربعة أسابيع بمقدار 1,750 طلبًا."
+      ],
+      "sourceIds": [
+        "us-dol"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شنو اللي تغيّر بالإعانات المستمرة؟",
+      "paragraphs": [
+        "بلغ عدد المستفيدين المستمرين 1.637 مليون في الأسبوع المنتهي في 19 كانون الأول، أقل بألف عن الأسبوع الذي سبقه بعد التعديل. هذا الرقم يخص أسبوعًا أسبق من رقم الطلبات الجديدة."
+      ],
+      "sourceIds": [
+        "us-dol"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش أهل الذهب يتابعون بيانات العمل؟",
+      "paragraphs": [
+        "الطلبات الأسبوعية تعطي لمحة عن سوق العمل. وبحسب محضر اجتماع كانون الأول، يراجع الفيدرالي بيانات العمل والتضخم ضمن مجموعة المؤشرات اللي تدخل بقرارات الفائدة. وتغيّر توقعات الفائدة ممكن ينعكس على الدولار والذهب."
+      ],
+      "sourceIds": [
+        "us-dol",
+        "fed-minutes"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت الأونصة قبل الثامنة؟",
+      "paragraphs": [
+        "سجّلت الأونصة الفورية 3,575.97 دولارًا عند الساعة 7:56 مساءً بتوقيت بغداد، وفق Gold API."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    }
+  ]
+}

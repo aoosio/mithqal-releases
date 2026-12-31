@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-31-us-treasury-ten-year-521",
+  "eventKey": "us-treasury-daily-yield-curve-2026-12-31-ten-year-521",
+  "slot": "23",
+  "topic": "rates",
+  "title": "عائد سندات الخزانة الأميركية لأجل 10 سنوات يصعد إلى 5.21%",
+  "summary": "ارتفع العائد المرجعي لسندات الخزانة الأميركية لأجل 10 سنوات إلى 5.21% يوم الخميس 31 كانون الأول، مقابل 5.06% الأربعاء. وارتفع عائد السنتين إلى 4.98% في الجدول اليومي للخزانة.",
+  "publishedAt": "2026-12-31T20:02:39.156Z",
+  "sources": [
+    {
+      "id": "us-treasury",
+      "publisher": "وزارة الخزانة الأميركية",
+      "title": "سجل منحنى عوائد سندات الخزانة اليومية لعام 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "publishedAt": "2026-12-31T19:37:54Z",
+      "reviewedAt": "2026-12-31T20:02:39.156Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-31T20:00:58Z",
+      "reviewedAt": "2026-12-31T20:02:39.156Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "wgc",
+      "publisher": "مجلس الذهب العالمي",
+      "title": "تقرير آفاق الذهب لعام 2027",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "publishedAt": "2026-12-10",
+      "reviewedAt": "2026-12-31T20:02:39.156Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "us-treasury",
+      "text": "Dec 30 to 31: 2-year 4.83% to 4.98%; 10-year 5.06% to 5.21%. Oct 13: 10-year 5.21%."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,576.820068 at 20:00:58 UTC on December 31."
+    },
+    {
+      "sourceId": "wgc",
+      "text": "U.S. Treasury yields, the dollar and demand are among the factors discussed in the report."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد ارتفعت عوائد السندات؟",
+      "paragraphs": [
+        "أظهر سجل الخزانة اليومي ارتفاع عائد 10 سنوات بمقدار 0.15 نقطة مئوية بين الأربعاء والخميس. وقراءة الخميس هي الأعلى في السجل بعد 13 تشرين الأول، يوم سجّل العائد النسبة نفسها. وصعد عائد السنتين من 4.83% إلى 4.98% خلال الفترة نفسها."
+      ],
+      "sourceIds": [
+        "us-treasury"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت أونصة الذهب؟",
+      "paragraphs": [
+        "بلغت الأونصة الفورية 3,576.82 دولارًا عند الساعة 11:00 ليلًا بتوقيت بغداد يوم الخميس، بحسب Gold API. القراءة تخص تلك اللحظة من التداول."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "شنو علاقة عوائد السندات بالذهب؟",
+      "paragraphs": [
+        "الذهب ما يدفع فائدة، لذلك يتابع المستثمرون العائد اللي ممكن يحصلون عليه من السندات إذا قارنوا بين الاثنين. ومجلس الذهب العالمي يتابع أيضًا تحرّك الدولار والطلب على الذهب ضمن العوامل اللي تؤثر على سعره."
+      ],
+      "sourceIds": [
+        "wgc"
+      ]
+    }
+  ]
+}

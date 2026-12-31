@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-31-us-treasury-ten-year-521",
+    "eventKey": "us-treasury-daily-yield-curve-2026-12-31-ten-year-521",
+    "slot": "23",
+    "title": "عائد سندات الخزانة الأميركية لأجل 10 سنوات يصعد إلى 5.21%",
+    "summary": "ارتفع العائد المرجعي لسندات الخزانة الأميركية لأجل 10 سنوات إلى 5.21% يوم الخميس 31 كانون الأول، مقابل 5.06% الأربعاء. وارتفع عائد السنتين إلى 4.98% في الجدول اليومي للخزانة.",
+    "publishedAt": "2026-12-31T20:02:39.156Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-31-us-treasury-ten-year-521/",
+    "sources": [
+      {
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+        "publisher": "وزارة الخزانة الأميركية",
+        "publishedAt": "2026-12-31T19:37:54Z"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-31T20:00:58Z"
+      },
+      {
+        "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+        "publisher": "مجلس الذهب العالمي",
+        "publishedAt": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-us-jobless-claims-188000",
     "eventKey": "us-dol-initial-claims-week-ending-2026-12-26-release-2026-12-31",
     "slot": "20",
@@ -2478,28 +2505,6 @@
       {
         "url": "https://home.treasury.gov/news/press-releases/sb0697/",
         "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-20"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-20-cook-cost-of-delaying-rate-hikes",
-    "eventKey": "cook-global-context-policy-2026-11-20",
-    "slot": "23",
-    "title": "كوك تحذّر من كلفة تأخير رفع الفائدة الأمريكية",
-    "summary": "قالت عضوة مجلس الاحتياطي الفيدرالي ليزا كوك في كلمة يوم 20 تشرين الثاني إن الانتظار قد يستلزم زيادات أكبر لاحقًا، مع استمرار التضخم فوق الهدف.",
-    "publishedAt": "2026-11-20T20:06:43.550Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-20-cook-cost-of-delaying-rate-hikes/",
-    "sources": [
-      {
-        "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-        "publisher": "الاحتياطي الفيدرالي الأمريكي",
         "publishedAt": "2026-11-20"
       },
       {

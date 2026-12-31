@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-31-brent-rises-iran-statement",
+    "eventKey": "ap-brent-energy-gains-and-iran-araghchi-2026-12-31",
+    "slot": "16",
+    "title": "برنت يرتفع 4.1% وطهران تحذّر واشنطن من التصعيد",
+    "summary": "سجّل خام برنت 87.78 دولارًا للبرميل في قراءة أوردتها أسوشيتد برس يوم الخميس 31 كانون الأول. وفي تقرير منفصل، نقلت الوكالة عن وزير الخارجية الإيراني عباس عراقجي تحذيره واشنطن من تهديد إيران.",
+    "publishedAt": "2026-12-31T13:04:44.889Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2026-12-31-brent-rises-iran-statement/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/a1b7ead821411f0d34101360d4d8e21c",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-31T10:38:55Z"
+      },
+      {
+        "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-31T02:10:45Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-30T19:00:00Z"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2026-12-31T13:02:57Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-iraq-21k-reference-rises",
     "eventKey": "iraqsm-21k-mithqal-reference-2026-12-31-vs-2026-12-30",
     "slot": "12",
@@ -2469,23 +2501,6 @@
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
         "publisher": "مجلس الذهب العالمي",
         "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-17-china-october-gold-demand",
-    "eventKey": "wgc-china-gold-market-october-2026",
-    "slot": "23",
-    "title": "الصين: شراء رسمي للذهب وتدفقات للصناديق في أكتوبر",
-    "summary": "تقرير مجلس الذهب العالمي المنشور في 17 تشرين الثاني يرصد مشتريات للبنك المركزي وتدفقات للصناديق الصينية، مع اختلاف الصورة في بداية نوفمبر.",
-    "publishedAt": "2026-11-17T20:00:25.758Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-17-china-october-gold-demand/",
-    "sources": [
-      {
-        "url": "https://www.gold.org/goldhub/gold-focus/2026/11/china-gold-market-update-robust-demand-october",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-11-17"
       }
     ]
   }

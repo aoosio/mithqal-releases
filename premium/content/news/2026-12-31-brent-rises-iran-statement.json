@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-31-brent-rises-iran-statement",
+  "eventKey": "ap-brent-energy-gains-and-iran-araghchi-2026-12-31",
+  "slot": "16",
+  "topic": "geopolitics",
+  "title": "برنت يرتفع 4.1% وطهران تحذّر واشنطن من التصعيد",
+  "summary": "سجّل خام برنت 87.78 دولارًا للبرميل في قراءة أوردتها أسوشيتد برس يوم الخميس 31 كانون الأول. وفي تقرير منفصل، نقلت الوكالة عن وزير الخارجية الإيراني عباس عراقجي تحذيره واشنطن من تهديد إيران.",
+  "publishedAt": "2026-12-31T13:04:44.889Z",
+  "sources": [
+    {
+      "id": "ap-iran",
+      "publisher": "أسوشيتد برس",
+      "title": "تصريح وزير الخارجية الإيراني ضمن متابعة أخبار الشرق الأوسط",
+      "url": "https://apnews.com/article/a1b7ead821411f0d34101360d4d8e21c",
+      "publishedAt": "2026-12-31T10:38:55Z",
+      "reviewedAt": "2026-12-31T13:04:44.889Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "ap-markets",
+      "publisher": "أسوشيتد برس",
+      "title": "الأسواق العالمية وتداولات النفط في 31 كانون الأول",
+      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+      "publishedAt": "2026-12-31T02:10:45Z",
+      "reviewedAt": "2026-12-31T13:04:44.889Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-minutes",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "محضر اجتماع الفيدرالي في 8 و9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "reviewedAt": "2026-12-31T13:04:44.889Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2026-12-31T13:02:57Z",
+      "reviewedAt": "2026-12-31T13:04:44.889Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-iran",
+      "text": "AP reports that Abbas Araghchi urged the United States not to threaten Iran."
+    },
+    {
+      "sourceId": "ap-markets",
+      "text": "December 31 market snapshot: Brent $87.78, up 4.1%; U.S. benchmark crude $79.72, up 4.4%."
+    },
+    {
+      "sourceId": "fed-minutes",
+      "text": "The December minutes discuss consumer energy prices and uncertainty about how lower energy prices could affect inflation."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,552.600098 at 13:02:57 UTC on December 31."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شكد صعد النفط؟",
+      "paragraphs": [
+        "بحسب القراءة التي أوردتها أسوشيتد برس يوم الخميس، ارتفع خام برنت 4.1% إلى 87.78 دولارًا للبرميل، وصعد الخام الأميركي 4.4% إلى 79.72 دولارًا. وفي متابعة منفصلة يوم الخميس، نقلت الوكالة عن وزير الخارجية الإيراني عباس عراقجي أنه دعا واشنطن إلى التوقف عن تهديد بلاده وقال إن إيران مستعدة للحرب."
+      ],
+      "sourceIds": [
+        "ap-markets",
+        "ap-iran"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد سجّلت الأونصة بالعصر؟",
+      "paragraphs": [
+        "سجّل الذهب الفوري 3,552.60 دولارًا للأونصة عند الساعة 4:02 عصرًا بتوقيت بغداد، بحسب Gold API."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش أهل الذهب يتابعون أسعار الطاقة؟",
+      "paragraphs": [
+        "ارتفاع كلفة الطاقة ممكن يضغط على أسعار المستهلك. وناقش الفيدرالي في اجتماعه مطلع كانون الأول شكد ممكن يساعد انخفاض أسعار الطاقة على تخفيف التضخم. هذا واحد من العوامل اللي تتابعها الأسواق وهي تقيّم مسار الفائدة، إلى جانب بيانات الأسعار والوظائف."
+      ],
+      "sourceIds": [
+        "fed-minutes"
+      ]
+    }
+  ]
+}

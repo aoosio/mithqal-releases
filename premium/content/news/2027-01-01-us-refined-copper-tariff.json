@@ -1,0 +1,85 @@
+{
+  "id": "2027-01-01-us-refined-copper-tariff",
+  "eventKey": "us-refined-copper-tariff-15-percent-effective-2027-01-01",
+  "slot": "08",
+  "topic": "inflation",
+  "title": "أميركا تبدأ تطبيق رسم 15% على واردات النحاس المكرّر",
+  "summary": "دخل الرسم الأميركي على واردات النحاس المكرّر حيّز التنفيذ الجمعة 1 كانون الثاني 2027. وبحسب أسوشيتد برس، صعدت عقود النحاس الآجلة بأكثر من 10% إلى 6.04 دولار للرطل في منتصف تداولات الخميس.",
+  "publishedAt": "2027-01-01T05:05:14.109Z",
+  "sources": [
+    {
+      "id": "ap-copper",
+      "publisher": "أسوشيتد برس",
+      "title": "الرسم الأميركي الجديد على واردات النحاس المكرّر",
+      "url": "https://apnews.com/article/copper-tariffs-trump-88066bd6a635b91e5f14e7f0351b4995",
+      "publishedAt": "2026-12-31T17:14:51Z",
+      "reviewedAt": "2027-01-01T05:05:14.109Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "fed-minutes",
+      "publisher": "الاحتياطي الفيدرالي الأميركي",
+      "title": "محضر اجتماع الفيدرالي في 8 و9 كانون الأول 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "reviewedAt": "2027-01-01T05:05:14.109Z",
+      "reviewedVia": "web"
+    },
+    {
+      "id": "gold-api",
+      "publisher": "Gold API",
+      "title": "السعر الفوري لأونصة الذهب بالدولار",
+      "url": "https://api.gold-api.com/price/XAU",
+      "publishedAt": "2027-01-01T05:03:28Z",
+      "reviewedAt": "2027-01-01T05:05:14.109Z",
+      "reviewedVia": "web"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "ap-copper",
+      "text": "Refined copper: 15% from January 1, 2027; 30% scheduled for January 1, 2028. Thursday midday futures: $6.04 per pound."
+    },
+    {
+      "sourceId": "fed-minutes",
+      "text": "Participants discussed earlier tariffs among several upside risks to inflation."
+    },
+    {
+      "sourceId": "gold-api",
+      "text": "XAU/USD 3,577.629883 at 05:03:28 UTC on January 1."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "facts",
+      "heading": "شنو تغيّر من بداية السنة؟",
+      "paragraphs": [
+        "بدأ تطبيق الرسم على فئات من النحاس المكرّر المستورد إلى الولايات المتحدة بنسبة 15%. ومن المقرر أن ترتفع النسبة إلى 30% في 1 كانون الثاني 2028. النحاس يدخل في الأسلاك الكهربائية والبناء، وارتفعت عقوده الآجلة إلى 6.04 دولار للرطل في قراءة منتصف جلسة الخميس وفق أسوشيتد برس."
+      ],
+      "sourceIds": [
+        "ap-copper"
+      ]
+    },
+    {
+      "kind": "context",
+      "heading": "ليش يهم أهل الذهب؟",
+      "paragraphs": [
+        "إذا زادت كلفة النحاس على المصانع، ممكن ينتقل جزء منها إلى أسعار المنتجات اللي يدخل بيها. ومحضر الفيدرالي المنشور في 30 كانون الأول يبيّن أن المشاركين ناقشوا الرسوم الجمركية السابقة ضمن مخاطر التضخم. الذهب يتأثر بتوقعات الفائدة، اللي تتغيّر مع بيانات التضخم وعوامل ثانية."
+      ],
+      "sourceIds": [
+        "ap-copper",
+        "fed-minutes"
+      ]
+    },
+    {
+      "kind": "facts",
+      "heading": "شكد كانت قراءة الأونصة؟",
+      "paragraphs": [
+        "عرض Gold API قراءة للأونصة الفورية عند 3,577.63 دولارًا الساعة 8:03 صباح الجمعة بتوقيت بغداد. وكانت قراءة الساعة 11 ليل الخميس 3,576.82 دولارًا من المصدر نفسه."
+      ],
+      "sourceIds": [
+        "gold-api"
+      ]
+    }
+  ]
+}

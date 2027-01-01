@@ -1,5 +1,32 @@
 [
   {
+    "id": "2027-01-01-us-refined-copper-tariff",
+    "eventKey": "us-refined-copper-tariff-15-percent-effective-2027-01-01",
+    "slot": "08",
+    "title": "أميركا تبدأ تطبيق رسم 15% على واردات النحاس المكرّر",
+    "summary": "دخل الرسم الأميركي على واردات النحاس المكرّر حيّز التنفيذ الجمعة 1 كانون الثاني 2027. وبحسب أسوشيتد برس، صعدت عقود النحاس الآجلة بأكثر من 10% إلى 6.04 دولار للرطل في منتصف تداولات الخميس.",
+    "publishedAt": "2027-01-01T05:05:14.109Z",
+    "updatedAt": null,
+    "url": "https://mithqal.mortada.io/blog/2027-01-01-us-refined-copper-tariff/",
+    "sources": [
+      {
+        "url": "https://apnews.com/article/copper-tariffs-trump-88066bd6a635b91e5f14e7f0351b4995",
+        "publisher": "أسوشيتد برس",
+        "publishedAt": "2026-12-31T17:14:51Z"
+      },
+      {
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+        "publisher": "الاحتياطي الفيدرالي الأميركي",
+        "publishedAt": "2026-12-30T19:00:00Z"
+      },
+      {
+        "url": "https://api.gold-api.com/price/XAU",
+        "publisher": "Gold API",
+        "publishedAt": "2027-01-01T05:03:28Z"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-us-treasury-ten-year-521",
     "eventKey": "us-treasury-daily-yield-curve-2026-12-31-ten-year-521",
     "slot": "23",
@@ -2479,33 +2506,6 @@
         "url": "https://apnews.com/article/29159a6f3365ff447c0ccbd1d7260f75",
         "publisher": "أسوشيتد برس",
         "publishedAt": "2026-11-21T14:43:49Z"
-      },
-      {
-        "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
-        "publisher": "مجلس الذهب العالمي",
-        "publishedAt": "2026-07-01"
-      }
-    ]
-  },
-  {
-    "id": "2026-11-21-gulf-hormuz-partial-diplomatic-effort",
-    "eventKey": "ap-gulf-hormuz-partial-solution-2026-11-20",
-    "slot": "08",
-    "title": "AP: مسعى خليجي لتخفيف قيود الملاحة في هرمز",
-    "summary": "تقرير مؤرخ 20 تشرين الثاني يعرض مساعي دبلوماسية تشمل الملاحة والعقوبات على إيران، دون إعلان اتفاق.",
-    "publishedAt": "2026-11-21T05:04:19.462Z",
-    "updatedAt": null,
-    "url": "https://mithqal.mortada.io/blog/2026-11-21-gulf-hormuz-partial-diplomatic-effort/",
-    "sources": [
-      {
-        "url": "https://apnews.com/article/iran-war-trump-diplomacy-attacks-8fd6dcd6dc4a1a77437cedc4567fbee8",
-        "publisher": "أسوشيتد برس",
-        "publishedAt": "2026-11-20T21:54:52Z"
-      },
-      {
-        "url": "https://home.treasury.gov/news/press-releases/sb0697/",
-        "publisher": "وزارة الخزانة الأمريكية",
-        "publishedAt": "2026-11-20"
       },
       {
         "url": "https://www.gold.org/news-and-events/press-releases/gold-faces-pivotal-second-half-geopolitical-risk-rate-expectations",
